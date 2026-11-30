@@ -3,7 +3,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const tabPanels = document.querySelectorAll(".tab-panel");
     const menuToggle = document.getElementById("menu-toggle");
     const mobileMenu = document.getElementById("mobile-menu");
-    const dropdownWrappers = document.querySelectorAll(".navbar-escalera");
+    const dropdownWrappers = document.querySelectorAll(".navbar-dropdown");
 
     function closeAllDropdowns(exceptWrapper = null) {
         dropdownWrappers.forEach((wrapper) => {
@@ -75,7 +75,7 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     });
 
-    // Menú desplegable en escalera para Sesión Didáctica 1 / Habilidades
+    // Menú desplegable de subpestañas para Sesión Didáctica 1
     dropdownWrappers.forEach((wrapper) => {
         const trigger = wrapper.querySelector(".dropdown-trigger");
         if (!trigger) return;
@@ -144,6 +144,42 @@ document.addEventListener("DOMContentLoaded", () => {
     estadoSelect?.addEventListener("change", filterInventory);
 
     // =========================================================
+    // SLA INTERACTIVO: FILTROS
+    // =========================================================
+    const slaSearchInput = document.getElementById("sla-search-input");
+    const slaCategoriaSelect = document.getElementById("sla-filter-categoria");
+    const slaPrioridadSelect = document.getElementById("sla-filter-prioridad");
+    const slaCounter = document.getElementById("sla-counter");
+    const slaRows = document.querySelectorAll("#sla-table tbody tr");
+
+    function filterSla() {
+        if (!slaRows.length) return;
+        const term = (slaSearchInput?.value || "").toLowerCase().trim();
+        const catVal = slaCategoriaSelect?.value || "all";
+        const prioVal = slaPrioridadSelect?.value || "all";
+        let visibleCount = 0;
+
+        slaRows.forEach((row) => {
+            const text = row.textContent.toLowerCase();
+            const matchText = !term || text.includes(term);
+            const matchCat = catVal === "all" || row.dataset.categoria === catVal;
+            const matchPrio = prioVal === "all" || row.dataset.prioridad === prioVal;
+
+            const show = matchText && matchCat && matchPrio;
+            row.style.display = show ? "" : "none";
+            if (show) visibleCount++;
+        });
+
+        if (slaCounter) {
+            slaCounter.textContent = `Mostrando ${visibleCount} de ${slaRows.length} acuerdos SLA`;
+        }
+    }
+
+    slaSearchInput?.addEventListener("input", filterSla);
+    slaCategoriaSelect?.addEventListener("change", filterSla);
+    slaPrioridadSelect?.addEventListener("change", filterSla);
+
+    // =========================================================
     // ARRASTRE HORIZONTAL (DRAG-TO-SCROLL) EN TABLAS
     // =========================================================
     function enableDragScroll(boxId) {
@@ -185,4 +221,8 @@ document.addEventListener("DOMContentLoaded", () => {
     enableDragScroll("a1-scroll-box");
     enableDragScroll("a2-scroll-box");
     enableDragScroll("b1-scroll-box");
+    enableDragScroll("b2-scroll-box");
+    enableDragScroll("soporte-1-1-scroll-box");
+    enableDragScroll("soporte-1-3-scroll-box");
+    enableDragScroll("sla-scroll-box");
 });

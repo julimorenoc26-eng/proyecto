@@ -22,43 +22,77 @@
                     <button type="button" role="tab" class="navbar-link" data-tab="identidad" aria-selected="false">Identidad</button>
                     <button type="button" role="tab" class="navbar-link" data-tab="diagnostico" aria-selected="false">Diagnóstico e Inventario</button>
 
-                    <div class="navbar-escalera" role="group" aria-label="Sesión Didáctica 1">
+                    <div class="navbar-dropdown" role="group" aria-label="Sesión Didáctica 1">
                         <button
                             type="button"
                             class="navbar-link dropdown-trigger"
                             aria-haspopup="true"
                             aria-expanded="false"
-                            aria-controls="menu-habilidades-escalera"
+                            aria-controls="subtabs-sesion-1"
                         >
                             Sesión Didáctica 1 <span class="dropdown-caret" aria-hidden="true">▾</span>
                         </button>
 
-                        <div id="menu-habilidades-escalera" class="dropdown-menu-habilidades">
+                        <div id="subtabs-sesion-1" class="dropdown-menu subtabs-menu" role="menu">
                             <button
                                 type="button"
                                 role="tab"
-                                class="dropdown-item escalon-1"
+                                class="dropdown-item subtab-item"
                                 data-tab="habilidades-tecnicas"
                                 aria-selected="false"
                             >
-                                A. Hab. Técnicas
+                              Habilidades Técnicas
                             </button>
                             <button
                                 type="button"
                                 role="tab"
-                                class="dropdown-item escalon-2"
+                                class="dropdown-item subtab-item"
                                 data-tab="habilidades-blandas"
                                 aria-selected="false"
                             >
-                                B. Hab. Blandas
+                            Habilidades Blandas
                             </button>
+                            <button
+                                type="button"
+                                role="tab"
+                                class="dropdown-item subtab-item"
+                                data-tab="soporte-tecnico"
+                                aria-selected="false"
+                            >
+                              Clasificación del Soporte Técnico
+                            </button>
+<button
+                                type="button"
+                                role="tab"
+                                class="dropdown-item subtab-item"
+                                data-tab="sla"
+                                aria-selected="false"
+                            >
+                            SLA (Service Level Agreement, o acuerdo de nivel de servicio) por categoría de atención
+                            </button>
+<button
+                                type="button"
+                                role="tab"
+                                class="dropdown-item subtab-item"
+                                data-tab="metricas"
+                                aria-selected="false"
+                            >
+                          Estadísticas de Los servicios
+                            </button>
+<button
+                                type="button"
+                                role="tab"
+                                class="dropdown-item subtab-item"
+                                data-tab="marco"
+                                aria-selected="false"
+                            >
+                            Marco teórico al soporte técnico 
+                            </button>
+
                         </div>
                     </div>
 
-                    <button type="button" role="tab" class="navbar-link" data-tab="clasificacion" aria-selected="false">1. Clasificación</button>
-                    <button type="button" role="tab" class="navbar-link" data-tab="sla" aria-selected="false">2. SLA</button>
-                    <button type="button" role="tab" class="navbar-link" data-tab="metricas" aria-selected="false">3. Estadísticas</button>
-                    <button type="button" role="tab" class="navbar-link" data-tab="marco" aria-selected="false">4. Marco y Drive</button>
+         
                 </div>
 
                 <!-- Botón hamburguesa en móvil -->
@@ -83,18 +117,18 @@
                 <button type="button" class="mobile-menu-link active" data-tab="inicio">Inicio (Portada)</button>
                 <button type="button" class="mobile-menu-link" data-tab="identidad">Identidad Institucional</button>
                 <button type="button" class="mobile-menu-link" data-tab="diagnostico">Diagnóstico e Inventario</button>
-                <div class="mobile-menu-escalera">
-                    <button type="button" class="mobile-menu-link escalon-1" data-tab="habilidades-tecnicas">
+                <div class="mobile-subtabs-list" role="group" aria-label="Subpestañas Sesión Didáctica 1">
+                    <button type="button" class="mobile-menu-link subtab-link" data-tab="habilidades-tecnicas">
                         Parte I · A. Habilidades Técnicas
                     </button>
-                    <button type="button" class="mobile-menu-link escalon-2" data-tab="habilidades-blandas">
-                        ↳ B. Habilidades Blandas
+                    <button type="button" class="mobile-menu-link subtab-link" data-tab="habilidades-blandas">
+                        Parte I · B. Habilidades Blandas
+                    </button>
+                    <button type="button" class="mobile-menu-link subtab-link" data-tab="soporte-tecnico">
+                        Parte II · Clasificación del Soporte Técnico
                     </button>
                 </div>
-                <button type="button" class="mobile-menu-link" data-tab="clasificacion">1. Clasificación Soporte</button>
-                <button type="button" class="mobile-menu-link" data-tab="sla">2. SLA por Categoría</button>
-                <button type="button" class="mobile-menu-link" data-tab="metricas">3. Estadísticas</button>
-                <button type="button" class="mobile-menu-link" data-tab="marco">4. Marco Teórico y Drive</button>
+                
             </div>
         </div>
     </nav>
@@ -200,7 +234,7 @@
         <!-- PESTAÑA 2: DIAGNÓSTICO E INVENTARIO                       -->
         <!-- ========================================================= -->
         <section id="tab-diagnostico" class="tab-panel" role="tabpanel" hidden>
-            <h2 class="section-title">🔍 Diagnóstico Tecnológico Actual </h2>
+            <h2 class="section-title">🔍 Diagnóstico Tecnológico Actual</h2>
 
             <div class="grid-marco" style="margin-bottom: 1.5rem;">
                 <div class="marco-card marco-card-blue">
@@ -210,7 +244,7 @@
                 <div class="marco-card marco-card-emerald">
                     <h4 class="marco-card-title">Esquema de Atención al Usuario</h4>
                     <ul class="marco-card-text">
-                        <li><strong>1) Recepción y registro en GLPI</strong></li>
+                        <li><strong>1) Recepción y registro en GLPI.</strong></li>
                         <li><strong>2) Clasificación por impacto/urgencia.</strong></li>
                         <li><strong>3) Atención Nivel 1 (Técnico: remoto/presencial).</strong></li>
                         <li><strong>4) Escalamiento Nivel 2 (Ing. Sistemas).</strong></li>
@@ -276,7 +310,7 @@
                 </div>
             </div>
 
-            <!-- Contenedor desplazable (scroll vertical + horizontal y arrastre con el ratón) -->
+            <!-- Contenedor desplazable -->
             <div class="inv-scroll-container" id="inv-scroll-box" title="Desliza horizontal o verticalmente para explorar los 40 equipos">
                 <table class="sla-table inv-table" id="inv-table">
                     <thead>
@@ -697,7 +731,7 @@
             </div>
 
             <p class="sla-note" style="margin-top: 0.75rem;">
-                ↔️ <em>Consejo: Puedes arrastrar o deslizar la tabla horizontal y verticalmente, o usar el buscador y los filtros superiores.</em> · 📎 <a href="#https://docs.google.com/spreadsheets/d/1GgAwKl7vgJm0dSGSso0jzvhtE7deRphu/edit?usp=drive_link&ouid=102365960438783152123&rtpof=true&sd=true" target="_blank" rel="noopener noreferrer">Descargar Inventario (INVENTARIO.xlsx) en Google Drive</a>
+                ↔️ <em>Consejo: Puedes arrastrar o deslizar la tabla horizontal y verticalmente, o usar el buscador y los filtros superiores.</em> · 📎 <a href="https://docs.google.com/spreadsheets/d/1GgAwKl7vgJm0dSGSso0jzvhtE7deRphu/edit?usp=drive_link&ouid=102365960438783152123&rtpof=true&sd=true" target="_blank" rel="noopener noreferrer">Descargar Inventario (INVENTARIO.xlsx) en Google Drive</a>
             </p>
         </section>
 
@@ -746,7 +780,7 @@
                                 <td><span class="inv-badge inv-badge-operativo">ITIL 4</span> Gestión de Incidentes y Gestión de Problemas</td>
                             </tr>
                             <tr>
-                                <td class="inv-sticky-col cell-category"><strong>5. Fallas en sucursales del interior</strong><br><small style="color:#9ca3af; font-weight:400;">Aragua, Carabobo y Yaracuy</small></td>
+                                <td class="inv-sticky-col cell-category"><strong>5. Fallas en sucursales del interior</strong><br><small style="color:#9ca3af; font-weight:400;">Anzoátegui, Lara y Guárico</small></td>
                                 <td><strong>Configuración de acceso remoto seguro</strong> y asistencia técnica a distancia</td>
                                 <td>Para asistir a distancia a los trabajadores regionales en tiempo real sin depender de traslados físicos costosos o demorados.</td>
                                 <td><span class="inv-badge inv-badge-operativo">ITIL 4</span> Mesa de Servicio · <span class="inv-badge inv-badge-fallas">COBIT</span> (DSS05 / DSS06)</td>
@@ -854,7 +888,7 @@
         <!-- PESTAÑA 4: B. HABILIDADES BLANDAS (Sesión Didáctica 1)      -->
         <!-- ========================================================= -->
         <section id="tab-habilidades-blandas" class="tab-panel" role="tabpanel" hidden>
-            <h2 class="section-title">🤝 Parte I · B. Habilidades Blandas en el Soporte</h2>
+            <h2 class="section-title">🤝 Parte I · Habilidades Blandas en el Soporte</h2>
 
             <!-- CUADRO B.1 -->
             <div class="panel-card" style="margin-bottom: 2rem;">
@@ -870,7 +904,7 @@
                                 <th>Marco teórico que la respalda</th>
                             </tr>
                         </thead>
-                        <tbody>              
+                        <tbody>
                             <tr>
                                 <td class="inv-sticky-col cell-category"><strong>1. Trabajador que se llevó el equipo y se queja</strong><br><small style="color:#9ca3af; font-weight:400;">Reclamo por fallas tras traslado en cuarentena</small></td>
                                 <td><strong>Empatía</strong></td>
@@ -878,7 +912,7 @@
                                 <td><span class="inv-badge inv-badge-operativo">Goleman</span> Inteligencia Emocional (Empatía)</td>
                             </tr>
                             <tr>
-                                <td class="inv-sticky-col cell-category"><strong>2. Empleado de sucursal molesto por lentitud</strong><br><small style="color:#9ca3af; font-weight:400;">Aragua, Carabobo o Yaracuy sin atención previa</small></td>
+                                <td class="inv-sticky-col cell-category"><strong>2. Empleado de sucursal molesto por lentitud</strong><br><small style="color:#9ca3af; font-weight:400;">Anzoátegui, Lara o Guárico sin atención previa</small></td>
                                 <td><strong>Comunicación Asertiva</strong></td>
                                 <td>Mantener tono de voz calmado, expresar comprensión y explicar claramente los pasos del soporte remoto sin tecnicismos.</td>
                                 <td><span class="inv-badge inv-badge-operativo">Goleman</span> Inteligencia Emocional (Habilidades sociales)</td>
@@ -944,15 +978,98 @@
 
             <!-- CUADRO B.2 -->
             <div class="panel-card" style="margin-bottom: 2rem;">
-                <h3 class="panel-title"> Cuadro de Habilidades Blandas del Equipo de Trabajo</h3>
-                <figure style="margin: 0; text-align: center;">
-                    <img
-                        src="img/cuadro-b2.jpg"
-                        alt="Cuadro B.2 de Habilidades Blandas del Equipo de Trabajo"
-                        style="width: 100%; max-width: 100%; height: auto; border-radius: 0.5rem; border: 1px solid #cbd5e1;"
-                    >
+                <h3 class="panel-title">Cuadro de Habilidades Blandas del Equipo de Trabajo</h3>
+
+                <!-- Tabla desplazable (solo el cuadro) -->
+                <div class="inv-scroll-container inv-scroll-solo" id="b2-scroll-box" title="Desliza o arrastra para explorar el Cuadro B.2">
+                    <table class="sla-table inv-table" id="b2-table">
+                        <thead>
+                            <tr>
+                                <th class="inv-sticky-col">Nombre del integrante</th>
+                                <th>Habilidad blanda demostrada</th>
+                                <th>Situación concreta donde la demostró</th>
+                                <th>Marco teórico que la respalda</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="inv-sticky-col cell-category"><strong>Keimer Vergara</strong></td>
+                                <td><strong>Paciencia y Escucha Activa</strong></td>
+                                <td>En el role play del trabajador molesto de la sucursal, mantuvo la calma, no interrumpió y dejó que terminara su reclamo antes de responder.</td>
+                                <td><span class="inv-badge inv-badge-operativo">Goleman</span> Inteligencia Emocional (Empatía y Autorregulación)</td>
+                            </tr>
+                            <tr>
+                                <td class="inv-sticky-col cell-category"><strong>Keimer Vergara</strong></td>
+                                <td><strong>Comunicación Asertiva</strong></td>
+                                <td>Al explicar el estado de un equipo obsoleto, usó un tono sereno y un lenguaje claro sin juzgar ni generar conflicto.</td>
+                                <td><span class="inv-badge inv-badge-operativo">Goleman</span> Inteligencia Emocional (Habilidades sociales)</td>
+                            </tr>
+                            <tr>
+                                <td class="inv-sticky-col cell-category"><strong>Keimer Vergara</strong></td>
+                                <td><strong>Negociación y Gestión de Expectativas</strong></td>
+                                <td>Ante una simulación de urgencia operativa, acordó plazos realistas y alternativas temporales sin prometer tiempos imposibles.</td>
+                                <td><span class="inv-badge inv-badge-operativo">Goleman</span> Habilidades sociales · <span class="inv-badge inv-badge-fallas">Fisher y Ury</span> Negociación</td>
+                            </tr>
+                            <tr>
+                                <td class="inv-sticky-col cell-category"><strong>Rubén Guerrero</strong></td>
+                                <td><strong>Autocontrol bajo Presión</strong></td>
+                                <td>Durante la simulación de atención en taquilla con fila de usuarios, conservó la serenidad y actuó con orden sin transmitir nerviosismo.</td>
+                                <td><span class="inv-badge inv-badge-operativo">Goleman</span> Inteligencia Emocional (Autorregulación)</td>
+                            </tr>
+                            <tr>
+                                <td class="inv-sticky-col cell-category"><strong>Rubén Guerrero</strong></td>
+                                <td><strong>Empatía</strong></td>
+                                <td>Ante un usuario angustiado por un fallo de disco y posible pérdida de archivos, validó su preocupación antes de iniciar la revisión.</td>
+                                <td><span class="inv-badge inv-badge-operativo">Goleman</span> Inteligencia Emocional (Empatía)</td>
+                            </tr>
+                            <tr>
+                                <td class="inv-sticky-col cell-category"><strong>Rubén Guerrero</strong></td>
+                                <td><strong>Adaptabilidad y Lenguaje Sencillo</strong></td>
+                                <td>Al atender a un usuario administrativo confundido por términos técnicos, tradujo la explicación a palabras cotidianas y verificó que entendiera.</td>
+                                <td><span class="inv-badge inv-badge-operativo">Goleman</span> Inteligencia Emocional (Comunicación)</td>
+                            </tr>
+                            <tr>
+                                <td class="inv-sticky-col cell-category"><strong>Jennifer Moreno</strong></td>
+                                <td><strong>Firmeza Respetuosa y Orientación al Servicio</strong></td>
+                                <td>En el caso de instalación de software no autorizado, explicó con amabilidad y claridad las normas de seguridad antes de restablecer el equipo.</td>
+                                <td><span class="inv-badge inv-badge-operativo">Goleman</span> Influencia social · <span class="inv-badge inv-badge-critico">ITIL 4</span> Gestión de Cambios</td>
+                            </tr>
+                            <tr>
+                                <td class="inv-sticky-col cell-category"><strong>Jennifer Moreno</strong></td>
+                                <td><strong>Persuasión</strong></td>
+                                <td>Frente a un trabajador renuente a entregar su PC por exceso de trabajo, expuso los beneficios preventivos y acordó un horario conveniente.</td>
+                                <td><span class="inv-badge inv-badge-operativo">Goleman</span> Inteligencia Emocional (Habilidades sociales)</td>
+                            </tr>
+                            <tr>
+                                <td class="inv-sticky-col cell-category"><strong>Jennifer Moreno</strong></td>
+                                <td><strong>Priorización y Compostura</strong></td>
+                                <td>Ante múltiples reportes simultáneos en la dinámica grupal, ayudó a ordenar prioridades según impacto y comunicó tiempos estimados.</td>
+                                <td><span class="inv-badge inv-badge-operativo">Goleman</span> Autorregulación · <span class="inv-badge inv-badge-critico">ITIL 4</span> Gestión de Incidentes</td>
+                            </tr>
+                            <tr>
+                                <td class="inv-sticky-col cell-category"><strong>Paola Maica</strong></td>
+                                <td><strong>Empatía y Validación Emocional</strong></td>
+                                <td>Al simular la atención a un trabajador frustrado por un equipo llevado a casa con fallas, escuchó sin interrumpir y validó su malestar antes de explicar el proceso.</td>
+                                <td><span class="inv-badge inv-badge-operativo">Goleman</span> Inteligencia Emocional (Empatía)</td>
+                            </tr>
+                            <tr>
+                                <td class="inv-sticky-col cell-category"><strong>Paola Maica</strong></td>
+                                <td><strong>Comunicación Transparente</strong></td>
+                                <td>En la simulación de coordinación con sedes regionales (Aragua, Carabobo o Yaracuy), comunicó con claridad los plazos reales y el estado de la atención.</td>
+                                <td><span class="inv-badge inv-badge-operativo">Goleman</span> Inteligencia Emocional (Habilidades sociales)</td>
+                            </tr>
+                            <tr>
+                                <td class="inv-sticky-col cell-category"><strong>Paola Maica</strong></td>
+                                <td><strong>Cierre Cordial y Verificación</strong></td>
+                                <td>Al concluir la simulación de atención al usuario, consultó si la solución era satisfactoria y se despidió con cortesía para confirmar su tranquilidad.</td>
+                                <td><span class="inv-badge inv-badge-operativo">Goleman</span> Inteligencia Emocional (Habilidades sociales y Autocontrol)</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                 <figure style="margin: 1.5rem 0 0; text-align: center;">
                     <figcaption class="sla-note" style="margin-top: 0.75rem;">
-                        Cuadro B.2 · Habilidades blandas demostradas por el equipo durante las dinámicas y simulaciones de atención.
+                      Cuadro B.2 · Habilidades blandas demostradas por el equipo durante las dinámicas y simulaciones de atención.
                     </figcaption>
                 </figure>
             </div>
@@ -960,202 +1077,300 @@
             <!-- B.3 Decálogo del Soporte -->
             <div class="panel-card" style="margin-bottom: 2rem;">
                 <h3 class="panel-title">Decálogo del Soporte: 10 Principios de Conducta Interpersonal</h3>
-            
                 <div class="decalogo-image-container" style="text-align: center; margin-top: 1.5rem;">
                     <img
                         src="img/decalogo.jpeg"
                         alt="Decálogo de Conducta Interpersonal del Técnico de Soporte"
                         class="decalogo-graphic"
-                        style="max-width: 100%; height: auto; border-radius: 0.5rem;>
+                        style="max-width: 100%; height: auto; border-radius: 0.5rem;"
+                    >
                 </div>
             </div>
-                        
- <!-- B.4 Infografía del Marco Teórico -->
+
+            <!-- B.4 Infografía del Marco Teórico -->
             <div class="panel-card" style="margin-bottom: 2rem;">
                 <h3 class="panel-title">Infografía del Marco Teórico (Goleman, Riggio y SayIT)</h3>
-            
                 <div class="infografia-image-container" style="text-align: center; margin-top: 1.5rem;">
                     <img
                         src="img/infografia.jpg"
                         alt="Infografía del Marco Teórico (Goleman, Riggio y SayIT)"
                         class="infografia-graphic"
-                        style="max-width: 100%; height: auto; border-radius: 0.5rem;>
-                </div>
-            </div>
-           
-            <h3 class="panel-title"></h3>
-            <div class="grid-marco">
-                <div class="marco-card marco-card-blue">
-                    <h4 class="marco-card-title">Capa 1 — Definición Teórica</h4>
-                    <p class="marco-card-text">
-                        <strong>Daniel Goleman (Inteligencia Emocional):</strong> Capacidad de reconocer, comprender y regular las emociones propias y ajenas (autoconciencia, autorregulación, empatía y habilidades sociales) para mantener el equilibrio ante tensiones.<br><br>
-                        <strong>Ronald E. Riggio (Habilidades Sociales):</strong> Competencias observables de comunicación verbal y no verbal (expresividad, sensibilidad y control social) para interactuar con claridad y manejar conflictos.<br><br>
-                        <strong>SayIT (Soft Skills para TI):</strong> Enfoque especializado para soporte tecnológico que combina empatía, escucha activa, lenguaje libre de tecnicismos y orientación al servicio para generar confianza.
-                    </p>
-                </div>
-                <div class="marco-card marco-card-emerald">
-                    <h4 class="marco-card-title">Capa 2 — Aplicación al Caso de la Fundación</h4>
-                    <p class="marco-card-text">
-                        <strong>Goleman en la Fundación:</strong> Ante el reclamo de un trabajador de sucursal frustrado por la lentitud de su equipo, el técnico regula sus propias emociones para no ponerse a la defensiva y valida la molestia del usuario.<br><br>
-                        <strong>Riggio en la Fundación:</strong> Al tratar con empleados que hicieron cambios sin permiso o movieron equipos en cuarentena, el técnico usa sensibilidad social y asertividad para explicar las normas sin culpabilizar.<br><br>
-                        <strong>SayIT en la Fundación:</strong> Durante la transición hacia el registro formal de solicitudes y la entrega de equipos del convenio, el técnico guía al personal en lenguaje cotidiano y cercano.
-                    </p>
-                </div>
-                <div class="marco-card marco-card-purple">
-                    <h4 class="marco-card-title">Capa 3 — Autoevaluación Personal</h4>
-                    <p class="marco-card-text">
-                        <strong>Compromiso individual de mejora:</strong><br><br>
-                        <em>"Al analizar la autorregulación y empatía de Goleman junto con el enfoque SayIT, reconozco que debo reforzar mi escucha activa y paciencia cuando atiendo a usuarios impacientes en momentos de alta carga, asegurándome de validar primero su frustración antes de pasar a explicar la solución."</em>
-                    </p>
+                        style="max-width: 100%; height: auto; border-radius: 0.5rem;"
+                    >
                 </div>
             </div>
         </section>
 
+       <!-- ========================================================= -->
+        <!-- PESTAÑA 4B: PARTE II · SOPORTE TÉCNICO                      -->
         <!-- ========================================================= -->
-        <!-- PESTAÑA 5: 1. CLASIFICACIÓN DEL SOPORTE TÉCNICO (ITIL 4)  -->
-        <!-- ========================================================= -->
-        <section id="tab-clasificacion" class="tab-panel" role="tabpanel" hidden>
-            <h2 class="section-title">📋 1. Clasificación del Soporte Técnico (ITIL 4)</h2>
+        <section id="tab-soporte-tecnico" class="tab-panel" role="tabpanel" hidden>
+            <h2 class="section-title">🛠️ Parte II · Soporte técnico</h2>
+            <h3 class="panel-title">Clasificación del soporte técnico</h3>
 
-            <h3 class="panel-title">1.1 Problemas Actuales Identificados en la Fundación</h3>
-            <div class="table-wrapper" style="margin-bottom: 2rem;">
-                <table class="sla-table">
-                    <thead>
-                        <tr>
-                            <th>Problema</th>
-                            <th>¿Incidente o problema? (ITIL)</th>
-                            <th>Naturaleza</th>
-                            <th>Consecuencia para la Fundación</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td class="cell-category">Equipos obsoletos (~18–20 unidades con 2–4 GB RAM y discos desgastados)</td>
-                            <td><strong>Problema</strong> (causa raíz: falta de renovación tecnológica y mantenimiento preventivo)</td>
-                            <td>Técnico</td>
-                            <td>Trabajadores no pueden ejecutar con eficiencia sus labores de contratación de servicios y planes vacacionales.</td>
-                        </tr>
-                        <tr>
-                            <td class="cell-category">Traslado de computadores durante la cuarentena sin registro ni control</td>
-                            <td><strong>Problema</strong> (causa raíz: ausencia de política de gestión de activos y configuración)</td>
-                            <td>Proceso</td>
-                            <td>Desconocimiento de la ubicación real de los ~40 equipos, dificultando auditorías, mantenimiento y asignación.</td>
-                        </tr>
-                        <tr>
-                            <td class="cell-category">Actualizaciones de software realizadas por usuarios sin autorización</td>
-                            <td><strong>Problema</strong> (causa raíz: falta de control de cambios y exceso de privilegios de administrador)</td>
-                            <td>Proceso / Técnico</td>
-                            <td>Incompatibilidades de aplicaciones, errores de controladores y fallas recurrentes en los puestos de trabajo.</td>
-                        </tr>
-                        <tr>
-                            <td class="cell-category">Fallas críticas en sucursales del interior que no se resuelven a distancia</td>
-                            <td><strong>Incidente</strong> (recurrente por falta de soporte local y equipos antiguos)</td>
-                            <td>Técnico / Proceso</td>
-                            <td>Paralización total de las actividades operativas y de atención al público en la sucursal afectada.</td>
-                        </tr>
-                        <tr>
-                            <td class="cell-category">Sobrecarga del Departamento de TI (2 personas para 4 sedes sin presupuesto)</td>
-                            <td><strong>Problema</strong> (causa raíz: déficit estructural de personal y ausencia de herramienta de tickets)</td>
-                            <td>Proceso / Comunicación</td>
-                            <td>Atención reactiva por llamadas, tiempos de espera elevados y frustración en los usuarios de las sedes.</td>
-                        </tr>
-                        <tr>
-                            <td class="cell-category">Firma del convenio de dotación sin plan de implementación ni soporte</td>
-                            <td><strong>Problema</strong> (causa raíz: falta de planificación de transición del servicio tecnológico)</td>
-                            <td>Proceso / Comunicación</td>
-                            <td>Riesgo de desorden en la recepción, configuración, distribución y soporte de los nuevos equipos.</td>
-                        </tr>
-                    </tbody>
-                </table>
+            <!-- 1.1 Problemas actuales identificados en el caso de estudio -->
+            <div class="panel-card" style="margin-bottom: 1.5rem;">
+                <h4 class="panel-title">1.1 Problemas actuales identificados en el caso de estudio</h4>
+
+                <div class="grid-marco" style="margin-bottom: 1.5rem;">
+                    <div class="marco-card marco-card-blue">
+                        <h4 class="marco-card-title">Equipos obsoletos</h4>
+                        <ul class="marco-card-text">
+                            <li><strong>¿Incidente o problema? (ITIL):</strong> Problema (causa raíz: falta de mantenimiento y equipos antiguos).</li>
+                            <li><strong>Naturaleza (técnico / proceso / comunicación):</strong> Técnico.</li>
+                            <li><strong>Consecuencia para la Fundación:</strong> Trabajadores no pueden hacer su trabajo de contratación de servicio.</li>
+                        </ul>
+                    </div>
+
+                    <div class="marco-card marco-card-emerald">
+                        <h4 class="marco-card-title">Traslado en cuarentena sin registro</h4>
+                        <ul class="marco-card-text">
+                            <li><strong>¿Incidente o problema? (ITIL):</strong> Problema (causa raíz: falta de control de activos y configuración).</li>
+                            <li><strong>Naturaleza (técnico / proceso / comunicación):</strong> Proceso.</li>
+                            <li><strong>Consecuencia para la Fundación:</strong> Desconocimiento de la ubicación real y estado de los 40 equipos entre sedes.</li>
+                        </ul>
+                    </div>
+
+                    <div class="marco-card marco-card-purple">
+                        <h4 class="marco-card-title">Actualizaciones y apps sin permiso</h4>
+                        <ul class="marco-card-text">
+                            <li><strong>¿Incidente o problema? (ITIL):</strong> Problema (causa raíz: exceso de privilegios y falta de control de cambios).</li>
+                            <li><strong>Naturaleza (técnico / proceso / comunicación):</strong> Proceso / Técnico.</li>
+                            <li><strong>Consecuencia para la Fundación:</strong> Fallos de drivers, lentitud e inestabilidad en los puestos operativos.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="inv-scroll-container inv-scroll-solo" id="soporte-1-1-scroll-box" title="Desliza o arrastra para explorar los problemas actuales">
+                    <table class="sla-table inv-table">
+                        <thead>
+                            <tr>
+                                <th class="inv-sticky-col">Problema actual</th>
+                                <th>¿Incidente o problema? (ITIL)</th>
+                                <th>Naturaleza</th>
+                                <th>Consecuencia para la Fundación</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="inv-sticky-col cell-category">Equipos obsoletos (2–4 GB RAM, discos desgastados y sistemas antiguos)</td>
+                                <td><strong>Problema</strong> (causa raíz: falta de mantenimiento y equipos antiguos)</td>
+                                <td>Técnico</td>
+                                <td>Trabajadores no pueden hacer su trabajo de contratación de servicio y planes vacacionales.</td>
+                            </tr>
+                            <tr>
+                                <td class="inv-sticky-col cell-category">Traslado en cuarentena sin registro</td>
+                                <td><strong>Problema</strong> (causa raíz: falta de control de activos y configuración)</td>
+                                <td>Proceso</td>
+                                <td>Desconocimiento de la ubicación real y estado operativo de los equipos entre las sedes.</td>
+                            </tr>
+                            <tr>
+                                <td class="inv-sticky-col cell-category">Actualizaciones y apps sin permiso</td>
+                                <td><strong>Problema</strong> (causa raíz: exceso de privilegios y falta de control de cambios)</td>
+                                <td>Proceso / Técnico</td>
+                                <td>Fallos de drivers, lentitud e inestabilidad en los puestos de trabajo.</td>
+                            </tr>
+                            <tr>
+                                <td class="inv-sticky-col cell-category">Fallas en sucursales del interior sin resolución remota inmediata</td>
+                                <td><strong>Incidente</strong> (interrupción recurrente agravada por equipos antiguos y soporte remoto limitado)</td>
+                                <td>Técnico / Proceso</td>
+                                <td>Demoras o paralización operativa en las sucursales regionales.</td>
+                            </tr>
+                            <tr>
+                                <td class="inv-sticky-col cell-category">Atención de fallas por llamadas sin registro ni seguimiento</td>
+                                <td><strong>Problema</strong> (causa raíz: inexistencia de mesa de ayuda y falta de trazabilidad)</td>
+                                <td>Proceso / Comunicación</td>
+                                <td>Pérdida de seguimiento de casos, demoras y poca visibilidad del soporte técnico.</td>
+                            </tr>
+                            <tr>
+                                <td class="inv-sticky-col cell-category">Recepción de convenio de equipos sin plan de implementación</td>
+                                <td><strong>Problema</strong> (causa raíz: falta de planificación de transición y despliegue tecnológico)</td>
+                                <td>Proceso / Comunicación</td>
+                                <td>Riesgo de desorden en la recepción, configuración, respaldo de datos y entrega de nuevos equipos.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
             </div>
 
-            <h3 class="panel-title">1.2 y 1.3 Problemas Técnicos Futuros ante la Recepción de Equipos del Convenio</h3>
-            <div class="table-wrapper">
-                <table class="sla-table">
-                    <thead>
-                        <tr>
-                            <th># / Problema Técnico Futuro</th>
-                            <th>¿Incidente o problema? (ITIL)</th>
-                            <th>Naturaleza</th>
-                            <th>Consecuencia para la Fundación</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td class="cell-category">1. Incompatibilidad de sistemas institucionales antiguos con el nuevo SO (Windows 11)</td>
-                            <td><strong>Problema</strong> (falta de pruebas previas de compatibilidad antes del despliegue)</td>
-                            <td>Técnico</td>
-                            <td>Bloqueo en la ejecución de aplicaciones internas de contratación y administración al migrar de puesto.</td>
-                        </tr>
-                        <tr>
-                            <td class="cell-category">2. Pérdida o extravío de archivos locales durante la migración desde equipos viejos</td>
-                            <td><strong>Incidente</strong> (interrupción operativa por ausencia de respaldo previo estandarizado)</td>
-                            <td>Proceso / Técnico</td>
-                            <td>Pérdida de contratos, listados de trabajadores y registros vacacionales no respaldados en red.</td>
-                        </tr>
-                        <tr>
-                            <td class="cell-category">3. Saturación del ancho de banda en las 4 sedes por descargas masivas de actualizaciones</td>
-                            <td><strong>Incidente</strong> (degradación abrupta de red por falta de gestión de parches centralizada)</td>
-                            <td>Técnico</td>
-                            <td>Caída o lentitud extrema del acceso a internet y del soporte remoto hacia las sucursales del interior.</td>
-                        </tr>
-                        <tr>
-                            <td class="cell-category">4. Fallas de fábrica (DOA - Dead on Arrival) o defectos en componentes nuevos</td>
-                            <td><strong>Incidente</strong> (falla puntual de hardware en equipos recién desembalados)</td>
-                            <td>Técnico</td>
-                            <td>Retraso en la puesta en marcha de puestos clave mientras se tramita la garantía con la empresa privada.</td>
-                        </tr>
-                        <tr>
-                            <td class="cell-category">5. Conflictos de direccionamiento IP o nombres duplicados en la red local (LAN)</td>
-                            <td><strong>Incidente</strong> (error de configuración al conectar equipos sin inventario de red)</td>
-                            <td>Técnico</td>
-                            <td>Pérdida de conectividad a carpetas compartidas, impresoras de red y acceso a sistemas internos.</td>
-                        </tr>
-                        <tr>
-                            <td class="cell-category">6. Incompatibilidad de controladores (drivers) con impresoras y escáneres antiguos</td>
-                            <td><strong>Problema</strong> (diferencia tecnológica entre periféricos heredados y equipos nuevos)</td>
-                            <td>Técnico</td>
-                            <td>Imposibilidad de imprimir planillas, comprobantes y contratos de planes turísticos en las sedes.</td>
-                        </tr>
-                        <tr>
-                            <td class="cell-category">7. Desconocimiento de los usuarios sobre el nuevo entorno operativo y herramientas</td>
-                            <td><strong>Problema</strong> (brecha de capacitación en la transición tecnológica)</td>
-                            <td>Comunicación</td>
-                            <td>Aumento exponencial de llamadas y tickets básicos al técnico de soporte, saturando la mesa de ayuda.</td>
-                        </tr>
-                        <tr>
-                            <td class="cell-category">8. Reaparición de instalaciones no autorizadas en los equipos nuevos</td>
-                            <td><strong>Problema</strong> (no restringir cuentas de usuario estándar desde la maquetación inicial)</td>
-                            <td>Proceso / Técnico</td>
-                            <td>Degradación temprana del rendimiento, vulnerabilidades de seguridad y pérdida de estandarización.</td>
-                        </tr>
-                        <tr>
-                            <td class="cell-category">9. Demora en traslado, configuración y soporte en las 3 sucursales del interior</td>
-                            <td><strong>Problema</strong> (limitación logística de 2 personas sin soporte remoto preinstalado)</td>
-                            <td>Proceso</td>
-                            <td>Equipos nuevos almacenados sin instalar en regiones o incapacidad de asistirlos a distancia.</td>
-                        </tr>
-                        <tr>
-                            <td class="cell-category">10. Vacíos en la ejecución de garantías con la empresa privada proveedora</td>
-                            <td><strong>Problema</strong> (ausencia de protocolo de actas de entrega, seriales y niveles de garantía)</td>
-                            <td>Proceso / Comunicación</td>
-                            <td>Pérdida de cobertura de soporte del proveedor ante fallas tempranas de hardware.</td>
-                        </tr>
-                    </tbody>
-                </table>
+            <!-- 1.2 Problemas técnicos futuros al recibir los nuevos equipos del convenio -->
+            <div class="panel-card" style="margin-bottom: 1.5rem;">
+                <h4 class="panel-title">1.2 Problemas técnicos futuros al recibir los nuevos equipos del convenio</h4>
+                <p class="marco-card-text" style="margin-bottom: 1rem;">
+                    Al incorporarse los nuevos equipos del convenio en la <strong>Fundación Nacional por el Turismo Social en Venezuela</strong>, pueden presentarse los siguientes <strong>11 problemas técnicos futuros</strong>:
+                </p>
+                <ol class="marco-card-text" style="padding-left: 1.25rem; margin: 0;">
+                    <li style="margin-bottom: 0.45rem;"><strong>Incompatibilidad de sistemas o aplicaciones internas</strong> con la nueva versión del sistema operativo o controladores.</li>
+                    <li style="margin-bottom: 0.45rem;"><strong>Pérdida o desincronización de archivos locales</strong> al migrar información desde los equipos antiguos hacia los nuevos.</li>
+                    <li style="margin-bottom: 0.45rem;"><strong>Saturación de red por descargas masivas de actualizaciones</strong> al conectar varios equipos nuevos de forma simultánea.</li>
+                    <li style="margin-bottom: 0.45rem;"><strong>Fallas de fábrica o componentes defectuosos (DOA)</strong> en unidades recién recibidas del convenio.</li>
+                    <li style="margin-bottom: 0.45rem;"><strong>Conflictos de IP o nombres duplicados en la red local</strong> al integrar las nuevas estaciones sin planificación previa.</li>
+                    <li style="margin-bottom: 0.45rem;"><strong>Incompatibilidad con impresoras, escáneres o periféricos existentes</strong> en las áreas de contratación y administración.</li>
+                    <li style="margin-bottom: 0.45rem;"><strong>Configuración de seguridad o permisos mal ajustados</strong> (cuentas sin restricción adecuada o políticas mal aplicadas).</li>
+                    <li style="margin-bottom: 0.45rem;"><strong>Falta de agentes de soporte remoto o inventario en los equipos nuevos</strong> antes de enviarlos a las sucursales.</li>
+                    <li style="margin-bottom: 0.45rem;"><strong>Sobrecalentamiento o fallos eléctricos por tomas o reguladores deficientes</strong> en los puestos de trabajo.</li>
+                    <li style="margin-bottom: 0.45rem;"><strong>Corrupción de imagen o fallos en el arranque</strong> durante la clonación o despliegue masivo de software base.</li>
+                    <li style="margin-bottom: 0.45rem;"><strong>Desactualización de antivirus o certificados de seguridad</strong> en los equipos recién desplegados.</li>
+                </ol>
+            </div>
+
+            <!-- 1.3 Clasificación de los problemas futuros y sustento en el marco teórico -->
+            <div class="panel-card" style="margin-bottom: 1.5rem;">
+                <h4 class="panel-title">1.3 Clasificación de los problemas futuros y sustento en el marco teórico</h4>
+
+                <div class="inv-scroll-container inv-scroll-solo" id="soporte-1-3-scroll-box" title="Desliza o arrastra para explorar la clasificación de problemas futuros">
+                    <table class="sla-table inv-table">
+                        <thead>
+                            <tr>
+                                <th class="inv-sticky-col">#</th>
+                                <th>Problema técnico futuro</th>
+                                <th>¿Incidente o problema? (ITIL)</th>
+                                <th>Naturaleza</th>
+                                <th>Consecuencia para la Fundación</th>
+                                <th>Sustento en el marco teórico</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="inv-sticky-col cell-category">1</td>
+                                <td class="cell-category">Incompatibilidad de sistemas o aplicaciones internas con el nuevo SO o drivers</td>
+                                <td><strong>Problema</strong> (causa raíz: falta de pruebas de compatibilidad previas al despliegue)</td>
+                                <td>Técnico</td>
+                                <td>Los trabajadores no pueden abrir o usar herramientas clave para la contratación de servicios.</td>
+                                <td><span class="inv-badge inv-badge-operativo">ITIL 4</span> <em>Gestión de Problemas</em> y <em>Gestión de Cambios</em>: exige evaluar y probar cambios antes de liberarlos.</td>
+                            </tr>
+                            <tr>
+                                <td class="inv-sticky-col cell-category">2</td>
+                                <td class="cell-category">Pérdida o desincronización de archivos locales durante la migración de datos</td>
+                                <td><strong>Incidente</strong> (pérdida o indisponibilidad puntual de archivos al migrar un puesto)</td>
+                                <td>Técnico / Proceso</td>
+                                <td>Pérdida de documentos, planillas o soportes de contratación si no hubo respaldo previo verificado.</td>
+                                <td><span class="inv-badge inv-badge-operativo">ITIL 4</span> (<em>Incidentes</em> y <em>Continuidad</em>) · <span class="inv-badge inv-badge-fallas">COBIT</span> (<em>DSS04</em>): resguardan la información crítica ante interrupciones.</td>
+                            </tr>
+                            <tr>
+                                <td class="inv-sticky-col cell-category">3</td>
+                                <td class="cell-category">Saturación de red por descargas masivas de actualizaciones al encender equipos nuevos</td>
+                                <td><strong>Incidente</strong> (degradación abrupta del rendimiento de red en la sede o sucursal)</td>
+                                <td>Técnico</td>
+                                <td>Lentitud o caídas de conexión que afectan el acceso a sistemas y la comunicación entre sedes.</td>
+                                <td><span class="inv-badge inv-badge-operativo">ITIL 4</span> <em>Gestión de Eventos</em> y <em>Gestión de la Capacidad y el Rendimiento</em>: anticipa cuellos de botella en red.</td>
+                            </tr>
+                            <tr>
+                                <td class="inv-sticky-col cell-category">4</td>
+                                <td class="cell-category">Fallas de fábrica o componentes defectuosos (DOA) en equipos del convenio</td>
+                                <td><strong>Incidente</strong> (falla puntual de hardware en un equipo recién entregado)</td>
+                                <td>Técnico</td>
+                                <td>El puesto asignado queda inoperativo hasta diagnosticar y tramitar el cambio o garantía.</td>
+                                <td><span class="inv-badge inv-badge-operativo">ITIL 4</span> (<em>Incidentes</em>) · <span class="inv-badge inv-badge-critico">ISO/IEC 20000-1</span>: registro, diagnóstico y trazabilidad con proveedores.</td>
+                            </tr>
+                            <tr>
+                                <td class="inv-sticky-col cell-category">5</td>
+                                <td class="cell-category">Conflictos de IP o nombres duplicados en la red local al conectar nuevos equipos</td>
+                                <td><strong>Incidente</strong> (pérdida de conectividad o acceso intermitente a red e impresoras)</td>
+                                <td>Técnico</td>
+                                <td>El trabajador queda sin acceso a carpetas compartidas, red o sistemas institucionales.</td>
+                                <td><span class="inv-badge inv-badge-operativo">ITIL 4</span> <em>Gestión de Incidentes</em> y <em>Gestión de la Configuración</em>: asocia cada equipo a un registro controlado.</td>
+                            </tr>
+                            <tr>
+                                <td class="inv-sticky-col cell-category">6</td>
+                                <td class="cell-category">Incompatibilidad con impresoras, escáneres o periféricos existentes</td>
+                                <td><strong>Problema</strong> (causa raíz: brecha de compatibilidad entre periféricos actuales y equipos nuevos)</td>
+                                <td>Técnico</td>
+                                <td>Imposibilidad de imprimir o escanear documentos de contratación y atención al usuario.</td>
+                                <td><span class="inv-badge inv-badge-operativo">ITIL 4</span> <em>Gestión de Problemas</em>: identifica la causa estructural de incompatibilidad entre componentes.</td>
+                            </tr>
+                            <tr>
+                                <td class="inv-sticky-col cell-category">7</td>
+                                <td class="cell-category">Configuración de seguridad o permisos mal ajustados en los equipos nuevos</td>
+                                <td><strong>Problema</strong> (causa raíz: falta de estandarización de perfiles y controles de acceso)</td>
+                                <td>Técnico / Proceso</td>
+                                <td>Riesgo de cambios no autorizados, malware o restricciones que bloquean tareas legítimas.</td>
+                                <td><span class="inv-badge inv-badge-fallas">COBIT</span> <em>DSS05: Servicios de seguridad</em>: establece controles de acceso y privilegios alineados con el riesgo.</td>
+                            </tr>
+                            <tr>
+                                <td class="inv-sticky-col cell-category">8</td>
+                                <td class="cell-category">Falta de agentes de soporte remoto o registro de inventario en equipos nuevos</td>
+                                <td><strong>Problema</strong> (causa raíz: ausencia de checklist de puesta a punto antes de despachar a sucursales)</td>
+                                <td>Proceso / Técnico</td>
+                                <td>Demoras para atender a distancia y falta de control sobre dónde quedó cada equipo nuevo.</td>
+                                <td><span class="inv-badge inv-badge-critico">ISO/IEC 20000-1</span> (<em>Configuración</em>) · <span class="inv-badge inv-badge-operativo">ITIL 4</span> (<em>Mesa de Servicio</em>): trazabilidad y soporte eficaz.</td>
+                            </tr>
+                            <tr>
+                                <td class="inv-sticky-col cell-category">9</td>
+                                <td class="cell-category">Sobrecalentamiento o fallos eléctricos por tomas o reguladores deficientes</td>
+                                <td><strong>Incidente</strong> (apagones o reinicios inesperados del equipo en el puesto)</td>
+                                <td>Técnico</td>
+                                <td>Interrupción repentina del trabajo y posible daño a componentes o archivos abiertos.</td>
+                                <td><span class="inv-badge inv-badge-operativo">ITIL 4</span> <em>Gestión de la Disponibilidad</em> e <em>Incidentes</em>: verifica condiciones físicas para sostener la operación.</td>
+                            </tr>
+                            <tr>
+                                <td class="inv-sticky-col cell-category">10</td>
+                                <td class="cell-category">Corrupción de imagen o fallos en el arranque durante el despliegue masivo</td>
+                                <td><strong>Problema</strong> (causa raíz: imagen base defectuosa o proceso de clonación sin validación)</td>
+                                <td>Técnico / Proceso</td>
+                                <td>Varios equipos nuevos no inician o presentan errores al entregarlos a los usuarios.</td>
+                                <td><span class="inv-badge inv-badge-operativo">ITIL 4</span> <em>Gestión de la Liberación y el Despliegue</em>: exige validar la imagen antes de replicarla en producción.</td>
+                            </tr>
+                            <tr>
+                                <td class="inv-sticky-col cell-category">11</td>
+                                <td class="cell-category">Desactualización de antivirus o certificados de seguridad en equipos recién instalados</td>
+                                <td><strong>Problema</strong> (causa raíz: imagen base desactualizada o falta de sincronización de fecha/políticas)</td>
+                                <td>Técnico / Proceso</td>
+                                <td>Bloqueo de sitios/sistemas o exposición a amenazas al conectarse a la red institucional.</td>
+                                <td><span class="inv-badge inv-badge-fallas">COBIT</span> (<em>DSS05</em>) · <span class="inv-badge inv-badge-critico">ISO/IEC 20000-1</span> (<em>Seguridad de la información</em>): protecciones vigentes.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
             </div>
         </section>
-
-        <!-- ========================================================= -->
+       <!-- ========================================================= -->
         <!-- PESTAÑA 6: 2. TABLAS DE SLA POR CATEGORÍA DE ATENCIÓN     -->
         <!-- ========================================================= -->
         <section id="tab-sla" class="tab-panel" role="tabpanel" hidden>
-            <h2 class="section-title">🛠️ 2. Tablas de SLA por Categoría de Atención</h2>
+            <h2 class="section-title">🛠️ Parte II Soporte Técnico</h2>
 
-            <div class="table-wrapper">
-                <table class="sla-table">
+            <h3 class="panel-title">SLA (Service Level Agreement, o acuerdo de nivel de servicio) por categoría de atención</h3>
+
+            <!-- Barra de búsqueda y filtros interactivos (estilo Inventario) -->
+            <div class="inv-controls">
+                <div class="inv-search-box">
+                    <input
+                        type="search"
+                        id="sla-search-input"
+                        class="inv-search-input"
+                        placeholder="🔎 Buscar por problema, categoría (Hardware, Software, Redes...), prioridad o escalamiento..."
+                        aria-label="Buscar en la matriz de SLA"
+                    >
+                </div>
+
+                <div class="inv-filters">
+                    <select id="sla-filter-categoria" class="inv-select" aria-label="Filtrar por categoría de SLA">
+                        <option value="all">📂 Todas las categorías (16)</option>
+                        <option value="Hardware">🖥️ Hardware (4)</option>
+                        <option value="Software">💿 Software (4)</option>
+                        <option value="Redes y Conectividad">🌐 Redes y Conectividad (4)</option>
+                        <option value="Soporte Remoto">📡 Soporte Remoto (4)</option>
+                    </select>
+
+                    <select id="sla-filter-prioridad" class="inv-select" aria-label="Filtrar por prioridad de SLA">
+                        <option value="all">⚡ Todas las prioridades</option>
+                        <option value="Crítico">🔴 Crítico (4)</option>
+                        <option value="Alto">🟠 Alto (4)</option>
+                        <option value="Medio">🟡 Medio (4)</option>
+                        <option value="Bajo">🟢 Bajo (4)</option>
+                    </select>
+
+                    <span id="sla-counter" class="inv-counter">Mostrando 16 de 16 acuerdos SLA</span>
+                </div>
+            </div>
+
+            <!-- Tabla unificada con arrastre horizontal -->
+            <div class="inv-scroll-container inv-scroll-solo" id="sla-scroll-box" title="Desliza o arrastra para explorar los 16 acuerdos SLA">
+                <table class="sla-table inv-table" id="sla-table">
                     <thead>
                         <tr>
+                            <th class="inv-sticky-col">Problema</th>
                             <th>Categoría</th>
                             <th>Prioridad</th>
                             <th>Impacto a usuarios (cuántos)</th>
@@ -1166,8 +1381,10 @@
                         </tr>
                     </thead>
                     <tbody>
-                        <tr>
-                            <td class="cell-category">Hardware</td>
+                        <!-- HARDWARE -->
+                        <tr data-categoria="Hardware" data-prioridad="Crítico">
+                            <td class="inv-sticky-col cell-category">Falla crítica de servidor local, equipo central o caída de hardware que detiene toda una sede</td>
+                            <td><strong>Hardware</strong></td>
                             <td><span class="priority-critical">Crítico</span></td>
                             <td>Alto (Sede completa o &gt;10 usuarios sin operar)</td>
                             <td>Alta</td>
@@ -1175,136 +1392,157 @@
                             <td>2 horas (Sede) / 24 horas (Interior)</td>
                             <td>Ing. en Sistemas (Jefe de TI) / Proveedor Convenio</td>
                         </tr>
-                        <tr>
-                            <td class="cell-category">Hardware</td>
+                        <tr data-categoria="Hardware" data-prioridad="Alto">
+                            <td class="inv-sticky-col cell-category">Falla de equipo o componente en un área completa (contratación o administración)</td>
+                            <td><strong>Hardware</strong></td>
                             <td><span class="priority-high">Alto</span></td>
-                            <td>Medio-Alto (Departamento completo: 4 a 9 usuarios)</td>
+                            <td>Medio-Alto (4 a 9 usuarios)</td>
                             <td>Alta</td>
                             <td>30 min</td>
                             <td>4 horas</td>
                             <td>Ing. en Sistemas (Jefe de TI)</td>
                         </tr>
-                        <tr>
-                            <td class="cell-category">Hardware</td>
+                        <tr data-categoria="Hardware" data-prioridad="Medio">
+                            <td class="inv-sticky-col cell-category">Falla de hardware en 1 a 3 puestos con posibilidad de equipo alterno</td>
+                            <td><strong>Hardware</strong></td>
                             <td><span class="priority-medium">Medio</span></td>
-                            <td>Bajo-Medio (1 a 3 usuarios con equipo alterno)</td>
+                            <td>Bajo-Medio (1 a 3 usuarios)</td>
                             <td>Intermedia</td>
                             <td>2 horas</td>
                             <td>24 horas</td>
                             <td>Ing. en Sistemas (Jefe de TI)</td>
                         </tr>
-                        <tr>
-                            <td class="cell-category">Hardware</td>
+                        <tr data-categoria="Hardware" data-prioridad="Bajo">
+                            <td class="inv-sticky-col cell-category">Falla menor de periférico secundario o ruido de ventilador sin apagones</td>
+                            <td><strong>Hardware</strong></td>
                             <td><span class="priority-low">Bajo</span></td>
-                            <td>Bajo (1 usuario, falla estética o periférico secundario)</td>
+                            <td>Bajo (1 usuario)</td>
                             <td>Baja</td>
                             <td>8 horas</td>
                             <td>72 horas</td>
                             <td>Ing. en Sistemas (revisión semanal)</td>
                         </tr>
-                        <tr>
-                            <td class="cell-category">Software</td>
+
+                        <!-- SOFTWARE -->
+                        <tr data-categoria="Software" data-prioridad="Crítico">
+                            <td class="inv-sticky-col cell-category">Caída o bloqueo general del sistema operativo o aplicación central</td>
+                            <td><strong>Software</strong></td>
                             <td><span class="priority-critical">Crítico</span></td>
-                            <td>Alto (Todos los usuarios / caída de sistema central)</td>
+                            <td>Alto (Todos los usuarios / operación detenida)</td>
                             <td>Alta</td>
                             <td>15 min</td>
                             <td>1 hora</td>
                             <td>Ing. en Sistemas (Jefe de TI)</td>
                         </tr>
-                        <tr>
-                            <td class="cell-category">Software</td>
+                        <tr data-categoria="Software" data-prioridad="Alto">
+                            <td class="inv-sticky-col cell-category">Error de software, perfil corrupto o conflicto de drivers en contratación o finanzas</td>
+                            <td><strong>Software</strong></td>
                             <td><span class="priority-high">Alto</span></td>
-                            <td>Medio-Alto (Área de contratación o finanzas: 4–8 usuarios)</td>
+                            <td>Medio-Alto (4 a 8 usuarios)</td>
                             <td>Alta</td>
                             <td>30 min</td>
                             <td>3 horas</td>
                             <td>Ing. en Sistemas (Jefe de TI)</td>
                         </tr>
-                        <tr>
-                            <td class="cell-category">Software</td>
+                        <tr data-categoria="Software" data-prioridad="Medio">
+                            <td class="inv-sticky-col cell-category">Error puntual en aplicación ofimática, navegador o actualización en 1 a 3 estaciones</td>
+                            <td><strong>Software</strong></td>
                             <td><span class="priority-medium">Medio</span></td>
-                            <td>Bajo-Medio (1 a 3 usuarios con error de aplicación)</td>
+                            <td>Bajo-Medio (1 a 3 usuarios)</td>
                             <td>Intermedia</td>
                             <td>2 horas</td>
                             <td>8 horas</td>
                             <td>Ing. en Sistemas (Jefe de TI)</td>
                         </tr>
-                        <tr>
-                            <td class="cell-category">Software</td>
+                        <tr data-categoria="Software" data-prioridad="Bajo">
+                            <td class="inv-sticky-col cell-category">Solicitud de instalación autorizada o ajuste menor sin bloqueo operativo</td>
+                            <td><strong>Software</strong></td>
                             <td><span class="priority-low">Bajo</span></td>
-                            <td>Bajo (1 usuario: solicitud de actualización o paquete)</td>
+                            <td>Bajo (1 usuario)</td>
                             <td>Baja</td>
                             <td>24 horas</td>
                             <td>48 horas</td>
                             <td>Ing. en Sistemas (control de cambios)</td>
                         </tr>
-                        <tr>
-                            <td class="cell-category">Redes y Conectividad</td>
+
+                        <!-- REDES Y CONECTIVIDAD -->
+                        <tr data-categoria="Redes y Conectividad" data-prioridad="Crítico">
+                            <td class="inv-sticky-col cell-category">Caída total de internet, enlace WAN o red local en Sede Principal o sucursal</td>
+                            <td><strong>Redes y Conectividad</strong></td>
                             <td><span class="priority-critical">Crítico</span></td>
-                            <td>Alto (Sede Principal completa o sucursal incomunicada)</td>
+                            <td>Alto (Sede completa o sucursal incomunicada)</td>
                             <td>Alta</td>
                             <td>10 min</td>
                             <td>2 horas</td>
                             <td>Ing. en Sistemas + Proveedor ISP</td>
                         </tr>
-                        <tr>
-                            <td class="cell-category">Redes y Conectividad</td>
+                        <tr data-categoria="Redes y Conectividad" data-prioridad="Alto">
+                            <td class="inv-sticky-col cell-category">Pérdida de red o acceso a carpetas compartidas/impresoras en un piso o grupo amplio</td>
+                            <td><strong>Redes y Conectividad</strong></td>
                             <td><span class="priority-high">Alto</span></td>
-                            <td>Medio-Alto (Un piso completo o grupo de 5–10 usuarios)</td>
+                            <td>Medio-Alto (5 a 10 usuarios)</td>
                             <td>Alta</td>
                             <td>20 min</td>
                             <td>3 horas</td>
                             <td>Ing. en Sistemas (Jefe de TI)</td>
                         </tr>
-                        <tr>
-                            <td class="cell-category">Redes y Conectividad</td>
+                        <tr data-categoria="Redes y Conectividad" data-prioridad="Medio">
+                            <td class="inv-sticky-col cell-category">Intermitencia de conexión, cableado defectuoso o conflicto de IP en 1 a 3 puestos</td>
+                            <td><strong>Redes y Conectividad</strong></td>
                             <td><span class="priority-medium">Medio</span></td>
-                            <td>Bajo-Medio (1 a 3 usuarios con intermitencia o punto red)</td>
+                            <td>Bajo-Medio (1 a 3 usuarios)</td>
                             <td>Intermedia</td>
                             <td>1 hora</td>
                             <td>6 horas</td>
                             <td>Ing. en Sistemas (Jefe de TI)</td>
                         </tr>
-                        <tr>
-                            <td class="cell-category">Redes y Conectividad</td>
+                        <tr data-categoria="Redes y Conectividad" data-prioridad="Bajo">
+                            <td class="inv-sticky-col cell-category">Solicitud de punto de red, revisión preventiva o ajuste menor de conectividad</td>
+                            <td><strong>Redes y Conectividad</strong></td>
                             <td><span class="priority-low">Bajo</span></td>
-                            <td>Bajo (1 usuario: solicitud de punto de red o ajuste menor)</td>
+                            <td>Bajo (1 usuario)</td>
                             <td>Baja</td>
                             <td>12 horas</td>
                             <td>48 horas</td>
                             <td>Ing. en Sistemas (planificación mensual)</td>
                         </tr>
-                        <tr>
-                            <td class="cell-category">Soporte Remoto</td>
+
+                        <!-- SOPORTE REMOTO -->
+                        <tr data-categoria="Soporte Remoto" data-prioridad="Crítico">
+                            <td class="inv-sticky-col cell-category">Sucursal del interior (Anzoátegui, Lara o Guárico) paralizada sin atención remota</td>
+                            <td><strong>Soporte Remoto</strong></td>
                             <td><span class="priority-critical">Crítico</span></td>
-                            <td>Alto (Sucursal completa del interior paralizada: 7–8 usuarios)</td>
+                            <td>Alto (Sucursal completa: 7 a 8 usuarios)</td>
                             <td>Alta</td>
                             <td>15 min</td>
                             <td>2 horas</td>
                             <td>Ing. en Sistemas + Coordinador Regional</td>
                         </tr>
-                        <tr>
-                            <td class="cell-category">Soporte Remoto</td>
+                        <tr data-categoria="Soporte Remoto" data-prioridad="Alto">
+                            <td class="inv-sticky-col cell-category">Varios trabajadores de una sucursal sin acceso a sistemas o herramientas remotas</td>
+                            <td><strong>Soporte Remoto</strong></td>
                             <td><span class="priority-high">Alto</span></td>
-                            <td>Medio-Alto (3 a 6 usuarios de sucursal sin acceso a sistemas)</td>
+                            <td>Medio-Alto (3 a 6 usuarios)</td>
                             <td>Alta</td>
                             <td>30 min</td>
                             <td>4 horas</td>
                             <td>Ing. en Sistemas (Jefe de TI)</td>
                         </tr>
-                        <tr>
-                            <td class="cell-category">Soporte Remoto</td>
+                        <tr data-categoria="Soporte Remoto" data-prioridad="Medio">
+                            <td class="inv-sticky-col cell-category">Falla de configuración remota o agente desconectado en 1 o 2 usuarios</td>
+                            <td><strong>Soporte Remoto</strong></td>
                             <td><span class="priority-medium">Medio</span></td>
-                            <td>Bajo-Medio (1 a 2 usuarios remotos con falla de configuración)</td>
+                            <td>Bajo-Medio (1 a 2 usuarios)</td>
                             <td>Intermedia</td>
                             <td>2 horas</td>
                             <td>8 horas</td>
                             <td>Ing. en Sistemas (Jefe de TI)</td>
                         </tr>
-                        <tr>
-                            <td class="cell-category">Soporte Remoto</td>
+                        <tr data-categoria="Soporte Remoto" data-prioridad="Bajo">
+                            <td class="inv-sticky-col cell-category">Asistencia guiada remota, verificación de respaldo o mantenimiento programado</td>
+                            <td><strong>Soporte Remoto</strong></td>
                             <td><span class="priority-low">Bajo</span></td>
-                            <td>Bajo (1 usuario remoto: consulta guiada o mantenimiento)</td>
+                            <td>Bajo (1 usuario)</td>
                             <td>Baja</td>
                             <td>12 horas</td>
                             <td>48 horas</td>
@@ -1314,6 +1552,23 @@
                 </table>
             </div>
 
+            <p class="sla-note" style="margin-top: 0.75rem;">
+                ↔️ <em>Consejo: Puedes filtrar por categoría o prioridad, usar el buscador superior o arrastrar la tabla horizontalmente.</em>
+            </p>
+
+            <div class="decalogo-box" style="margin-top: 1.5rem;">
+                <p class="decalogo-text">
+                    <strong>2.2 Justificación de los tiempos asignados (ITIL 4 e ISO/IEC 20000):</strong> Los tiempos de respuesta y resolución fueron establecidos aplicando la práctica de <em>Gestión de Incidentes de ITIL 4</em>, priorizando los casos a partir del cruce entre el <strong>impacto</strong> (cantidad de trabajadores o sedes afectadas y efecto en las labores de contratación y atención turística) y la <strong>urgencia</strong> operativa, adaptándolos a la capacidad real del equipo de TI que atiende las cuatro sedes. Asimismo, bajo <em>ISO/IEC 20000-1</em>, estos acuerdos sirven como <strong>evidencia documental formal</strong> del compromiso de servicio entre Tecnología y las áreas de la Fundación para su seguimiento y auditoría.
+                </p>
+            </div>
+
+            <div class="audit-box" style="margin-top: 1rem;">
+                <h3 class="audit-title">2.3 Nota ante Incumplimiento del SLA (ITIL 4, ISO/IEC 20000 y COBIT)</h3>
+                <p class="audit-quote">
+                    Si un ticket supera el 80 % del tiempo previsto o incumple el SLA acordado, se ejecuta el <strong>escalado</strong> desde el Técnico en Informática hacia el <strong>Ingeniero en Sistemas (Jefe de TI)</strong> —y al proveedor o ISP si aplica—, se deja el <strong>registro</strong> obligatorio del motivo del retraso en la bitácora del ticket y se realiza la <strong>revisión con el Jefe de TI</strong> para tomar medidas correctivas. Este procedimiento se apoya en <strong>ITIL 4</strong> (priorización por impacto y urgencia y gestión de incidentes/escalamientos), <strong>ISO/IEC 20000-1</strong> (documentación y cumplimiento de acuerdos de nivel de servicio) y <strong>COBIT</strong> (control de riesgos por incumplimiento).
+                </p>
+            </div>
+       
             <div class="decalogo-box" style="margin-top: 1.5rem;">
                 <p class="decalogo-text">
                     <strong>2.2 Justificación de los tiempos asignados (ITIL 4 e ISO/IEC 20000):</strong> Los tiempos de respuesta y resolución fueron establecidos aplicando la práctica de <em>Gestión de Incidentes de ITIL 4</em>, la cual determina la prioridad a partir del cruce entre el <strong>impacto operativo</strong> (cantidad de trabajadores o sedes afectadas) y la <strong>urgencia</strong> con la que la Fundación requiere restablecer sus procesos de contratación y atención turística, ajustando los plazos a la capacidad real de un equipo de solo dos personas (Ingeniero y Técnico) que atiende cuatro sedes. Asimismo, conforme a la norma <em>ISO/IEC 20000-1</em>, estos acuerdos se formalizan como evidencia documental verificable entre el Departamento de Tecnología y las gerencias de la Fundación.
@@ -1603,7 +1858,7 @@
     <footer class="footer">
         <p class="footer-copy">© 2026 Proyecto Sociotecnológico I — Fundación Nacional por el Turismo Social en Venezuela.</p>
         <p class="footer-copy"><strong>Universidad Nacional Experimental de las Telecomunicaciones e Informática (UNETI)</strong></p>
-        <p class="footer-sub"><strong>Autores:</strong> Keimer Vergara V-29.756.427 — Rubén Guerrero V-29.611.472 — Jennifer Moreno V-27.080.263  —  Paola Maica V-28.148.531</p>
+        <p class="footer-sub"><strong>Autores:</strong> Keimer Vergara V-29.756.427 — Rubén Guerrero V-29.611.472 — Jennifer Moreno V-27.080.263 — Paola Maica V-28.148.531</p>
     </footer>
 
 </body>
