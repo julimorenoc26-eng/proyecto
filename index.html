@@ -68,7 +68,7 @@
                                 data-tab="sla"
                                 aria-selected="false"
                             >
-                            SLA (Service Level Agreement, o acuerdo de nivel de servicio) por categoría de atención
+                            SLA (Service Level Agreement) por categoría de atención
                             </button>
 <button
                                 type="button"
@@ -114,18 +114,28 @@
         <!-- Menú desplegable en móvil -->
         <div id="mobile-menu" class="mobile-menu">
             <div class="mobile-menu-list">
-                <button type="button" class="mobile-menu-link active" data-tab="inicio">Inicio (Portada)</button>
+                <button type="button" class="mobile-menu-link active" data-tab="inicio">Inicio</button>
                 <button type="button" class="mobile-menu-link" data-tab="identidad">Identidad Institucional</button>
                 <button type="button" class="mobile-menu-link" data-tab="diagnostico">Diagnóstico e Inventario</button>
+                <button type="button" class="mobile-menu-link dropdown-trigger" data-subtabs="subtabs-sesion-1">Sesión Didáctica 1 ▾</button>
                 <div class="mobile-subtabs-list" role="group" aria-label="Subpestañas Sesión Didáctica 1">
                     <button type="button" class="mobile-menu-link subtab-link" data-tab="habilidades-tecnicas">
-                        Parte I · A. Habilidades Técnicas
+                     Habilidades Técnicas
                     </button>
                     <button type="button" class="mobile-menu-link subtab-link" data-tab="habilidades-blandas">
-                        Parte I · B. Habilidades Blandas
+                     Habilidades Blandas
                     </button>
                     <button type="button" class="mobile-menu-link subtab-link" data-tab="soporte-tecnico">
-                        Parte II · Clasificación del Soporte Técnico
+                    Clasificación del Soporte Técnico
+                    </button>
+                    <button type="button" class="mobile-menu-link subtab-link" data-tab="sla">
+                    SLA (Service Level Agreement) por categoría de atención
+                    </button>
+                    <button type="button" class="mobile-menu-link subtab-link" data-tab="metricas">
+                    Estadísticas de Los servicios
+                    </button>
+                    <button type="button" class="mobile-menu-link subtab-link" data-tab="marco">
+                    Marco teórico al soporte técnico
                     </button>
                 </div>
                 
@@ -244,12 +254,12 @@
             <div class="grid-marco" style="margin-bottom: 1.5rem;">
                 <div class="marco-card marco-card-blue">
                     <h4 class="marco-card-title">Software de Atención de Fallas</h4>
-                    <p class="marco-card-text"><strong>Situación actual:</strong> Inexistente; las solicitudes se reciben por llamadas telefónicas sin registro ni trazabilidad.<br><strong>Propuesta:</strong> Implementación de <strong>GLPI</strong> (software libre) para mesa de ayuda, tickets e inventario.</p>
+                    <p class="marco-card-text"><strong>Situación actual:</strong> Inexistente; las solicitudes se reciben por llamadas telefónicas sin registro ni trazabilidad.</p>
                 </div>
                 <div class="marco-card marco-card-emerald">
                     <h4 class="marco-card-title">Esquema de Atención al Usuario</h4>
                     <ul class="marco-card-text">
-                        <li><strong>1) Recepción y registro en GLPI.</strong></li>
+                        <li><strong>1) Recepción y registro formal del reporte (bitácora/formulario de control).</strong></li>
                         <li><strong>2) Clasificación por impacto/urgencia.</strong></li>
                         <li><strong>3) Atención Nivel 1 (Técnico: remoto/presencial).</strong></li>
                         <li><strong>4) Escalamiento Nivel 2 (Ing. Sistemas).</strong></li>
@@ -459,7 +469,7 @@
                             <td>Intel Core i5-6500</td>
                             <td>8 GB DDR4 / SSD 256 GB</td>
                             <td><span class="inv-os-pill">Windows 10 Pro</span></td>
-                            <td><span class="inv-badge inv-badge-operativo">Operativo</span> Buen rendimiento; requiere actualización de inventario en GLPI.</td>
+                            <td><span class="inv-badge inv-badge-operativo">Operativo</span> Buen rendimiento; requiere actualización en la ficha de inventario institucional.</td>
                         </tr>
                         <tr data-sede="pb" data-estado="inv-badge-operativo">
                             <td class="inv-sticky-col cell-category"><strong>EQ-14</strong></td>
@@ -499,7 +509,7 @@
                             <td>Intel Core i5-6500</td>
                             <td>8 GB DDR4 / SSD 256 GB</td>
                             <td><span class="inv-os-pill">Windows 10 / Linux</span></td>
-                            <td><span class="inv-badge inv-badge-operativo">Operativo</span> Estación principal de administración de red y servidor local GLPI.</td>
+                            <td><span class="inv-badge inv-badge-operativo">Operativo</span> Estación principal de administración de red y soporte técnico central.</td>
                         </tr>
                         <tr data-sede="pb" data-estado="inv-badge-operativo">
                             <td class="inv-sticky-col cell-category"><strong>EQ-18</strong></td>
@@ -768,7 +778,7 @@
                             </tr>
                             <tr>
                                 <td class="inv-sticky-col cell-category"><strong>2. Traslado en cuarentena sin registro</strong><br><small style="color:#9ca3af; font-weight:400;">Equipos movidos entre sedes sin control</small></td>
-                                <td><strong>Gestión de inventarios de TI</strong> y configuración de herramientas CMDB (GLPI)</td>
+                                <td><strong>Gestión de inventarios de TI</strong> y levantamiento de control de activos (CMDB)</td>
                                 <td>Para levantar un censo físico y lógico de los 40 equipos, asignarles etiquetas únicas y rastrear su ubicación exacta entre las 4 sedes.</td>
                                 <td><span class="inv-badge inv-badge-fallas">COBIT</span> (APO08 / MEA01) · <span class="inv-badge inv-badge-critico">ISO/IEC 20000-1</span> Gestión de la Configuración</td>
                             </tr>
@@ -792,7 +802,7 @@
                             </tr>
                             <tr>
                                 <td class="inv-sticky-col cell-category"><strong>6. Llamadas sin registro ni seguimiento</strong><br><small style="color:#9ca3af; font-weight:400;">Atención informal sin trazabilidad</small></td>
-                                <td><strong>Implementación de Mesa de Ayuda</strong> y gestión de tickets (GLPI)</td>
+                                <td><strong>Implementación de Mesa de Ayuda</strong> y gestión formal de reportes/tickets</td>
                                 <td>Para centralizar, clasificar por prioridad y documentar cada falla reportada, midiendo tiempos de respuesta y evitando casos olvidados.</td>
                                 <td><span class="inv-badge inv-badge-operativo">ITIL 4</span> Mesa de Servicio · <span class="inv-badge inv-badge-critico">ISO/IEC 20000-1</span> Gestión de Incidentes</td>
                             </tr>
@@ -840,7 +850,7 @@
                         <tbody>
                             <tr>
                                 <td class="inv-sticky-col cell-category"><strong>Keimer Vergara</strong></td>
-                                <td><strong>Manejo de GLPI</strong> y registro de tickets de soporte</td>
+                                <td><strong>Gestión de Mesa de Ayuda</strong> y registro formal de reportes de soporte</td>
                                 <td><span class="inv-badge inv-badge-operativo">Evidencia</span></td>
                             </tr>
                             <tr>
@@ -1523,7 +1533,7 @@
                             <td>Baja</td>
                             <td>12 horas</td>
                             <td>48 horas</td>
-                            <td>Ing. en Sistemas (seguimiento GLPI)</td>
+                            <td>Ing. en Sistemas (seguimiento en bitácora)</td>
                         </tr>
                     </tbody>
                 </table>
@@ -1543,7 +1553,7 @@
             <div class="audit-box" style="margin-top: 1rem;">
                 <h3 class="audit-title">2.3 Protocolo ante Incumplimiento del SLA (Control de Riesgos COBIT)</h3>
                 <p class="audit-quote">
-                    Si un ticket supera el 80% del tiempo acordado o incumple el SLA establecido: (1) <strong>Escalado automático</strong> en GLPI del Técnico en Informática hacia el Ingeniero en Sistemas (Jefe de TI) —y hacia el proveedor externo o ISP si aplica—; (2) <strong>Registro obligatorio</strong> de la causa del retraso dentro de la bitácora del incidente; y (3) <strong>Revisión semanal</strong> entre el Jefe de TI y la Presidencia para mitigar riesgos operativos según los principios de gobierno y control de <strong>COBIT</strong>.
+                    Si un reporte supera el 80% del tiempo acordado o incumple el SLA establecido: (1) <strong>Escalamiento inmediato</strong> del Técnico en Informática hacia el Ingeniero en Sistemas (Jefe de TI) —y hacia el proveedor externo o ISP si aplica—; (2) <strong>Registro obligatorio</strong> de la causa del retraso dentro de la bitácora del incidente; y (3) <strong>Revisión semanal</strong> entre el Jefe de TI y la Presidencia para mitigar riesgos operativos según los principios de gobierno y control de <strong>COBIT</strong>.
                 </p>
             </div>
         </section>
@@ -1558,7 +1568,7 @@
     <div class="panel-card" style="margin-bottom: 2rem;">
         <h3 class="panel-title">Matriz de Continuidad del Soporte y Recolección de Datos</h3>
         <p class="sla-note" style="margin-bottom: 1rem;">
-            Desliza horizontalmente la hoja de cálculo para consultar las 10 medidas, sus metas en GLPI y el protocolo de recolección (quién, cuándo y con qué herramienta).
+            Desliza horizontalmente la hoja de cálculo para consultar las 10 medidas, sus metas operativas y el protocolo de recolección (quién, cuándo y con qué herramienta).
         </p>
 
         <div class="inv-scroll-container inv-scroll-solo" id="stats-scroll-box" title="Desliza o arrastra para explorar la matriz estadística">
@@ -1579,40 +1589,40 @@
                         <td>Equipos movidos durante cuarentena sin inventario actualizado</td>
                         <td>% de equipos inventariados y ubicados</td>
                         <td><span class="inv-badge inv-badge-operativo">100% en 3 meses</span></td>
-                        <td>Registro de activos en GLPI</td>
-                        <td>El Técnico de Soporte realizará recorridos semanales en Sede Principal y videollamadas con Aragua, Carabobo y Yaracuy durante el primer trimestre. Los seriales y ubicaciones se cargarán mediante el agente <strong>GLPI Inventory</strong>.</td>
+                        <td>Hoja maestra de inventario y actas</td>
+                        <td>El Técnico de Soporte realizará recorridos semanales en Sede Principal y videollamadas con Aragua, Carabobo y Yaracuy durante el primer trimestre. Los seriales y ubicaciones se cargarán en la <strong>hoja maestra de inventario (Excel / Calc)</strong> con etiquetado físico.</td>
                     </tr>
                     <tr>
                         <td class="inv-sticky-col cell-category"><strong>2. Sustitución planificada de estaciones críticas</strong></td>
                         <td>Trabajadores con computadoras obsoletas que frenan su labor</td>
                         <td>% de equipos obsoletos reemplazados</td>
                         <td><span class="inv-badge inv-badge-operativo">100% (18/18) en 4 meses</span></td>
-                        <td>Actas de asignación y GLPI</td>
-                        <td>El Ingeniero de Sistemas verificará quincenalmente las actas firmadas tras sustituir cada una de las 18 PC obsoletas. El avance se consolidará cruzando bajas y altas en la base de activos de <strong>GLPI</strong>.</td>
+                        <td>Actas de asignación e inventario</td>
+                        <td>El Ingeniero de Sistemas verificará quincenalmente las actas firmadas tras sustituir cada una de las 18 PC obsoletas. El avance se consolidará cruzando bajas y altas en el <strong>registro maestro de activos</strong>.</td>
                     </tr>
                     <tr>
                         <td class="inv-sticky-col cell-category"><strong>3. Estandarización de imagen base y permisos</strong></td>
                         <td>Usuarios realizando actualizaciones y cambios sin control</td>
                         <td>% de equipos con imagen estándar y perfil sin admin</td>
                         <td><span class="inv-badge inv-badge-operativo">100% en 2 meses</span></td>
-                        <td>Auditoría de configuración en GLPI</td>
-                        <td>El Técnico de Soporte auditará semanalmente las PC maquetadas tras revocar privilegios de administrador local. El dato se recolectará automáticamente mediante el escaneo de software del agente <strong>GLPI</strong>.</td>
+                        <td>Lista de verificación y auditoría TI</td>
+                        <td>El Técnico de Soporte auditará semanalmente las PC maquetadas tras revocar privilegios de administrador local. El dato se recolectará semanalmente mediante una <strong>lista de verificación técnica (checklist)</strong> en cada estación.</td>
                     </tr>
                     <tr>
                         <td class="inv-sticky-col cell-category"><strong>4. Implementación de mesa de ayuda centralizada</strong></td>
                         <td>Soporte informal por llamadas sin registro ni seguimiento</td>
                         <td>% de solicitudes registradas como ticket formal</td>
                         <td><span class="inv-badge inv-badge-fallas">≥ 95% mensual</span></td>
-                        <td>Módulo de Tickets de GLPI</td>
-                        <td>Ambos integrantes de TI registrarán al cierre de cada jornada cualquier solicitud atendida por teléfono o pasillo. El porcentaje se extraerá mensualmente desde los reportes del <strong>módulo de Tickets de GLPI</strong>.</td>
+                        <td>Bitácora centralizada de reportes</td>
+                        <td>Ambos integrantes de TI registrarán al cierre de cada jornada cualquier solicitud atendida por teléfono o pasillo. El porcentaje se extraerá mensualmente desde la <strong>bitácora / formulario compartido de reportes</strong>.</td>
                     </tr>
                     <tr>
                         <td class="inv-sticky-col cell-category"><strong>5. Despliegue de acceso remoto seguro</strong></td>
                         <td>Dependencia y demoras en soporte a las 3 sedes del interior</td>
                         <td>% de incidencias remotas resueltas en primer contacto</td>
                         <td><span class="inv-badge inv-badge-fallas">≥ 80% mensual</span></td>
-                        <td>Bitácora remota y GLPI</td>
-                        <td>El Técnico de Soporte documentará al cierre de cada sesión remota la atención brindada a Aragua, Carabobo y Yaracuy. El cálculo mensual cruzará el historial de <strong>RustDesk / AnyDesk</strong> con los tickets cerrados en <strong>GLPI</strong>.</td>
+                        <td>Bitácora de soporte remoto</td>
+                        <td>El Técnico de Soporte documentará al cierre de cada sesión remota la atención brindada a Aragua, Carabobo y Yaracuy. El cálculo mensual cruzará el historial de <strong>RustDesk / AnyDesk</strong> con los casos cerrados en la <strong>bitácora de soporte</strong>.</td>
                     </tr>
                     <tr>
                         <td class="inv-sticky-col cell-category"><strong>6. Ejecución de plan de despliegue del convenio</strong></td>
@@ -1620,23 +1630,23 @@
                         <td>% de equipos nuevos desplegados bajo protocolo</td>
                         <td><span class="inv-badge inv-badge-operativo">100% de la dotación</span></td>
                         <td>Actas de recepción y despliegue TI</td>
-                        <td>El Ingeniero de Sistemas supervisará cada lote recibido del convenio antes de su entrega a las gerencias y sucursales. El cumplimiento se medirá semanalmente mediante listas de chequeo y actas digitales en <strong>GLPI</strong>.</td>
+                        <td>El Ingeniero de Sistemas supervisará cada lote recibido del convenio antes de su entrega a las gerencias y sucursales. El cumplimiento se medirá semanalmente mediante listas de chequeo y actas firmadas en la <strong>carpeta de control de TI</strong>.</td>
                     </tr>
                     <tr>
                         <td class="inv-sticky-col cell-category"><strong>7. Cronograma de mantenimiento preventivo</strong></td>
                         <td>Fallas recurrentes por desgaste físico y falta de limpieza</td>
                         <td>% de cumplimiento del mantenimiento preventivo</td>
                         <td><span class="inv-badge inv-badge-operativo">100% por trimestre</span></td>
-                        <td>Calendario y órdenes en GLPI</td>
-                        <td>El Técnico de Soporte ejecutará jornadas de limpieza física y optimización lógica los viernes según el cronograma por áreas. Al finalizar cada equipo cerrará la orden preventiva en <strong>GLPI</strong>.</td>
+                        <td>Cronograma y fichas de mantenimiento</td>
+                        <td>El Técnico de Soporte ejecutará jornadas de limpieza física y optimización lógica los viernes según el cronograma por áreas. Al finalizar cada equipo registrará la ficha preventiva en el <strong>cronograma de mantenimiento</strong>.</td>
                     </tr>
                     <tr>
                         <td class="inv-sticky-col cell-category"><strong>8. Control de tiempos de atención (SLA)</strong></td>
                         <td>Retrasos en atención a usuarios y paradas operativas en sedes</td>
                         <td>% de tickets resueltos dentro del SLA acordado</td>
                         <td><span class="inv-badge inv-badge-fallas">≥ 90% mensual</span></td>
-                        <td>Reportes de SLA en GLPI</td>
-                        <td>El Ingeniero de Sistemas revisará cada viernes los tiempos de respuesta y resolución según la matriz de prioridades. El indicador consolidado se generará automáticamente desde los reportes de <strong>SLA de GLPI</strong>.</td>
+                        <td>Registro de tiempos de atención (SLA)</td>
+                        <td>El Ingeniero de Sistemas revisará cada viernes los tiempos de respuesta y resolución según la matriz de prioridades. El indicador consolidado se calculará semanalmente a partir de las marcas de hora de apertura y cierre en la <strong>hoja de control de SLA</strong>.</td>
                     </tr>
                     <tr>
                         <td class="inv-sticky-col cell-category"><strong>9. Capacitación básica y guías de uso</strong></td>
@@ -1652,7 +1662,7 @@
                         <td>% de puestos clave con respaldo verificado</td>
                         <td><span class="inv-badge inv-badge-operativo">100% mensual</span></td>
                         <td>Registro de respaldos Dpto. TI</td>
-                        <td>El Técnico de Soporte validará todos los miércoles las copias programadas de los puestos administrativos críticos. El porcentaje se obtendrá de los logs de <strong>Cobian Reflector / Veeam</strong> y la bitácora en <strong>GLPI</strong>.</td>
+                        <td>El Técnico de Soporte validará todos los miércoles las copias programadas de los puestos administrativos críticos. El porcentaje se obtendrá de los registros de <strong>Cobian Reflector / Veeam</strong> y la <strong>bitácora de respaldos de TI</strong>.</td>
                     </tr>
                 </tbody>
             </table>
@@ -1670,7 +1680,7 @@
             <!-- Barra 1 -->
             <div style="background: rgba(15, 23, 42, 0.65); border: 1px solid rgba(148, 163, 184, 0.2); border-radius: 0.5rem; padding: 0.85rem 1rem;">
                 <div style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.45rem; font-size: 0.9rem;">
-                    <strong>1. Equipos inventariados y ubicados en GLPI</strong>
+                    <strong>1. Equipos inventariados y ubicados formalmente</strong>
                     <span><span style="color: #f59e0b; font-weight: 700;">25% actual</span> → <span style="color: #10b981; font-weight: 700;">100% meta</span></span>
                 </div>
                 <div style="background: #1e293b; border-radius: 999px; height: 12px; overflow: hidden; position: relative;">
