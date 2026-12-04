@@ -114,18 +114,28 @@
         <!-- Menú desplegable en móvil -->
         <div id="mobile-menu" class="mobile-menu">
             <div class="mobile-menu-list">
-                <button type="button" class="mobile-menu-link active" data-tab="inicio">Inicio (Portada)</button>
+                <button type="button" class="mobile-menu-link active" data-tab="inicio">Inicio</button>
                 <button type="button" class="mobile-menu-link" data-tab="identidad">Identidad Institucional</button>
                 <button type="button" class="mobile-menu-link" data-tab="diagnostico">Diagnóstico e Inventario</button>
+                <button type="button" class="mobile-menu-link dropdown-trigger" data-subtabs="subtabs-sesion-1">Sesión Didáctica 1 ▾</button>
                 <div class="mobile-subtabs-list" role="group" aria-label="Subpestañas Sesión Didáctica 1">
                     <button type="button" class="mobile-menu-link subtab-link" data-tab="habilidades-tecnicas">
-                        Parte I · A. Habilidades Técnicas
+                     Habilidades Técnicas
                     </button>
                     <button type="button" class="mobile-menu-link subtab-link" data-tab="habilidades-blandas">
-                        Parte I · B. Habilidades Blandas
+                     Habilidades Blandas
                     </button>
                     <button type="button" class="mobile-menu-link subtab-link" data-tab="soporte-tecnico">
-                        Parte II · Clasificación del Soporte Técnico
+                    Clasificación del Soporte Técnico
+                    </button>
+                    <button type="button" class="mobile-menu-link subtab-link" data-tab="sla">
+                    SLA (Service Level Agreement) por categoría de atención
+                    </button>
+                    <button type="button" class="mobile-menu-link subtab-link" data-tab="metricas">
+                    Estadísticas de Los servicios
+                    </button>
+                    <button type="button" class="mobile-menu-link subtab-link" data-tab="marco">
+                    Marco teórico al soporte técnico
                     </button>
                 </div>
                 
@@ -244,7 +254,7 @@
             <div class="grid-marco" style="margin-bottom: 1.5rem;">
                 <div class="marco-card marco-card-blue">
                     <h4 class="marco-card-title">Software de Atención de Fallas</h4>
-                    <p class="marco-card-text"><strong>Situación actual:</strong> Inexistente; las solicitudes se reciben por llamadas telefónicas sin registro ni trazabilidad.<br><strong>Propuesta:</strong> Implementación de <strong>GLPI</strong> (software libre) para mesa de ayuda, tickets e inventario.</p>
+                    <p class="marco-card-text"><strong>Situación actual:</strong> Inexistente; las solicitudes se reciben por llamadas telefónicas sin registro ni trazabilidad.</p>
                 </div>
                 <div class="marco-card marco-card-emerald">
                     <h4 class="marco-card-title">Esquema de Atención al Usuario</h4>
