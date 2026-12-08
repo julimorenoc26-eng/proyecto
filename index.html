@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Fundación Nacional por el Turismo Social</title>
     <link rel="icon" type="image/jpeg" href="img/logofundacion1.jpg">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
     <script src="script.js" defer></script>
 </head>
@@ -15,6 +15,7 @@
     <nav class="navbar" aria-label="Navegación por pestañas">
         <div class="navbar-container">
             <div class="navbar-inner">
+                
 
                 <!-- Pestañas en escritorio -->
                 <div class="navbar-links" role="tablist">
@@ -34,65 +35,44 @@
                         </button>
 
                         <div id="subtabs-sesion-1" class="dropdown-menu subtabs-menu" role="menu">
-                            <button
-                                type="button"
-                                role="tab"
-                                class="dropdown-item subtab-item"
-                                data-tab="habilidades-tecnicas"
-                                aria-selected="false"
-                            >
-                              Habilidades Técnicas
+                            <button type="button" role="tab" class="dropdown-item subtab-item" data-tab="habilidades-tecnicas" aria-selected="false">
+                                Habilidades Técnicas
                             </button>
-                            <button
-                                type="button"
-                                role="tab"
-                                class="dropdown-item subtab-item"
-                                data-tab="habilidades-blandas"
-                                aria-selected="false"
-                            >
-                            Habilidades Blandas
+                            <button type="button" role="tab" class="dropdown-item subtab-item" data-tab="habilidades-blandas" aria-selected="false">
+                                Habilidades Blandas
                             </button>
-                            <button
-                                type="button"
-                                role="tab"
-                                class="dropdown-item subtab-item"
-                                data-tab="soporte-tecnico"
-                                aria-selected="false"
-                            >
-                              Clasificación del Soporte Técnico
+                            <button type="button" role="tab" class="dropdown-item subtab-item" data-tab="soporte-tecnico" aria-selected="false">
+                                Clasificación del Soporte Técnico
                             </button>
-<button
-                                type="button"
-                                role="tab"
-                                class="dropdown-item subtab-item"
-                                data-tab="sla"
-                                aria-selected="false"
-                            >
-                            SLA (Service Level Agreement) por categoría de atención
+                            <button type="button" role="tab" class="dropdown-item subtab-item" data-tab="sla" aria-selected="false">
+                                SLA por categoría de atención
                             </button>
-<button
-                                type="button"
-                                role="tab"
-                                class="dropdown-item subtab-item"
-                                data-tab="metricas"
-                                aria-selected="false"
-                            >
-                          Estadísticas de Los servicios
+                            <button type="button" role="tab" class="dropdown-item subtab-item" data-tab="metricas" aria-selected="false">
+                                Estadísticas de los Servicios
                             </button>
-<button
-                                type="button"
-                                role="tab"
-                                class="dropdown-item subtab-item"
-                                data-tab="marco"
-                                aria-selected="false"
-                            >
-                            Marco teórico al soporte técnico 
+                            <button type="button" role="tab" class="dropdown-item subtab-item" data-tab="marco" aria-selected="false">
+                                Marco Teórico al Soporte Técnico
                             </button>
-
                         </div>
                     </div>
 
-         
+                    <div class="navbar-dropdown" role="group" aria-label="Sesión Didáctica 2">
+                        <button
+                            type="button"
+                            class="navbar-link dropdown-trigger"
+                            aria-haspopup="true"
+                            aria-expanded="false"
+                            aria-controls="subtabs-sesion-2"
+                        >
+                            Sesión Didáctica 2 <span class="dropdown-caret" aria-hidden="true">▾</span>
+                        </button>
+
+                        <div id="subtabs-sesion-2" class="dropdown-menu subtabs-menu" role="menu">
+                            <button type="button" role="tab" class="dropdown-item subtab-item" data-tab="clasificacion-proyecto" aria-selected="false">
+                                Clasificación del Proyecto
+                            </button>
+                        </div>
+                    </div>
                 </div>
 
                 <!-- Botón hamburguesa en móvil -->
@@ -117,87 +97,94 @@
                 <button type="button" class="mobile-menu-link active" data-tab="inicio">Inicio</button>
                 <button type="button" class="mobile-menu-link" data-tab="identidad">Identidad Institucional</button>
                 <button type="button" class="mobile-menu-link" data-tab="diagnostico">Diagnóstico e Inventario</button>
-                <button type="button" class="mobile-menu-link dropdown-trigger" data-subtabs="subtabs-sesion-1">Sesión Didáctica 1 ▾</button>
+
+                <span class="mobile-group-label">Sesión Didáctica 1</span>
                 <div class="mobile-subtabs-list" role="group" aria-label="Subpestañas Sesión Didáctica 1">
-                    <button type="button" class="mobile-menu-link subtab-link" data-tab="habilidades-tecnicas">
-                     Habilidades Técnicas
-                    </button>
-                    <button type="button" class="mobile-menu-link subtab-link" data-tab="habilidades-blandas">
-                     Habilidades Blandas
-                    </button>
-                    <button type="button" class="mobile-menu-link subtab-link" data-tab="soporte-tecnico">
-                    Clasificación del Soporte Técnico
-                    </button>
-                    <button type="button" class="mobile-menu-link subtab-link" data-tab="sla">
-                    SLA (Service Level Agreement) por categoría de atención
-                    </button>
-                    <button type="button" class="mobile-menu-link subtab-link" data-tab="metricas">
-                    Estadísticas de Los servicios
-                    </button>
-                    <button type="button" class="mobile-menu-link subtab-link" data-tab="marco">
-                    Marco teórico al soporte técnico
-                    </button>
+                    <button type="button" class="mobile-menu-link subtab-link" data-tab="habilidades-tecnicas">Habilidades Técnicas</button>
+                    <button type="button" class="mobile-menu-link subtab-link" data-tab="habilidades-blandas">Habilidades Blandas</button>
+                    <button type="button" class="mobile-menu-link subtab-link" data-tab="soporte-tecnico">Clasificación del Soporte Técnico</button>
+                    <button type="button" class="mobile-menu-link subtab-link" data-tab="sla">SLA por categoría de atención</button>
+                    <button type="button" class="mobile-menu-link subtab-link" data-tab="metricas">Estadísticas de los Servicios</button>
+                    <button type="button" class="mobile-menu-link subtab-link" data-tab="marco">Marco Teórico al Soporte Técnico</button>
                 </div>
-                
+
+                <span class="mobile-group-label">Sesión Didáctica 2</span>
+                <div class="mobile-subtabs-list" role="group" aria-label="Subpestañas Sesión Didáctica 2">
+                    <button type="button" class="mobile-menu-link subtab-link" data-tab="clasificacion-proyecto">Clasificación del Proyecto</button>
+                </div>
             </div>
         </div>
     </nav>
 
     <main class="main-content">
 
-       
-        <!-- INICIO (SOLO LO ESENCIAL) -->
-       
+        <!-- ========================================================= -->
+        <!-- PESTAÑA 1: INICIO                                         -->
+        <!-- ========================================================= -->
         <section id="tab-inicio" class="tab-panel active" role="tabpanel">
             <header class="hero hero-home">
-                <div style="margin-bottom: 1.25rem;">
+                <div class="hero-glow" aria-hidden="true"></div>
+                <div class="hero-logo-wrap">
                     <img
                         src="img/logofundacion1.jpg"
                         alt="Logo de la Fundación Nacional por el Turismo Social"
-                        style="max-width: 300px; width: 100%; height: auto; border-radius: 0.75rem; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);"
+                        class="hero-logo"
                     >
                 </div>
+                
                 <h1 class="hero-title">Fundación Nacional por el Turismo Social en Venezuela</h1>
                 <p class="hero-subtitle"><em>"Recreación accesible que conecta regiones y fortalece nuestra gente."</em></p>
+               
             </header>
 
-            <!-- Resumen Ejecutivo + Accesos Rápidos por Pestaña -->
-            <div class="grid-marco" style="margin-top: 2rem;">
-                <div class="marco-card marco-card-blue">
-                    <h3 class="marco-card-title">🏛️ La Institución</h3>
-                    <p class="marco-card-text">Organismo público dedicado a planes vacacionales y recreacionales para estudiantes y trabajadores en 4 sedes nacionales</p>
+            <!-- Accesos Rápidos por Pestaña -->
+            <div class="grid-home-cards">
+                <div class="marco-card marco-card-blue interactive-card">
+                    <div class="card-icon-badge badge-icon-blue">🏛️</div>
+                    <h3 class="marco-card-title">La Institución</h3>
+                    <p class="marco-card-text">Organismo público dedicado a planes vacacionales y recreacionales para estudiantes y trabajadores en 4 sedes nacionales.</p>
                     <button type="button" class="quick-tab-btn" data-tab="identidad">Ver Identidad y Organigrama →</button>
                 </div>
 
-                <div class="marco-card marco-card-emerald">
-                    <h3 class="marco-card-title">🔍 Diagnóstico</h3>
-                    <p class="marco-card-text">Diagnóstico de las estaciones de trabajo e inventario a nivel nacional</p>
+                <div class="marco-card marco-card-emerald interactive-card">
+                    <div class="card-icon-badge badge-icon-emerald">🔍</div>
+                    <h3 class="marco-card-title">Diagnóstico e Inventario</h3>
+                    <p class="marco-card-text">Auditoría completa de las 40 estaciones de trabajo a nivel nacional con buscador y filtros en tiempo real.</p>
                     <button type="button" class="quick-tab-btn" data-tab="diagnostico">Ver Diagnóstico e Inventario →</button>
                 </div>
 
-                <div class="marco-card marco-card-purple">
-                    <h3 class="marco-card-title">📊 Sesión Didáctica 1</h3>
-                    <p class="marco-card-text">Explora las habilidades técnicas y blandas, clasificación del soporte técnico y métricas de servicio</p>
+                <div class="marco-card marco-card-purple interactive-card">
+                    <div class="card-icon-badge badge-icon-purple">📊</div>
+                    <h3 class="marco-card-title">Sesión Didáctica 1</h3>
+                    <p class="marco-card-text">Habilidades técnicas y blandas, clasificación del soporte, acuerdos SLA, estadísticas de continuidad y marco teórico.</p>
                     <button type="button" class="quick-tab-btn" data-tab="habilidades-tecnicas">Ver Sesión Didáctica 1 →</button>
+                </div>
+
+                <div class="marco-card marco-card-orange interactive-card">
+                    <div class="card-icon-badge badge-icon-orange">📚</div>
+                    <h3 class="marco-card-title">Sesión Didáctica 2</h3>
+                    <p class="marco-card-text">Clasificación integral del proyecto bajo criterios UNETI y enfoque de entrega de valor de PMBOK 7.</p>
+                    <button type="button" class="quick-tab-btn" data-tab="clasificacion-proyecto">Ver Sesión Didáctica 2 →</button>
+                </div>
             </div>
         </section>
 
-        
-        <!-- IDENTIDAD INSTITCIONAL -->
-       
+        <!-- ========================================================= -->
+        <!-- PESTAÑA 2: IDENTIDAD INSTITUCIONAL                        -->
+        <!-- ========================================================= -->
         <section id="tab-identidad" class="tab-panel" role="tabpanel" hidden>
             <h2 class="section-title">🏛️ Identidad Institucional de la Fundación</h2>
 
             <div class="grid-marco">
-                <div class="marco-card marco-card-blue">
+                <div class="marco-card marco-card-blue interactive-card">
                     <h3 class="marco-card-title">Misión</h3>
                     <p class="marco-card-text">Promover, planificar y ejecutar planes vacacionales y recreacionales accesibles y de calidad para estudiantes de educación básica y universitaria, así como para trabajadores y trabajadoras de organismos públicos en Venezuela, impulsando el turismo interno y el aprovechamiento sostenible de los recursos y servicios de cada región.</p>
                 </div>
-                <div class="marco-card marco-card-emerald">
+                <div class="marco-card marco-card-emerald interactive-card">
                     <h3 class="marco-card-title">Visión</h3>
                     <p class="marco-card-text">Consolidarse como la institución referente en turismo social en Venezuela, reconocida por su cobertura nacional, eficiencia operativa y respaldo tecnológico moderno, garantizando experiencias recreativas inclusivas que impulsen el bienestar social y el desarrollo turístico regional.</p>
                 </div>
-                <div class="marco-card marco-card-purple">
+                <div class="marco-card marco-card-purple interactive-card">
                     <h3 class="marco-card-title">Valores Institucionales</h3>
                     <ul class="marco-card-text">
                         <li><strong>Inclusión y equidad.</strong></li>
@@ -232,31 +219,31 @@
                 </ul>
             </div>
 
-            <!-- Organigrama en Imagen -->
+            <!-- Organigrama en Imagen con Zoom -->
             <div class="panel-card" style="margin-top: 1.5rem;">
-                <h3 class="panel-title">🗂️ Organigrama Institucional</h3>
-                <figure style="margin: 0; text-align: center;">
+                <h3 class="panel-title">🗂️ Organigrama Institucional <small class="zoom-hint">(Haz clic en la imagen para ampliar)</small></h3>
+                <figure class="media-figure">
                     <img
                         src="img/organigramafundacion.jpeg"
                         alt="Organigrama Institucional de la Fundación Nacional por el Turismo Social"
-                        style="width: 100%; max-width: 100%; height: auto; border-radius: 0.5rem; border: 1px solid #cbd5e1;"
+                        class="zoomable-img"
                     >
                 </figure>
             </div>
         </section>
 
-    
-        <!-- DIAGNÓSTICO E INVENTARIO -->
-        
+        <!-- ========================================================= -->
+        <!-- PESTAÑA 3: DIAGNÓSTICO E INVENTARIO                       -->
+        <!-- ========================================================= -->
         <section id="tab-diagnostico" class="tab-panel" role="tabpanel" hidden>
             <h2 class="section-title">🔍 Diagnóstico Tecnológico Actual</h2>
 
             <div class="grid-marco" style="margin-bottom: 1.5rem;">
-                <div class="marco-card marco-card-blue">
+                <div class="marco-card marco-card-blue interactive-card">
                     <h4 class="marco-card-title">Software de Atención de Fallas</h4>
                     <p class="marco-card-text"><strong>Situación actual:</strong> Inexistente; las solicitudes se reciben por llamadas telefónicas sin registro ni trazabilidad.</p>
                 </div>
-                <div class="marco-card marco-card-emerald">
+                <div class="marco-card marco-card-emerald interactive-card">
                     <h4 class="marco-card-title">Esquema de Atención al Usuario</h4>
                     <ul class="marco-card-text">
                         <li><strong>1) Recepción y registro formal del reporte (bitácora/formulario de control).</strong></li>
@@ -266,30 +253,30 @@
                         <li><strong>5) Cierre y encuesta de conformidad.</strong></li>
                     </ul>
                 </div>
-                <div class="marco-card marco-card-purple">
+                <div class="marco-card marco-card-purple interactive-card">
                     <h4 class="marco-card-title">Cumplimiento de Normas de Atención</h4>
                     <p class="marco-card-text">Aplicación de trato empático (cero culpas), comunicación en lenguaje claro sin tecnicismos, prohibición de instalaciones sin autorización y acta obligatoria de traslado de equipos.</p>
                 </div>
             </div>
 
-            <!-- Resumen visual de métricas del inventario -->
+            <!-- Resumen visual de métricas del inventario (clicables para filtrar) -->
             <div class="inv-summary-bar">
-                <div class="inv-stat-chip inv-stat-total">
+                <button type="button" class="inv-stat-chip inv-stat-total is-selected" data-quick-estado="all">
                     <span class="inv-stat-num">40</span>
                     <span class="inv-stat-label">Total Equipos</span>
-                </div>
-                <div class="inv-stat-chip inv-stat-critico">
+                </button>
+                <button type="button" class="inv-stat-chip inv-stat-critico" data-quick-estado="inv-badge-critico">
                     <span class="inv-stat-num">20</span>
                     <span class="inv-stat-label">Críticos / Obsoletos</span>
-                </div>
-                <div class="inv-stat-chip inv-stat-fallas">
+                </button>
+                <button type="button" class="inv-stat-chip inv-stat-fallas" data-quick-estado="inv-badge-fallas">
                     <span class="inv-stat-num">11</span>
                     <span class="inv-stat-label">Operativos con Fallas</span>
-                </div>
-                <div class="inv-stat-chip inv-stat-operativo">
+                </button>
+                <button type="button" class="inv-stat-chip inv-stat-operativo" data-quick-estado="inv-badge-operativo">
                     <span class="inv-stat-num">9</span>
                     <span class="inv-stat-label">Operativos Óptimos</span>
-                </div>
+                </button>
             </div>
 
             <!-- Barra de búsqueda y filtros interactivos -->
@@ -321,6 +308,7 @@
                         <option value="inv-badge-operativo">🟢 Operativo óptimo (9)</option>
                     </select>
 
+                    <button type="button" id="inv-reset-btn" class="btn-reset" title="Limpiar filtros">Limpiar</button>
                     <span id="inv-counter" class="inv-counter">Mostrando 40 de 40 equipos</span>
                 </div>
             </div>
@@ -746,168 +734,48 @@
             </div>
 
             <p class="sla-note" style="margin-top: 0.75rem;">
-                ↔️ <em>Consejo: Puedes arrastrar o deslizar la tabla horizontal y verticalmente, o usar el buscador y los filtros superiores.</em> · 📎 <a href="https://docs.google.com/spreadsheets/d/1GgAwKl7vgJm0dSGSso0jzvhtE7deRphu/edit?usp=drive_link&ouid=102365960438783152123&rtpof=true&sd=true" target="_blank" rel="noopener noreferrer">Descargar Inventario (INVENTARIO.xlsx) en Google Drive</a>
+                ↔️ <em>Consejo: Haz clic en las tarjetas superiores de estado, usa el buscador o arrastra la tabla horizontalmente.</em> · 📎 <a href="https://docs.google.com/spreadsheets/d/1GgAwKl7vgJm0dSGSso0jzvhtE7deRphu/edit?usp=drive_link&ouid=102365960438783152123&rtpof=true&sd=true" target="_blank" rel="noopener noreferrer">Descargar Inventario (INVENTARIO.xlsx) en Google Drive</a>
             </p>
         </section>
 
-        
-        <!--  PARTE I · A. HABILIDADES TÉCNICAS  -->
-        
+        <!-- ========================================================= -->
+        <!-- PESTAÑA 4: HABILIDADES TÉCNICAS (Sesión Didáctica 1)      -->
+        <!-- ========================================================= -->
         <section id="tab-habilidades-tecnicas" class="tab-panel" role="tabpanel" hidden>
             <h2 class="section-title">🧰 Parte I · Habilidades Técnicas</h2>
 
             <div class="panel-card" style="margin-bottom: 2rem;">
-                <h3 class="panel-title">Cuadro de Habilidades Técnicas para Atender el Caso de Estudio</h3>
-
-                <div class="inv-scroll-container inv-scroll-solo" id="a1-scroll-box" title="Desliza o arrastra para explorar el Cuadro A.1">
-                    <table class="sla-table inv-table" id="a1-table">
-                        <thead>
-                            <tr>
-                                <th class="inv-sticky-col">Problema del caso</th>
-                                <th>Habilidad técnica necesaria</th>
-                                <th>¿Por qué se necesita?</th>
-                                <th>Marco teórico que la respalda</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td class="inv-sticky-col cell-category"><strong>1. Equipos obsoletos</strong><br><small style="color:#9ca3af; font-weight:400;">~18–20 PC con 2–4 GB RAM y discos desgastados</small></td>
-                                <td><strong>Conocimientos en hardware de computadoras</strong> y diagnóstico de componentes</td>
-                                <td>Para evaluar el estado físico y rendimiento de cada estación y determinar si el equipo se repara, repotencia o se reemplaza prioritariamente.</td>
-                                <td><span class="inv-badge inv-badge-operativo">ITIL 4</span> Gestión de Incidentes y Gestión de la Disponibilidad</td>
-                            </tr>
-                            <tr>
-                                <td class="inv-sticky-col cell-category"><strong>2. Traslado en cuarentena sin registro</strong><br><small style="color:#9ca3af; font-weight:400;">Equipos movidos entre sedes sin control</small></td>
-                                <td><strong>Gestión de inventarios de TI</strong> y levantamiento de control de activos (CMDB)</td>
-                                <td>Para levantar un censo físico y lógico de los 40 equipos, asignarles etiquetas únicas y rastrear su ubicación exacta entre las 4 sedes.</td>
-                                <td><span class="inv-badge inv-badge-fallas">COBIT</span> (APO08 / MEA01) · <span class="inv-badge inv-badge-critico">ISO/IEC 20000-1</span> Gestión de la Configuración</td>
-                            </tr>
-                            <tr>
-                                <td class="inv-sticky-col cell-category"><strong>3. Actualizaciones y apps sin permiso</strong><br><small style="color:#9ca3af; font-weight:400;">Instalaciones realizadas por usuarios</small></td>
-                                <td><strong>Administración de sistemas operativos</strong>, políticas de grupo (GPO) y control de privilegios</td>
-                                <td>Para restringir las cuentas de usuario estándar, bloquear instalaciones no autorizadas y mantener una imagen base estandarizada.</td>
-                                <td><span class="inv-badge inv-badge-fallas">COBIT</span> (DSS05: Seguridad) · <span class="inv-badge inv-badge-operativo">ITIL 4</span> Control de Cambios</td>
-                            </tr>
-                            <tr>
-                                <td class="inv-sticky-col cell-category"><strong>4. Fallos tras cambios no autorizados</strong><br><small style="color:#9ca3af; font-weight:400;">Errores de sistema operativo y drivers</small></td>
-                                <td><strong>Resolución de fallos de software</strong>, recuperación de SO y gestión de controladores</td>
-                                <td>Para diagnosticar incompatibilidades, revertir cambios defectuosos y restaurar la operatividad de los puestos de contratación y finanzas.</td>
-                                <td><span class="inv-badge inv-badge-operativo">ITIL 4</span> Gestión de Incidentes y Gestión de Problemas</td>
-                            </tr>
-                            <tr>
-                                <td class="inv-sticky-col cell-category"><strong>5. Fallas en sucursales del interior</strong><br><small style="color:#9ca3af; font-weight:400;">Anzoátegui, Lara y Guárico</small></td>
-                                <td><strong>Configuración de acceso remoto seguro</strong> y asistencia técnica a distancia</td>
-                                <td>Para asistir a distancia a los trabajadores regionales en tiempo real sin depender de traslados físicos costosos o demorados.</td>
-                                <td><span class="inv-badge inv-badge-operativo">ITIL 4</span> Mesa de Servicio · <span class="inv-badge inv-badge-fallas">COBIT</span> (DSS05 / DSS06)</td>
-                            </tr>
-                            <tr>
-                                <td class="inv-sticky-col cell-category"><strong>6. Llamadas sin registro ni seguimiento</strong><br><small style="color:#9ca3af; font-weight:400;">Atención informal sin trazabilidad</small></td>
-                                <td><strong>Implementación de Mesa de Ayuda</strong> y gestión formal de reportes/tickets</td>
-                                <td>Para centralizar, clasificar por prioridad y documentar cada falla reportada, midiendo tiempos de respuesta y evitando casos olvidados.</td>
-                                <td><span class="inv-badge inv-badge-operativo">ITIL 4</span> Mesa de Servicio · <span class="inv-badge inv-badge-critico">ISO/IEC 20000-1</span> Gestión de Incidentes</td>
-                            </tr>
-                            <tr>
-                                <td class="inv-sticky-col cell-category"><strong>7. Convenio sin plan de implementación</strong><br><small style="color:#9ca3af; font-weight:400;">Recepción de nuevos equipos sin protocolo</small></td>
-                                <td><strong>Maquetación de software base</strong>, clonación de imágenes y planificación de despliegue TI</td>
-                                <td>Para recibir, probar, configurar con software institucional y distribuir ordenadamente los nuevos equipos sin interrumpir las jornadas.</td>
-                                <td><span class="inv-badge inv-badge-operativo">ITIL 4</span> Despliegue y Liberación · <span class="inv-badge inv-badge-fallas">COBIT</span> (BAI05)</td>
-                            </tr>
-                            <tr>
-                                <td class="inv-sticky-col cell-category"><strong>8. Riesgo de pérdida de archivos</strong><br><small style="color:#9ca3af; font-weight:400;">Contratos y nóminas locales sin respaldo</small></td>
-                                <td><strong>Gestión de copias de seguridad (backups)</strong> y migración segura de datos</td>
-                                <td>Para respaldar contratos, nóminas y registros vacacionales antes de reparar o sustituir estaciones antiguas, asegurando la continuidad operativa.</td>
-                                <td><span class="inv-badge inv-badge-operativo">ITIL 4</span> Continuidad del Servicio · <span class="inv-badge inv-badge-fallas">COBIT</span> (APO12 / DSS04)</td>
-                            </tr>
-                            <tr>
-                                <td class="inv-sticky-col cell-category"><strong>9. Falta de mantenimiento preventivo</strong><br><small style="color:#9ca3af; font-weight:400;">Reinicios y sobrecalentamiento</small></td>
-                                <td><strong>Mantenimiento preventivo físico y lógico</strong> de estaciones de trabajo</td>
-                                <td>Para limpiar componentes internos, verificar fuentes de poder, optimizar el sistema y prolongar la vida útil de los equipos operativos.</td>
-                                <td><span class="inv-badge inv-badge-operativo">ITIL 4</span> Mantenimiento Preventivo · <span class="inv-badge inv-badge-critico">ISO/IEC 20000-1</span> Disponibilidad</td>
-                            </tr>
-                            <tr>
-                                <td class="inv-sticky-col cell-category"><strong>10. Fallas de red en taquillas y sedes</strong><br><small style="color:#9ca3af; font-weight:400;">Intermitencia LAN/WAN y puntos de red</small></td>
-                                <td><strong>Diagnóstico de redes locales (LAN/WAN)</strong>, cableado estructurado y direccionamiento IP</td>
-                                <td>Para identificar y corregir fallos de conexión a internet, carpetas compartidas e impresoras de red en la Sede Principal y sucursales.</td>
-                                <td><span class="inv-badge inv-badge-operativo">ITIL 4</span> Gestión de Eventos y Disponibilidad</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
+                <h3 class="panel-title">Cuadro A.1 · Habilidades Técnicas para Atender el Caso de Estudio <small class="zoom-hint">(Haz clic para ampliar)</small></h3>
+                <figure class="media-figure">
+                    <img
+                        src="img/cuadro-a1-habilidades.jpg"
+                        alt="Cuadro A.1: Habilidades Técnicas para Atender el Caso de Estudio - Matriz de Problemas, Habilidades Técnicas Requeridas y Marcos de Referencia"
+                        class="zoomable-img"
+                    >
+                </figure>
             </div>
 
             <div class="panel-card" style="margin-bottom: 2rem;">
-                <h3 class="panel-title">Cuadro de Habilidades Técnicas del Equipo de Trabajo</h3>
-
-                <div class="inv-scroll-container inv-scroll-solo" id="a2-scroll-box" title="Desliza o arrastra para explorar el Cuadro A.2">
-                    <table class="sla-table inv-table" id="a2-table">
-                        <thead>
-                            <tr>
-                                <th class="inv-sticky-col">Nombre del integrante</th>
-                                <th>Habilidad técnica que domina</th>
-                                <th>Evidencia</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td class="inv-sticky-col cell-category"><strong>Keimer Vergara</strong></td>
-                                <td><strong>Gestión de Mesa de Ayuda</strong> y registro formal de reportes de soporte</td>
-                                <td><span class="inv-badge inv-badge-operativo">Evidencia</span></td>
-                            </tr>
-                            <tr>
-                                <td class="inv-sticky-col cell-category"><strong>Keimer Vergara</strong></td>
-                                <td><strong>Diagnóstico de hardware</strong> y evaluación de equipos obsoletos</td>
-                                <td><span class="inv-badge inv-badge-operativo">Evidencia</span></td>
-                            </tr>
-                            <tr>
-                                <td class="inv-sticky-col cell-category"><strong>Rubén Guerrero</strong></td>
-                                <td><strong>Configuración de acceso</strong> y soporte remoto a sucursales</td>
-                                <td><span class="inv-badge inv-badge-operativo">Evidencia</span></td>
-                            </tr>
-                            <tr>
-                                <td class="inv-sticky-col cell-category"><strong>Rubén Guerrero</strong></td>
-                                <td><strong>Administración de sistemas operativos</strong> y controladores (drivers)</td>
-                                <td><span class="inv-badge inv-badge-fallas">Evidencia</span></td>
-                            </tr>
-                            <tr>
-                                <td class="inv-sticky-col cell-category"><strong>Paola Maica</strong></td>
-                                <td><strong>Mantenimiento preventivo</strong> físico y lógico de estaciones</td>
-                                <td><span class="inv-badge inv-badge-fallas">Evidencia</span></td>
-                            </tr>
-                            <tr>
-                                <td class="inv-sticky-col cell-category"><strong>Paola Maica</strong></td>
-                                <td><strong>Diagnóstico de redes locales (LAN)</strong> y cableado estructurado</td>
-                                <td><span class="inv-badge inv-badge-fallas">Evidencia</span></td>
-                            </tr>
-                            <tr>
-                                <td class="inv-sticky-col cell-category"><strong>Jennifer Moreno</strong></td>
-                                <td><strong>Gestión de inventarios de TI</strong> y control de activos (CMDB)</td>
-                                <td><span class="inv-badge inv-badge-critico">Evidencia</span></td>
-                            </tr>
-                            <tr>
-                                <td class="inv-sticky-col cell-category"><strong>Jennifer Moreno</strong></td>
-                                <td><strong>Maquetación de software base</strong> y clonación de imágenes</td>
-                                <td><span class="inv-badge inv-badge-critico">Evidencia</span></td>
-                            </tr>
-                            <tr>
-                                <td class="inv-sticky-col cell-category"><strong>Jennifer Moreno</strong></td>
-                                <td><strong>Gestión de copias de seguridad (backups)</strong> y migración de datos</td>
-                                <td><span class="inv-badge inv-badge-critico">Evidencia</span></td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
+                <h3 class="panel-title">Cuadro A.2 · Habilidades Técnicas del Equipo de Trabajo <small class="zoom-hint">(Haz clic para ampliar)</small></h3>
+                <figure class="media-figure">
+                    <img
+                        src="img/cuadro-a2-habilidades-equipo.jpg"
+                        alt="Cuadro A.2: Habilidades Técnicas del Equipo de Trabajo - Competencias Técnicas Clave y Evidencias Prácticas del Equipo (UNETI)"
+                        class="zoomable-img"
+                    >
+                </figure>
             </div>
         </section>
 
-        
-        <!-- PESTAÑA 4: B. HABILIDADES BLANDAS (Sesión Didáctica 1)      -->
-        
+        <!-- ========================================================= -->
+        <!-- PESTAÑA 5: HABILIDADES BLANDAS (Sesión Didáctica 1)       -->
+        <!-- ========================================================= -->
         <section id="tab-habilidades-blandas" class="tab-panel" role="tabpanel" hidden>
             <h2 class="section-title">🤝 Parte I · Habilidades Blandas en el Soporte</h2>
 
             <!-- CUADRO B.1 -->
             <div class="panel-card" style="margin-bottom: 2rem;">
-                <h3 class="panel-title">Cuadro de Habilidades Blandas para Atender la Situación Actual</h3>
+                <h3 class="panel-title">Cuadro B.1 · Habilidades Blandas para Atender la Situación Actual</h3>
 
                 <div class="inv-scroll-container inv-scroll-solo" id="b1-scroll-box" title="Desliza o arrastra para explorar el Cuadro B.1">
                     <table class="sla-table inv-table" id="b1-table">
@@ -921,61 +789,61 @@
                         </thead>
                         <tbody>
                             <tr>
-                                <td class="inv-sticky-col cell-category"><strong>1. Trabajador que se llevó el equipo y se queja</strong><br><small style="color:#9ca3af; font-weight:400;">Reclamo por fallas tras traslado en cuarentena</small></td>
+                                <td class="inv-sticky-col cell-category"><strong>1. Trabajador que se llevó el equipo y se queja</strong><br><small class="sub-cell-note">Reclamo por fallas tras traslado en cuarentena</small></td>
                                 <td><strong>Empatía</strong></td>
                                 <td>Escuchar sin interrumpir, validar su frustración antes de explicar el proceso de revisión y soporte.</td>
                                 <td><span class="inv-badge inv-badge-operativo">Goleman</span> Inteligencia Emocional (Empatía)</td>
                             </tr>
                             <tr>
-                                <td class="inv-sticky-col cell-category"><strong>2. Empleado de sucursal molesto por lentitud</strong><br><small style="color:#9ca3af; font-weight:400;">Anzoátegui, Lara o Guárico sin atención previa</small></td>
+                                <td class="inv-sticky-col cell-category"><strong>2. Empleado de sucursal molesto por lentitud</strong><br><small class="sub-cell-note">Anzoátegui, Lara o Guárico sin atención previa</small></td>
                                 <td><strong>Comunicación Asertiva</strong></td>
                                 <td>Mantener tono de voz calmado, expresar comprensión y explicar claramente los pasos del soporte remoto sin tecnicismos.</td>
                                 <td><span class="inv-badge inv-badge-operativo">Goleman</span> Inteligencia Emocional (Habilidades sociales)</td>
                             </tr>
                             <tr>
-                                <td class="inv-sticky-col cell-category"><strong>3. Usuario angustiado por pérdida de archivos</strong><br><small style="color:#9ca3af; font-weight:400;">Fallo de disco en planillas o nómina local</small></td>
+                                <td class="inv-sticky-col cell-category"><strong>3. Usuario angustiado por pérdida de archivos</strong><br><small class="sub-cell-note">Fallo de disco en planillas o nómina local</small></td>
                                 <td><strong>Calma y Paciencia</strong></td>
                                 <td>Conservar la serenidad ante el tono elevado del usuario, transmitir tranquilidad y guiar el respaldo paso a paso.</td>
                                 <td><span class="inv-badge inv-badge-operativo">Goleman</span> Inteligencia Emocional (Autorregulación)</td>
                             </tr>
                             <tr>
-                                <td class="inv-sticky-col cell-category"><strong>4. Coordinador Regional exige atención inmediata</strong><br><small style="color:#9ca3af; font-weight:400;">Desconoce la carga del departamento de TI</small></td>
+                                <td class="inv-sticky-col cell-category"><strong>4. Coordinador Regional exige atención inmediata</strong><br><small class="sub-cell-note">Desconoce la carga del departamento de TI</small></td>
                                 <td><strong>Negociación y Gestión de Expectativas</strong></td>
                                 <td>Escuchar la urgencia, explicar la prioridad del inventario actual y acordar un tiempo realista o solución temporal.</td>
                                 <td><span class="inv-badge inv-badge-operativo">Goleman</span> Inteligencia Emocional · <span class="inv-badge inv-badge-fallas">Fisher y Ury</span> Negociación</td>
                             </tr>
                             <tr>
-                                <td class="inv-sticky-col cell-category"><strong>5. Trabajador instaló programas sin permiso</strong><br><small style="color:#9ca3af; font-weight:400;">Causó errores en el sistema operativo</small></td>
+                                <td class="inv-sticky-col cell-category"><strong>5. Trabajador instaló programas sin permiso</strong><br><small class="sub-cell-note">Causó errores en el sistema operativo</small></td>
                                 <td><strong>Orientación al Servicio con Firmeza</strong></td>
                                 <td>Explicar amablemente pero con claridad los riesgos de instalar software externo antes de restaurar la imagen base.</td>
                                 <td><span class="inv-badge inv-badge-operativo">Goleman</span> Influencia Social · <span class="inv-badge inv-badge-critico">ITIL 4</span> Control de Cambios</td>
                             </tr>
                             <tr>
-                                <td class="inv-sticky-col cell-category"><strong>6. Empleado de taquilla bajo presión de fila</strong><br><small style="color:#9ca3af; font-weight:400;">Nerviosismo en atención al público</small></td>
+                                <td class="inv-sticky-col cell-category"><strong>6. Empleado de taquilla bajo presión de fila</strong><br><small class="sub-cell-note">Nerviosismo en atención al público</small></td>
                                 <td><strong>Manejo del Estrés bajo Presión</strong></td>
                                 <td>Actuar con eficiencia y serenidad para diagnosticar el fallo de red sin contagiarse de la ansiedad del puesto.</td>
                                 <td><span class="inv-badge inv-badge-operativo">Goleman</span> Inteligencia Emocional (Autocontrol)</td>
                             </tr>
                             <tr>
-                                <td class="inv-sticky-col cell-category"><strong>7. Trabajador renuente a entregar su PC</strong><br><small style="color:#9ca3af; font-weight:400;">Alega exceso de trabajo acumulado</small></td>
+                                <td class="inv-sticky-col cell-category"><strong>7. Trabajador renuente a entregar su PC</strong><br><small class="sub-cell-note">Alega exceso de trabajo acumulado</small></td>
                                 <td><strong>Persuasión y Empatía</strong></td>
                                 <td>Explicar los beneficios preventivos para evitar paradas mayores y pactar un horario flexible de intervención.</td>
                                 <td><span class="inv-badge inv-badge-operativo">Goleman</span> Inteligencia Emocional (Habilidades sociales)</td>
                             </tr>
                             <tr>
-                                <td class="inv-sticky-col cell-category"><strong>8. Usuario reporta falla intermitente de red</strong><br><small style="color:#9ca3af; font-weight:400;">No se reproduce al llegar el técnico</small></td>
+                                <td class="inv-sticky-col cell-category"><strong>8. Usuario reporta falla intermitente de red</strong><br><small class="sub-cell-note">No se reproduce al llegar el técnico</small></td>
                                 <td><strong>Escucha Activa y Respeto</strong></td>
                                 <td>Dar credibilidad al testimonio del usuario y formular preguntas detalladas sin minimizar ni desestimar su reporte.</td>
                                 <td><span class="inv-badge inv-badge-operativo">Goleman</span> Empatía · <span class="inv-badge inv-badge-critico">ITIL 4</span> Gestión de Incidentes</td>
                             </tr>
                             <tr>
-                                <td class="inv-sticky-col cell-category"><strong>9. Múltiples reportes simultáneos de fallas</strong><br><small style="color:#9ca3af; font-weight:400;">Alta demanda con solo 2 personas en TI</small></td>
+                                <td class="inv-sticky-col cell-category"><strong>9. Múltiples reportes simultáneos de fallas</strong><br><small class="sub-cell-note">Alta demanda con solo 2 personas en TI</small></td>
                                 <td><strong>Priorización y Compostura</strong></td>
                                 <td>Mantener el orden interno, clasificar según impacto operativo e informar tiempos estimados de respuesta a cada área.</td>
                                 <td><span class="inv-badge inv-badge-operativo">Goleman</span> Autorregulación · <span class="inv-badge inv-badge-critico">ITIL 4</span> Mesa de Servicio</td>
                             </tr>
                             <tr>
-                                <td class="inv-sticky-col cell-category"><strong>10. Usuario confundido por términos técnicos</strong><br><small style="color:#9ca3af; font-weight:400;">Barrera de comunicación con personal administrativo</small></td>
+                                <td class="inv-sticky-col cell-category"><strong>10. Usuario confundido por términos técnicos</strong><br><small class="sub-cell-note">Barrera de comunicación con personal administrativo</small></td>
                                 <td><strong>Adaptabilidad y Comunicación Clara</strong></td>
                                 <td>Traducir el diagnóstico a un lenguaje cotidiano y accesible, verificando que el usuario comprenda los pasos a seguir.</td>
                                 <td><span class="inv-badge inv-badge-operativo">Goleman</span> Inteligencia Emocional (Comunicación)</td>
@@ -984,18 +852,15 @@
                     </table>
                 </div>
 
-                <figure style="margin: 1.5rem 0 0; text-align: center;">
-                    <figcaption class="sla-note" style="margin-top: 0.75rem;">
-                        Cuadro B.1 · Habilidades blandas y conductas observables ante conflictos del caso bajo los enfoques de Goleman, Riggio y SayIT.
-                    </figcaption>
-                </figure>
+                <p class="sla-note" style="margin-top: 0.75rem; text-align: center;">
+                    Cuadro B.1 · Habilidades blandas y conductas observables ante conflictos del caso bajo los enfoques de Goleman, Riggio y SayIT.
+                </p>
             </div>
 
             <!-- CUADRO B.2 -->
             <div class="panel-card" style="margin-bottom: 2rem;">
-                <h3 class="panel-title">Cuadro de Habilidades Blandas del Equipo de Trabajo</h3>
+                <h3 class="panel-title">Cuadro B.2 · Habilidades Blandas del Equipo de Trabajo</h3>
 
-                <!-- Tabla desplazable (solo el cuadro) -->
                 <div class="inv-scroll-container inv-scroll-solo" id="b2-scroll-box" title="Desliza o arrastra para explorar el Cuadro B.2">
                     <table class="sla-table inv-table" id="b2-table">
                         <thead>
@@ -1070,7 +935,7 @@
                             <tr>
                                 <td class="inv-sticky-col cell-category"><strong>Paola Maica</strong></td>
                                 <td><strong>Comunicación Transparente</strong></td>
-                                <td>En la simulación de coordinación con sedes regionales (Aragua, Carabobo o Yaracuy), comunicó con claridad los plazos reales y el estado de la atención.</td>
+                                <td>En la simulación de coordinación con sedes regionales (Anzoátegui, Lara o Guárico), comunicó con claridad los plazos reales y el estado de la atención.</td>
                                 <td><span class="inv-badge inv-badge-operativo">Goleman</span> Inteligencia Emocional (Habilidades sociales)</td>
                             </tr>
                             <tr>
@@ -1082,51 +947,45 @@
                         </tbody>
                     </table>
                 </div>
-                 <figure style="margin: 1.5rem 0 0; text-align: center;">
-                    <figcaption class="sla-note" style="margin-top: 0.75rem;">
-                      Cuadro B.2 · Habilidades blandas demostradas por el equipo durante las dinámicas y simulaciones de atención.
-                    </figcaption>
-                </figure>
+                <p class="sla-note" style="margin-top: 0.75rem; text-align: center;">
+                    Cuadro B.2 · Habilidades blandas demostradas por el equipo durante las dinámicas y simulaciones de atención.
+                </p>
             </div>
 
             <!-- B.3 Decálogo del Soporte -->
             <div class="panel-card" style="margin-bottom: 2rem;">
-                <h3 class="panel-title">Decálogo del Soporte: 10 Principios de Conducta Interpersonal</h3>
-                <div class="decalogo-image-container" style="text-align: center; margin-top: 1.5rem;">
+                <h3 class="panel-title">Decálogo del Soporte: 10 Principios de Conducta Interpersonal <small class="zoom-hint">(Haz clic para ampliar)</small></h3>
+                <figure class="media-figure">
                     <img
                         src="img/decalogo.jpeg"
                         alt="Decálogo de Conducta Interpersonal del Técnico de Soporte"
-                        class="decalogo-graphic"
-                        style="max-width: 100%; height: auto; border-radius: 0.5rem;"
+                        class="zoomable-img"
                     >
-                </div>
+                </figure>
             </div>
 
             <!-- B.4 Infografía del Marco Teórico -->
             <div class="panel-card" style="margin-bottom: 2rem;">
-                <h3 class="panel-title">Infografía del Marco Teórico (Goleman, Riggio y SayIT)</h3>
-                <div class="infografia-image-container" style="text-align: center; margin-top: 1.5rem;">
+                <h3 class="panel-title">Infografía del Marco Teórico (Goleman, Riggio y SayIT) <small class="zoom-hint">(Haz clic para ampliar)</small></h3>
+                <figure class="media-figure">
                     <img
                         src="img/infografia.jpg"
                         alt="Infografía del Marco Teórico (Goleman, Riggio y SayIT)"
-                        class="infografia-graphic"
-                        style="max-width: 100%; height: auto; border-radius: 0.5rem;"
+                        class="zoomable-img"
                     >
-                </div>
+                </figure>
             </div>
         </section>
 
-   
-        <!-- PESTAÑA 4B: PARTE II · SOPORTE TÉCNICO   -->
-        
+        <!-- ========================================================= -->
+        <!-- PESTAÑA 6: PARTE II · CLASIFICACIÓN DEL SOPORTE TÉCNICO   -->
+        <!-- ========================================================= -->
         <section id="tab-soporte-tecnico" class="tab-panel" role="tabpanel" hidden>
-            <h2 class="section-title">🛠️ Parte II · Soporte técnico</h2>
-            <h3 class="panel-title">Clasificación del soporte técnico</h3>
+            <h2 class="section-title">🛠️ Parte II · Clasificación del Soporte Técnico</h2>
 
             <!-- 1.1 Problemas actuales identificados en el caso de estudio -->
             <div class="panel-card" style="margin-bottom: 1.5rem;">
-                <h4 class="panel-title">1.1 Problemas actuales identificados</h4>
-
+                <h3 class="panel-title">1.1 Problemas actuales identificados</h3>
 
                 <div class="inv-scroll-container inv-scroll-solo" id="soporte-1-1-scroll-box" title="Desliza o arrastra para explorar los problemas actuales">
                     <table class="sla-table inv-table">
@@ -1182,28 +1041,28 @@
 
             <!-- 1.2 Problemas técnicos futuros al recibir los nuevos equipos del convenio -->
             <div class="panel-card" style="margin-bottom: 1.5rem;">
-                <h4 class="panel-title">1.2 Problemas técnicos futuros al recibir los nuevos equipos del convenio</h4>
+                <h3 class="panel-title">1.2 Problemas técnicos futuros al recibir los nuevos equipos del convenio</h3>
                 <p class="marco-card-text" style="margin-bottom: 1rem;">
                     Al incorporarse los nuevos equipos del convenio en la <strong>Fundación Nacional por el Turismo Social en Venezuela</strong>, pueden presentarse los siguientes <strong>11 problemas técnicos futuros</strong>:
                 </p>
-                <ol class="marco-card-text" style="padding-left: 1.25rem; margin: 0;">
-                    <li style="margin-bottom: 0.45rem;"><strong>Incompatibilidad de sistemas o aplicaciones internas</strong> con la nueva versión del sistema operativo o controladores.</li>
-                    <li style="margin-bottom: 0.45rem;"><strong>Pérdida o desincronización de archivos locales</strong> al migrar información desde los equipos antiguos hacia los nuevos.</li>
-                    <li style="margin-bottom: 0.45rem;"><strong>Saturación de red por descargas masivas de actualizaciones</strong> al conectar varios equipos nuevos de forma simultánea.</li>
-                    <li style="margin-bottom: 0.45rem;"><strong>Fallas de fábrica o componentes defectuosos (DOA)</strong> en unidades recién recibidas del convenio.</li>
-                    <li style="margin-bottom: 0.45rem;"><strong>Conflictos de IP o nombres duplicados en la red local</strong> al integrar las nuevas estaciones sin planificación previa.</li>
-                    <li style="margin-bottom: 0.45rem;"><strong>Incompatibilidad con impresoras, escáneres o periféricos existentes</strong> en las áreas de contratación y administración.</li>
-                    <li style="margin-bottom: 0.45rem;"><strong>Configuración de seguridad o permisos mal ajustados</strong> (cuentas sin restricción adecuada o políticas mal aplicadas).</li>
-                    <li style="margin-bottom: 0.45rem;"><strong>Falta de agentes de soporte remoto o inventario en los equipos nuevos</strong> antes de enviarlos a las sucursales.</li>
-                    <li style="margin-bottom: 0.45rem;"><strong>Sobrecalentamiento o fallos eléctricos por tomas o reguladores deficientes</strong> en los puestos de trabajo.</li>
-                    <li style="margin-bottom: 0.45rem;"><strong>Corrupción de imagen o fallos en el arranque</strong> durante la clonación o despliegue masivo de software base.</li>
-                    <li style="margin-bottom: 0.45rem;"><strong>Desactualización de antivirus o certificados de seguridad</strong> en los equipos recién desplegados.</li>
+                <ol class="styled-ordered-list">
+                    <li><strong>Incompatibilidad de sistemas o aplicaciones internas</strong> con la nueva versión del sistema operativo o controladores.</li>
+                    <li><strong>Pérdida o desincronización de archivos locales</strong> al migrar información desde los equipos antiguos hacia los nuevos.</li>
+                    <li><strong>Saturación de red por descargas masivas de actualizaciones</strong> al conectar varios equipos nuevos de forma simultánea.</li>
+                    <li><strong>Fallas de fábrica o componentes defectuosos (DOA)</strong> en unidades recién recibidas del convenio.</li>
+                    <li><strong>Conflictos de IP o nombres duplicados en la red local</strong> al integrar las nuevas estaciones sin planificación previa.</li>
+                    <li><strong>Incompatibilidad con impresoras, escáneres o periféricos existentes</strong> en las áreas de contratación y administración.</li>
+                    <li><strong>Configuración de seguridad o permisos mal ajustados</strong> (cuentas sin restricción adecuada o políticas mal aplicadas).</li>
+                    <li><strong>Falta de agentes de soporte remoto o inventario en los equipos nuevos</strong> antes de enviarlos a las sucursales.</li>
+                    <li><strong>Sobrecalentamiento o fallos eléctricos por tomas o reguladores deficientes</strong> en los puestos de trabajo.</li>
+                    <li><strong>Corrupción de imagen o fallos en el arranque</strong> durante la clonación o despliegue masivo de software base.</li>
+                    <li><strong>Desactualización de antivirus o certificados de seguridad</strong> en los equipos recién desplegados.</li>
                 </ol>
             </div>
 
             <!-- 1.3 Clasificación de los problemas futuros y sustento en el marco teórico -->
             <div class="panel-card" style="margin-bottom: 1.5rem;">
-                <h4 class="panel-title">1.3 Clasificación de los problemas futuros y sustento en el marco teórico</h4>
+                <h3 class="panel-title">1.3 Clasificación de los problemas futuros y sustento en el marco teórico</h3>
 
                 <div class="inv-scroll-container inv-scroll-solo" id="soporte-1-3-scroll-box" title="Desliza o arrastra para explorar la clasificación de problemas futuros">
                     <table class="sla-table inv-table">
@@ -1311,15 +1170,14 @@
                 </div>
             </div>
         </section>
-     
-        <!-- PESTAÑA 6: 2. TABLAS DE SLA POR CATEGORÍA DE ATENCIÓN     -->
-       
+
+        <!-- ========================================================= -->
+        <!-- PESTAÑA 7: TABLAS DE SLA POR CATEGORÍA DE ATENCIÓN        -->
+        <!-- ========================================================= -->
         <section id="tab-sla" class="tab-panel" role="tabpanel" hidden>
-            <h2 class="section-title">🛠️ Parte II Soporte Técnico</h2>
+            <h2 class="section-title">⏱️ Parte II · SLA (Service Level Agreement) por Categoría de Atención</h2>
 
-            <h3 class="panel-title">SLA (Service Level Agreement) por categoría de atención</h3>
-
-            <!-- Barra de búsqueda y filtros interactivos (estilo Inventario) -->
+            <!-- Barra de búsqueda y filtros interactivos -->
             <div class="inv-controls">
                 <div class="inv-search-box">
                     <input
@@ -1348,12 +1206,13 @@
                         <option value="Bajo">🟢 Bajo (4)</option>
                     </select>
 
+                    <button type="button" id="sla-reset-btn" class="btn-reset" title="Limpiar filtros SLA">Limpiar</button>
                     <span id="sla-counter" class="inv-counter">Mostrando 16 de 16 acuerdos SLA</span>
                 </div>
             </div>
 
             <!-- Tabla unificada con arrastre horizontal -->
-            <div class="inv-scroll-container inv-scroll-solo" id="sla-scroll-box" title="Desliza o arrastra para explorar los 16 acuerdos SLA">
+            <div class="inv-scroll-container" id="sla-scroll-box" title="Desliza o arrastra para explorar los 16 acuerdos SLA">
                 <table class="sla-table inv-table" id="sla-table">
                     <thead>
                         <tr>
@@ -1543,10 +1402,10 @@
                 ↔️ <em>Consejo: Puedes filtrar por categoría o prioridad, usar el buscador superior o arrastrar la tabla horizontalmente.</em>
             </p>
 
-            <div class="decalogo-box" style="margin-top: 1rem;">
-               <h3 class="audit-title">2.2 Justificación de los tiempos asignados (ITIL 4 e ISO/IEC 20000)</h3>
-                  <p class="audit-quote">
-                   Los tiempos de respuesta y resolución fueron establecidos aplicando la práctica de <strong>Gestión de Incidentes de ITIL 4</strong>, priorizando los casos a partir del cruce entre el <strong>impacto</strong> (cantidad de trabajadores o sedes afectadas y efecto en las labores de contratación y atención turística) y la <strong>urgencia</strong> operativa, adaptándolos a la capacidad real del equipo de TI que atiende las cuatro sedes. Asimismo, bajo <em>ISO/IEC 20000</em>, estos acuerdos sirven como <strong>evidencia documental formal</strong> del compromiso de servicio entre Tecnología y las áreas de la Fundación para su seguimiento y auditoría.
+            <div class="decalogo-box" style="margin-top: 1.25rem;">
+                <h3 class="audit-title">2.2 Justificación de los tiempos asignados (ITIL 4 e ISO/IEC 20000)</h3>
+                <p class="audit-quote">
+                    Los tiempos de respuesta y resolución fueron establecidos aplicando la práctica de <strong>Gestión de Incidentes de ITIL 4</strong>, priorizando los casos a partir del cruce entre el <strong>impacto</strong> (cantidad de trabajadores o sedes afectadas y efecto en las labores de contratación y atención turística) y la <strong>urgencia</strong> operativa, adaptándolos a la capacidad real del equipo de TI que atiende las cuatro sedes. Asimismo, bajo <em>ISO/IEC 20000</em>, estos acuerdos sirven como <strong>evidencia documental formal</strong> del compromiso de servicio entre Tecnología y las áreas de la Fundación para su seguimiento y auditoría.
                 </p>
             </div>
 
@@ -1559,268 +1418,360 @@
         </section>
 
         <!-- ========================================================= -->
-        <!-- PESTAÑA 7: 3. ESTADÍSTICAS DE LOS SERVICIOS Y CONTINUIDAD -->
+        <!-- PESTAÑA 8: ESTADÍSTICAS DE LOS SERVICIOS Y CONTINUIDAD    -->
         <!-- ========================================================= -->
         <section id="tab-metricas" class="tab-panel" role="tabpanel" hidden>
             <h2 class="section-title">📊 Estadísticas de los Servicios y Continuidad</h2>
 
-    <!-- 3.1 y 3.2 HOJA DE CÁLCULO DE MEDIDAS Y RECOLECCIÓN -->
-    <div class="panel-card" style="margin-bottom: 2rem;">
-        <h3 class="panel-title">Matriz de Continuidad del Soporte y Recolección de Datos</h3>
-        <p class="sla-note" style="margin-bottom: 1rem;">
-            Desliza horizontalmente la hoja de cálculo para consultar las 10 medidas, sus metas operativas y el protocolo de recolección (quién, cuándo y con qué herramienta).
-        </p>
+            <!-- 3.1 y 3.2 HOJA DE CÁLCULO DE MEDIDAS Y RECOLECCIÓN -->
+            <div class="panel-card" style="margin-bottom: 2rem;">
+                <h3 class="panel-title">Matriz de Continuidad del Soporte y Recolección de Datos</h3>
+                <p class="sla-note" style="margin-bottom: 1rem;">
+                    Desliza horizontalmente la hoja de cálculo para consultar las 10 medidas, sus metas operativas y el protocolo de recolección (quién, cuándo y con qué herramienta).
+                </p>
 
-        <div class="inv-scroll-container inv-scroll-solo" id="stats-scroll-box" title="Desliza o arrastra para explorar la matriz estadística">
-            <table class="sla-table inv-table" id="stats-table">
-                <thead>
-                    <tr>
-                        <th class="inv-sticky-col"># / Medida</th>
-                        <th>Problema del caso que atiende</th>
-                        <th>Indicador estadístico</th>
-                        <th>Meta</th>
-                        <th>Fuente de datos</th>
-                        <th>Recolección del dato (Quién, Cuándo y Herramienta)</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td class="inv-sticky-col cell-category"><strong>1. Censo y etiquetado físico/lógico de activos</strong></td>
-                        <td>Equipos movidos durante cuarentena sin inventario actualizado</td>
-                        <td>% de equipos inventariados y ubicados</td>
-                        <td><span class="inv-badge inv-badge-operativo">100% en 3 meses</span></td>
-                        <td>Hoja maestra de inventario y actas</td>
-                        <td>El Técnico de Soporte realizará recorridos semanales en Sede Principal y videollamadas con Aragua, Carabobo y Yaracuy durante el primer trimestre. Los seriales y ubicaciones se cargarán en la <strong>hoja maestra de inventario (Excel / Calc)</strong> con etiquetado físico.</td>
-                    </tr>
-                    <tr>
-                        <td class="inv-sticky-col cell-category"><strong>2. Sustitución planificada de estaciones críticas</strong></td>
-                        <td>Trabajadores con computadoras obsoletas que frenan su labor</td>
-                        <td>% de equipos obsoletos reemplazados</td>
-                        <td><span class="inv-badge inv-badge-operativo">100% (18/18) en 4 meses</span></td>
-                        <td>Actas de asignación e inventario</td>
-                        <td>El Ingeniero de Sistemas verificará quincenalmente las actas firmadas tras sustituir cada una de las 18 PC obsoletas. El avance se consolidará cruzando bajas y altas en el <strong>registro maestro de activos</strong>.</td>
-                    </tr>
-                    <tr>
-                        <td class="inv-sticky-col cell-category"><strong>3. Estandarización de imagen base y permisos</strong></td>
-                        <td>Usuarios realizando actualizaciones y cambios sin control</td>
-                        <td>% de equipos con imagen estándar y perfil sin admin</td>
-                        <td><span class="inv-badge inv-badge-operativo">100% en 2 meses</span></td>
-                        <td>Lista de verificación y auditoría TI</td>
-                        <td>El Técnico de Soporte auditará semanalmente las PC maquetadas tras revocar privilegios de administrador local. El dato se recolectará semanalmente mediante una <strong>lista de verificación técnica (checklist)</strong> en cada estación.</td>
-                    </tr>
-                    <tr>
-                        <td class="inv-sticky-col cell-category"><strong>4. Implementación de mesa de ayuda centralizada</strong></td>
-                        <td>Soporte informal por llamadas sin registro ni seguimiento</td>
-                        <td>% de solicitudes registradas como ticket formal</td>
-                        <td><span class="inv-badge inv-badge-fallas">≥ 95% mensual</span></td>
-                        <td>Bitácora centralizada de reportes</td>
-                        <td>Ambos integrantes de TI registrarán al cierre de cada jornada cualquier solicitud atendida por teléfono o pasillo. El porcentaje se extraerá mensualmente desde la <strong>bitácora / formulario compartido de reportes</strong>.</td>
-                    </tr>
-                    <tr>
-                        <td class="inv-sticky-col cell-category"><strong>5. Despliegue de acceso remoto seguro</strong></td>
-                        <td>Dependencia y demoras en soporte a las 3 sedes del interior</td>
-                        <td>% de incidencias remotas resueltas en primer contacto</td>
-                        <td><span class="inv-badge inv-badge-fallas">≥ 80% mensual</span></td>
-                        <td>Bitácora de soporte remoto</td>
-                        <td>El Técnico de Soporte documentará al cierre de cada sesión remota la atención brindada a Aragua, Carabobo y Yaracuy. El cálculo mensual cruzará el historial de <strong>RustDesk / AnyDesk</strong> con los casos cerrados en la <strong>bitácora de soporte</strong>.</td>
-                    </tr>
-                    <tr>
-                        <td class="inv-sticky-col cell-category"><strong>6. Ejecución de plan de despliegue del convenio</strong></td>
-                        <td>Convenio firmado sin plan de recepción, despliegue y soporte</td>
-                        <td>% de equipos nuevos desplegados bajo protocolo</td>
-                        <td><span class="inv-badge inv-badge-operativo">100% de la dotación</span></td>
-                        <td>Actas de recepción y despliegue TI</td>
-                        <td>El Ingeniero de Sistemas supervisará cada lote recibido del convenio antes de su entrega a las gerencias y sucursales. El cumplimiento se medirá semanalmente mediante listas de chequeo y actas firmadas en la <strong>carpeta de control de TI</strong>.</td>
-                    </tr>
-                    <tr>
-                        <td class="inv-sticky-col cell-category"><strong>7. Cronograma de mantenimiento preventivo</strong></td>
-                        <td>Fallas recurrentes por desgaste físico y falta de limpieza</td>
-                        <td>% de cumplimiento del mantenimiento preventivo</td>
-                        <td><span class="inv-badge inv-badge-operativo">100% por trimestre</span></td>
-                        <td>Cronograma y fichas de mantenimiento</td>
-                        <td>El Técnico de Soporte ejecutará jornadas de limpieza física y optimización lógica los viernes según el cronograma por áreas. Al finalizar cada equipo registrará la ficha preventiva en el <strong>cronograma de mantenimiento</strong>.</td>
-                    </tr>
-                    <tr>
-                        <td class="inv-sticky-col cell-category"><strong>8. Control de tiempos de atención (SLA)</strong></td>
-                        <td>Retrasos en atención a usuarios y paradas operativas en sedes</td>
-                        <td>% de tickets resueltos dentro del SLA acordado</td>
-                        <td><span class="inv-badge inv-badge-fallas">≥ 90% mensual</span></td>
-                        <td>Registro de tiempos de atención (SLA)</td>
-                        <td>El Ingeniero de Sistemas revisará cada viernes los tiempos de respuesta y resolución según la matriz de prioridades. El indicador consolidado se calculará semanalmente a partir de las marcas de hora de apertura y cierre en la <strong>hoja de control de SLA</strong>.</td>
-                    </tr>
-                    <tr>
-                        <td class="inv-sticky-col cell-category"><strong>9. Capacitación básica y guías de uso</strong></td>
-                        <td>Frustración de usuarios e improvisación de soluciones técnicas</td>
-                        <td>% de trabajadores capacitados en uso y soporte</td>
-                        <td><span class="inv-badge inv-badge-fallas">≥ 85% en 3 meses</span></td>
-                        <td>Listas de asistencia y encuestas</td>
-                        <td>El equipo de TI dictará microtalleres quincenales de 30 minutos sobre uso del puesto y apertura de tickets. La asistencia y evaluación se registrarán mediante <strong>Google Forms</strong> y planillas firmadas por sede.</td>
-                    </tr>
-                    <tr>
-                        <td class="inv-sticky-col cell-category"><strong>10. Respaldo preventivo de información crítica</strong></td>
-                        <td>Riesgo de pérdida de datos en equipos con fallas o migración</td>
-                        <td>% de puestos clave con respaldo verificado</td>
-                        <td><span class="inv-badge inv-badge-operativo">100% mensual</span></td>
-                        <td>Registro de respaldos Dpto. TI</td>
-                        <td>El Técnico de Soporte validará todos los miércoles las copias programadas de los puestos administrativos críticos. El porcentaje se obtendrá de los registros de <strong>Cobian Reflector / Veeam</strong> y la <strong>bitácora de respaldos de TI</strong>.</td>
-                    </tr>
-                </tbody>
-            </table>
-        </div>
-    </div>
-
-    <!-- 3.3 GRÁFICA Y TABLA ESTADÍSTICA SIMULADA: ACTUAL VS. META -->
-    <div class="panel-card">
-        <h3 class="panel-title">Comparativa Estadística Simulada: Situación Actual vs. Meta Proyectada</h3>
-        <p class="sla-note" style="margin-bottom: 1.25rem;">
-            Proyección comparativa basada en el diagnóstico inicial. La barra naranja muestra la línea base actual y la barra verde indica la meta esperada.
-        </p>
-
-        <div class="stats-chart-grid" style="display: grid; gap: 1rem;">
-            <!-- Barra 1 -->
-            <div style="background: rgba(15, 23, 42, 0.65); border: 1px solid rgba(148, 163, 184, 0.2); border-radius: 0.5rem; padding: 0.85rem 1rem;">
-                <div style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.45rem; font-size: 0.9rem;">
-                    <strong>1. Equipos inventariados y ubicados formalmente</strong>
-                    <span><span style="color: #f59e0b; font-weight: 700;">25% actual</span> → <span style="color: #10b981; font-weight: 700;">100% meta</span></span>
-                </div>
-                <div style="background: #1e293b; border-radius: 999px; height: 12px; overflow: hidden; position: relative;">
-                    <div style="width: 100%; height: 100%; background: rgba(16, 185, 129, 0.22); position: absolute;"></div>
-                    <div style="width: 25%; height: 100%; background: linear-gradient(90deg, #f59e0b, #fbbf24); border-radius: 999px; position: relative;"></div>
+                <div class="inv-scroll-container inv-scroll-solo" id="stats-scroll-box" title="Desliza o arrastra para explorar la matriz estadística">
+                    <table class="sla-table inv-table" id="stats-table">
+                        <thead>
+                            <tr>
+                                <th class="inv-sticky-col"># / Medida</th>
+                                <th>Problema del caso que atiende</th>
+                                <th>Indicador estadístico</th>
+                                <th>Meta</th>
+                                <th>Fuente de datos</th>
+                                <th>Recolección del dato (Quién, Cuándo y Herramienta)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="inv-sticky-col cell-category"><strong>1. Censo y etiquetado físico/lógico de activos</strong></td>
+                                <td>Equipos movidos durante cuarentena sin inventario actualizado</td>
+                                <td>% de equipos inventariados y ubicados</td>
+                                <td><span class="inv-badge inv-badge-operativo">100% en 3 meses</span></td>
+                                <td>Hoja maestra de inventario y actas</td>
+                                <td>El Técnico de Soporte realizará recorridos semanales en Sede Principal y videollamadas con Anzoátegui, Lara y Guárico durante el primer trimestre. Los seriales y ubicaciones se cargarán en la <strong>hoja maestra de inventario (Excel / Calc)</strong> con etiquetado físico.</td>
+                            </tr>
+                            <tr>
+                                <td class="inv-sticky-col cell-category"><strong>2. Sustitución planificada de estaciones críticas</strong></td>
+                                <td>Trabajadores con computadoras obsoletas que frenan su labor</td>
+                                <td>% de equipos obsoletos reemplazados</td>
+                                <td><span class="inv-badge inv-badge-operativo">100% (20/20) en 4 meses</span></td>
+                                <td>Actas de asignación e inventario</td>
+                                <td>El Ingeniero de Sistemas verificará quincenalmente las actas firmadas tras sustituir cada una de las 20 PC críticas/obsoletas. El avance se consolidará cruzando bajas y altas en el <strong>registro maestro de activos</strong>.</td>
+                            </tr>
+                            <tr>
+                                <td class="inv-sticky-col cell-category"><strong>3. Estandarización de imagen base y permisos</strong></td>
+                                <td>Usuarios realizando actualizaciones y cambios sin control</td>
+                                <td>% de equipos con imagen estándar y perfil sin admin</td>
+                                <td><span class="inv-badge inv-badge-operativo">100% en 2 meses</span></td>
+                                <td>Lista de verificación y auditoría TI</td>
+                                <td>El Técnico de Soporte auditará semanalmente las PC maquetadas tras revocar privilegios de administrador local. El dato se recolectará semanalmente mediante una <strong>lista de verificación técnica (checklist)</strong> en cada estación.</td>
+                            </tr>
+                            <tr>
+                                <td class="inv-sticky-col cell-category"><strong>4. Implementación de mesa de ayuda centralizada</strong></td>
+                                <td>Soporte informal por llamadas sin registro ni seguimiento</td>
+                                <td>% de solicitudes registradas como ticket formal</td>
+                                <td><span class="inv-badge inv-badge-fallas">≥ 95% mensual</span></td>
+                                <td>Bitácora centralizada de reportes</td>
+                                <td>Ambos integrantes de TI registrarán al cierre de cada jornada cualquier solicitud atendida por teléfono o pasillo. El porcentaje se extraerá mensualmente desde la <strong>bitácora / formulario compartido de reportes</strong>.</td>
+                            </tr>
+                            <tr>
+                                <td class="inv-sticky-col cell-category"><strong>5. Despliegue de acceso remoto seguro</strong></td>
+                                <td>Dependencia y demoras en soporte a las 3 sedes del interior</td>
+                                <td>% de incidencias remotas resueltas en primer contacto</td>
+                                <td><span class="inv-badge inv-badge-fallas">≥ 80% mensual</span></td>
+                                <td>Bitácora de soporte remoto</td>
+                                <td>El Técnico de Soporte documentará al cierre de cada sesión remota la atención brindada a Anzoátegui, Lara y Guárico. El cálculo mensual cruzará el historial de <strong>RustDesk / AnyDesk</strong> con los casos cerrados en la <strong>bitácora de soporte</strong>.</td>
+                            </tr>
+                            <tr>
+                                <td class="inv-sticky-col cell-category"><strong>6. Ejecución de plan de despliegue del convenio</strong></td>
+                                <td>Convenio firmado sin plan de recepción, despliegue y soporte</td>
+                                <td>% de equipos nuevos desplegados bajo protocolo</td>
+                                <td><span class="inv-badge inv-badge-operativo">100% de la dotación</span></td>
+                                <td>Actas de recepción y despliegue TI</td>
+                                <td>El Ingeniero de Sistemas supervisará cada lote recibido del convenio antes de su entrega a las gerencias y sucursales. El cumplimiento se medirá semanalmente mediante listas de chequeo y actas firmadas en la <strong>carpeta de control de TI</strong>.</td>
+                            </tr>
+                            <tr>
+                                <td class="inv-sticky-col cell-category"><strong>7. Cronograma de mantenimiento preventivo</strong></td>
+                                <td>Fallas recurrentes por desgaste físico y falta de limpieza</td>
+                                <td>% de cumplimiento del mantenimiento preventivo</td>
+                                <td><span class="inv-badge inv-badge-operativo">100% por trimestre</span></td>
+                                <td>Cronograma y fichas de mantenimiento</td>
+                                <td>El Técnico de Soporte ejecutará jornadas de limpieza física y optimización lógica los viernes según el cronograma por áreas. Al finalizar cada equipo registrará la ficha preventiva en el <strong>cronograma de mantenimiento</strong>.</td>
+                            </tr>
+                            <tr>
+                                <td class="inv-sticky-col cell-category"><strong>8. Control de tiempos de atención (SLA)</strong></td>
+                                <td>Retrasos en atención a usuarios y paradas operativas en sedes</td>
+                                <td>% de tickets resueltos dentro del SLA acordado</td>
+                                <td><span class="inv-badge inv-badge-fallas">≥ 90% mensual</span></td>
+                                <td>Registro de tiempos de atención (SLA)</td>
+                                <td>El Ingeniero de Sistemas revisará cada viernes los tiempos de respuesta y resolución según la matriz de prioridades. El indicador consolidado se calculará semanalmente a partir de las marcas de hora de apertura y cierre en la <strong>hoja de control de SLA</strong>.</td>
+                            </tr>
+                            <tr>
+                                <td class="inv-sticky-col cell-category"><strong>9. Capacitación básica y guías de uso</strong></td>
+                                <td>Frustración de usuarios e improvisación de soluciones técnicas</td>
+                                <td>% de trabajadores capacitados en uso y soporte</td>
+                                <td><span class="inv-badge inv-badge-fallas">≥ 85% en 3 meses</span></td>
+                                <td>Listas de asistencia y encuestas</td>
+                                <td>El equipo de TI dictará microtalleres quincenales de 30 minutos sobre uso del puesto y apertura de tickets. La asistencia y evaluación se registrarán mediante <strong>Google Forms</strong> y planillas firmadas por sede.</td>
+                            </tr>
+                            <tr>
+                                <td class="inv-sticky-col cell-category"><strong>10. Respaldo preventivo de información crítica</strong></td>
+                                <td>Riesgo de pérdida de datos en equipos con fallas o migración</td>
+                                <td>% de puestos clave con respaldo verificado</td>
+                                <td><span class="inv-badge inv-badge-operativo">100% mensual</span></td>
+                                <td>Registro de respaldos Dpto. TI</td>
+                                <td>El Técnico de Soporte validará todos los miércoles las copias programadas de los puestos administrativos críticos. El porcentaje se obtendrá de los registros de <strong>Cobian Reflector / Veeam</strong> y la <strong>bitácora de respaldos de TI</strong>.</td>
+                            </tr>
+                        </tbody>
+                    </table>
                 </div>
             </div>
 
-            <!-- Barra 2 -->
-            <div style="background: rgba(15, 23, 42, 0.65); border: 1px solid rgba(148, 163, 184, 0.2); border-radius: 0.5rem; padding: 0.85rem 1rem;">
-                <div style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.45rem; font-size: 0.9rem;">
-                    <strong>2. Sustitución de estaciones obsoletas (18/18 PC)</strong>
-                    <span><span style="color: #ef4444; font-weight: 700;">0% actual</span> → <span style="color: #10b981; font-weight: 700;">100% meta</span></span>
-                </div>
-                <div style="background: #1e293b; border-radius: 999px; height: 12px; overflow: hidden; position: relative;">
-                    <div style="width: 100%; height: 100%; background: rgba(16, 185, 129, 0.22); position: absolute;"></div>
-                    <div style="width: 2%; height: 100%; background: #ef4444; border-radius: 999px; position: relative;"></div>
-                </div>
-            </div>
+            <!-- 3.3 GRÁFICA Y TABLA ESTADÍSTICA SIMULADA: ACTUAL VS. META -->
+            <div class="panel-card">
+                <h3 class="panel-title">Comparativa Estadística Simulada: Situación Actual vs. Meta Proyectada</h3>
+                <p class="sla-note" style="margin-bottom: 1.25rem;">
+                    Proyección comparativa basada en el diagnóstico inicial. La barra naranja/roja muestra la línea base actual y la barra verde indica la meta esperada.
+                </p>
 
-            <!-- Barra 3 -->
-            <div style="background: rgba(15, 23, 42, 0.65); border: 1px solid rgba(148, 163, 184, 0.2); border-radius: 0.5rem; padding: 0.85rem 1rem;">
-                <div style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.45rem; font-size: 0.9rem;">
-                    <strong>3. Equipos con imagen base y perfil sin admin</strong>
-                    <span><span style="color: #f59e0b; font-weight: 700;">15% actual</span> → <span style="color: #10b981; font-weight: 700;">100% meta</span></span>
-                </div>
-                <div style="background: #1e293b; border-radius: 999px; height: 12px; overflow: hidden; position: relative;">
-                    <div style="width: 100%; height: 100%; background: rgba(16, 185, 129, 0.22); position: absolute;"></div>
-                    <div style="width: 15%; height: 100%; background: linear-gradient(90deg, #f59e0b, #fbbf24); border-radius: 999px; position: relative;"></div>
-                </div>
-            </div>
+                <div class="stats-chart-grid">
+                    <div class="stat-progress-card">
+                        <div class="stat-progress-header">
+                            <strong>1. Equipos inventariados y ubicados formalmente</strong>
+                            <span><span class="val-current-warn">25% actual</span> → <span class="val-target">100% meta</span></span>
+                        </div>
+                        <div class="progress-track">
+                            <div class="progress-target" style="--target-w: 100%;"></div>
+                            <div class="progress-current warn" style="--current-w: 25%;"></div>
+                        </div>
+                    </div>
 
-            <!-- Barra 4 -->
-            <div style="background: rgba(15, 23, 42, 0.65); border: 1px solid rgba(148, 163, 184, 0.2); border-radius: 0.5rem; padding: 0.85rem 1rem;">
-                <div style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.45rem; font-size: 0.9rem;">
-                    <strong>4. Solicitudes registradas como ticket formal</strong>
-                    <span><span style="color: #f59e0b; font-weight: 700;">10% actual</span> → <span style="color: #10b981; font-weight: 700;">≥ 95% meta</span></span>
-                </div>
-                <div style="background: #1e293b; border-radius: 999px; height: 12px; overflow: hidden; position: relative;">
-                    <div style="width: 95%; height: 100%; background: rgba(16, 185, 129, 0.22); position: absolute;"></div>
-                    <div style="width: 10%; height: 100%; background: linear-gradient(90deg, #f59e0b, #fbbf24); border-radius: 999px; position: relative;"></div>
-                </div>
-            </div>
+                    <div class="stat-progress-card">
+                        <div class="stat-progress-header">
+                            <strong>2. Sustitución de estaciones obsoletas (20/20 PC)</strong>
+                            <span><span class="val-current-crit">0% actual</span> → <span class="val-target">100% meta</span></span>
+                        </div>
+                        <div class="progress-track">
+                            <div class="progress-target" style="--target-w: 100%;"></div>
+                            <div class="progress-current crit" style="--current-w: 2%;"></div>
+                        </div>
+                    </div>
 
-            <!-- Barra 5 -->
-            <div style="background: rgba(15, 23, 42, 0.65); border: 1px solid rgba(148, 163, 184, 0.2); border-radius: 0.5rem; padding: 0.85rem 1rem;">
-                <div style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.45rem; font-size: 0.9rem;">
-                    <strong>5. Incidencias remotas resueltas en primer contacto (3 sedes)</strong>
-                    <span><span style="color: #f59e0b; font-weight: 700;">20% actual</span> → <span style="color: #10b981; font-weight: 700;">≥ 80% meta</span></span>
-                </div>
-                <div style="background: #1e293b; border-radius: 999px; height: 12px; overflow: hidden; position: relative;">
-                    <div style="width: 80%; height: 100%; background: rgba(16, 185, 129, 0.22); position: absolute;"></div>
-                    <div style="width: 20%; height: 100%; background: linear-gradient(90deg, #f59e0b, #fbbf24); border-radius: 999px; position: relative;"></div>
-                </div>
-            </div>
+                    <div class="stat-progress-card">
+                        <div class="stat-progress-header">
+                            <strong>3. Equipos con imagen base y perfil sin admin</strong>
+                            <span><span class="val-current-warn">15% actual</span> → <span class="val-target">100% meta</span></span>
+                        </div>
+                        <div class="progress-track">
+                            <div class="progress-target" style="--target-w: 100%;"></div>
+                            <div class="progress-current warn" style="--current-w: 15%;"></div>
+                        </div>
+                    </div>
 
-            <!-- Barra 6 -->
-            <div style="background: rgba(15, 23, 42, 0.65); border: 1px solid rgba(148, 163, 184, 0.2); border-radius: 0.5rem; padding: 0.85rem 1rem;">
-                <div style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.45rem; font-size: 0.9rem;">
-                    <strong>6. Equipos nuevos del convenio desplegados bajo protocolo</strong>
-                    <span><span style="color: #ef4444; font-weight: 700;">0% actual</span> → <span style="color: #10b981; font-weight: 700;">100% meta</span></span>
-                </div>
-                <div style="background: #1e293b; border-radius: 999px; height: 12px; overflow: hidden; position: relative;">
-                    <div style="width: 100%; height: 100%; background: rgba(16, 185, 129, 0.22); position: absolute;"></div>
-                    <div style="width: 2%; height: 100%; background: #ef4444; border-radius: 999px; position: relative;"></div>
-                </div>
-            </div>
+                    <div class="stat-progress-card">
+                        <div class="stat-progress-header">
+                            <strong>4. Solicitudes registradas como ticket formal</strong>
+                            <span><span class="val-current-warn">10% actual</span> → <span class="val-target">≥ 95% meta</span></span>
+                        </div>
+                        <div class="progress-track">
+                            <div class="progress-target" style="--target-w: 95%;"></div>
+                            <div class="progress-current warn" style="--current-w: 10%;"></div>
+                        </div>
+                    </div>
 
-            <!-- Barra 7 -->
-            <div style="background: rgba(15, 23, 42, 0.65); border: 1px solid rgba(148, 163, 184, 0.2); border-radius: 0.5rem; padding: 0.85rem 1rem;">
-                <div style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.45rem; font-size: 0.9rem;">
-                    <strong>7. Cumplimiento del mantenimiento preventivo trimestral</strong>
-                    <span><span style="color: #f59e0b; font-weight: 700;">12% actual</span> → <span style="color: #10b981; font-weight: 700;">100% meta</span></span>
-                </div>
-                <div style="background: #1e293b; border-radius: 999px; height: 12px; overflow: hidden; position: relative;">
-                    <div style="width: 100%; height: 100%; background: rgba(16, 185, 129, 0.22); position: absolute;"></div>
-                    <div style="width: 12%; height: 100%; background: linear-gradient(90deg, #f59e0b, #fbbf24); border-radius: 999px; position: relative;"></div>
-                </div>
-            </div>
+                    <div class="stat-progress-card">
+                        <div class="stat-progress-header">
+                            <strong>5. Incidencias remotas resueltas en primer contacto (3 sedes)</strong>
+                            <span><span class="val-current-warn">20% actual</span> → <span class="val-target">≥ 80% meta</span></span>
+                        </div>
+                        <div class="progress-track">
+                            <div class="progress-target" style="--target-w: 80%;"></div>
+                            <div class="progress-current warn" style="--current-w: 20%;"></div>
+                        </div>
+                    </div>
 
-            <!-- Barra 8 -->
-            <div style="background: rgba(15, 23, 42, 0.65); border: 1px solid rgba(148, 163, 184, 0.2); border-radius: 0.5rem; padding: 0.85rem 1rem;">
-                <div style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.45rem; font-size: 0.9rem;">
-                    <strong>8. Tickets resueltos dentro del SLA acordado</strong>
-                    <span><span style="color: #f59e0b; font-weight: 700;">30% actual</span> → <span style="color: #10b981; font-weight: 700;">≥ 90% meta</span></span>
-                </div>
-                <div style="background: #1e293b; border-radius: 999px; height: 12px; overflow: hidden; position: relative;">
-                    <div style="width: 90%; height: 100%; background: rgba(16, 185, 129, 0.22); position: absolute;"></div>
-                    <div style="width: 30%; height: 100%; background: linear-gradient(90deg, #f59e0b, #fbbf24); border-radius: 999px; position: relative;"></div>
-                </div>
-            </div>
+                    <div class="stat-progress-card">
+                        <div class="stat-progress-header">
+                            <strong>6. Equipos nuevos del convenio desplegados bajo protocolo</strong>
+                            <span><span class="val-current-crit">0% actual</span> → <span class="val-target">100% meta</span></span>
+                        </div>
+                        <div class="progress-track">
+                            <div class="progress-target" style="--target-w: 100%;"></div>
+                            <div class="progress-current crit" style="--current-w: 2%;"></div>
+                        </div>
+                    </div>
 
-            <!-- Barra 9 -->
-            <div style="background: rgba(15, 23, 42, 0.65); border: 1px solid rgba(148, 163, 184, 0.2); border-radius: 0.5rem; padding: 0.85rem 1rem;">
-                <div style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.45rem; font-size: 0.9rem;">
-                    <strong>9. Trabajadores capacitados en uso y soporte básico</strong>
-                    <span><span style="color: #f59e0b; font-weight: 700;">18% actual</span> → <span style="color: #10b981; font-weight: 700;">≥ 85% meta</span></span>
-                </div>
-                <div style="background: #1e293b; border-radius: 999px; height: 12px; overflow: hidden; position: relative;">
-                    <div style="width: 85%; height: 100%; background: rgba(16, 185, 129, 0.22); position: absolute;"></div>
-                    <div style="width: 18%; height: 100%; background: linear-gradient(90deg, #f59e0b, #fbbf24); border-radius: 999px; position: relative;"></div>
-                </div>
-            </div>
+                    <div class="stat-progress-card">
+                        <div class="stat-progress-header">
+                            <strong>7. Cumplimiento del mantenimiento preventivo trimestral</strong>
+                            <span><span class="val-current-warn">12% actual</span> → <span class="val-target">100% meta</span></span>
+                        </div>
+                        <div class="progress-track">
+                            <div class="progress-target" style="--target-w: 100%;"></div>
+                            <div class="progress-current warn" style="--current-w: 12%;"></div>
+                        </div>
+                    </div>
 
-            <!-- Barra 10 -->
-            <div style="background: rgba(15, 23, 42, 0.65); border: 1px solid rgba(148, 163, 184, 0.2); border-radius: 0.5rem; padding: 0.85rem 1rem;">
-                <div style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.45rem; font-size: 0.9rem;">
-                    <strong>10. Puestos clave con respaldo preventivo verificado</strong>
-                    <span><span style="color: #f59e0b; font-weight: 700;">22% actual</span> → <span style="color: #10b981; font-weight: 700;">100% meta</span></span>
-                </div>
-                <div style="background: #1e293b; border-radius: 999px; height: 12px; overflow: hidden; position: relative;">
-                    <div style="width: 100%; height: 100%; background: rgba(16, 185, 129, 0.22); position: absolute;"></div>
-                    <div style="width: 22%; height: 100%; background: linear-gradient(90deg, #f59e0b, #fbbf24); border-radius: 999px; position: relative;"></div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
+                    <div class="stat-progress-card">
+                        <div class="stat-progress-header">
+                            <strong>8. Tickets resueltos dentro del SLA acordado</strong>
+                            <span><span class="val-current-warn">30% actual</span> → <span class="val-target">≥ 90% meta</span></span>
+                        </div>
+                        <div class="progress-track">
+                            <div class="progress-target" style="--target-w: 90%;"></div>
+                            <div class="progress-current warn" style="--current-w: 30%;"></div>
+                        </div>
+                    </div>
 
-      
-        <!-- PESTAÑA 8: 4. MARCO TEÓRICO  -->
-       
-        <section id="tab-marco" class="tab-panel" role="tabpanel" hidden>
-            <h2 class="section-title">🎓 Marco Teórico del Soporte Técnico </h2>
-                <div class="infografia-image-container" style="text-align: center; margin-top: 1.5rem;">
-                    <img
-                        src="img/marcoteorico.jpg"
-                        alt="Infografía del Marco Teórico (Goleman, Riggio y SayIT)"
-                        class="infografia-graphic"
-                        style="max-width: 100%; height: auto; border-radius: 0.5rem;"
-                    >
+                    <div class="stat-progress-card">
+                        <div class="stat-progress-header">
+                            <strong>9. Trabajadores capacitados en uso y soporte básico</strong>
+                            <span><span class="val-current-warn">18% actual</span> → <span class="val-target">≥ 85% meta</span></span>
+                        </div>
+                        <div class="progress-track">
+                            <div class="progress-target" style="--target-w: 85%;"></div>
+                            <div class="progress-current warn" style="--current-w: 18%;"></div>
+                        </div>
+                    </div>
+
+                    <div class="stat-progress-card">
+                        <div class="stat-progress-header">
+                            <strong>10. Puestos clave con respaldo preventivo verificado</strong>
+                            <span><span class="val-current-warn">22% actual</span> → <span class="val-target">100% meta</span></span>
+                        </div>
+                        <div class="progress-track">
+                            <div class="progress-target" style="--target-w: 100%;"></div>
+                            <div class="progress-current warn" style="--current-w: 22%;"></div>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
-            
 
+        <!-- ========================================================= -->
+        <!-- PESTAÑA 9: MARCO TEÓRICO                                  -->
+        <!-- ========================================================= -->
+        <section id="tab-marco" class="tab-panel" role="tabpanel" hidden>
+            <h2 class="section-title">🎓 Marco Teórico del Soporte Técnico</h2>
+            <div class="panel-card">
+                <h3 class="panel-title">Síntesis Visual: ITIL 4 · COBIT · ISO/IEC 20000-1 <small class="zoom-hint">(Haz clic para ampliar)</small></h3>
+                <figure class="media-figure">
+                    <img
+                        src="img/marcoteorico.jpg"
+                        alt="Infografía del Marco Teórico del Soporte Técnico (ITIL 4, COBIT e ISO/IEC 20000-1)"
+                        class="zoomable-img"
+                    >
+                </figure>
+            </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- PESTAÑA 10: SESIÓN DIDÁCTICA 2 · CLASIFICACIÓN PROYECTO   -->
+        <!-- ========================================================= -->
+        <section id="tab-clasificacion-proyecto" class="tab-panel" role="tabpanel" hidden>
+            <h2 class="section-title">📂 Sesión Didáctica 2 · Clasificación del Proyecto</h2>
+
+            <div class="panel-card" style="margin-bottom: 1.5rem;">
+                <h3 class="panel-title">1.1 Clasificación del Proyecto</h3>
+                <p class="sla-note" style="margin-bottom: 1rem;">
+                    Análisis del caso de estudio de la <strong>Fundación Nacional por el Turismo Social en Venezuela</strong> con base en la lectura sobre tipos de proyectos de la <strong>UNETI</strong> (clasificación flexible y no excluyente) y el enfoque basado en principios y entrega de valor de <strong>PMBOK 7</strong>.
+                </p>
+
+                <h4 class="subsection-heading">1. Tipos de proyectos en los que se clasifica el caso de estudio</h4>
+                <ul class="collection-list" style="margin-bottom: 1.25rem;">
+                    <li class="collection-item"><strong>Proyectos sociales y sin fines de lucro o sociales:</strong> orientados al servicio institucional, el bienestar colectivo y la gestión del turismo social sin objetivo de lucro comercial.</li>
+                    <li class="collection-item"><strong>Según la naturaleza del problema que se enfrenta — Tecnológicos (con componente de acción social):</strong> aborda fallas de hardware obsoleto, inventario desactualizado tras la cuarentena, cambios sin control, soporte remoto y fortalecimiento de las habilidades interpersonales del equipo técnico.</li>
+                    <li class="collection-item"><strong>Según el alcance — Proyectos de mediano alcance:</strong> abarca la Sede Principal (Piso 1 y Planta Baja) y tres sucursales regionales (Anzoátegui, Lara y Guárico), un parque de 40 estaciones y el despliegue de un convenio de dotación.</li>
+                    <li class="collection-item"><strong>Según el número de responsables — Grupales o colectivos:</strong> ejecutado por el equipo de trabajo de la UNETI en articulación con los dos integrantes del Departamento de Tecnología de la Fundación.</li>
+                    <li class="collection-item"><strong>Según el contexto ante el cual se presenta — Proyectos académicos o escolares:</strong> formulado y desarrollado dentro de la unidad curricular Proyecto Sociotecnológico I de la UNETI.</li>
+                    <li class="collection-item"><strong>Según el sector de la economía — Sector terciario:</strong> enfocado en la prestación de servicios turísticos sociales y servicios internos de soporte tecnológico.</li>
+                    <li class="collection-item"><strong>Dependiendo de su financiación — Públicos / Mixtos o subvencionados:</strong> institución dedicada al turismo social que opera con presupuesto institucional y apoya su renovación tecnológica mediante un convenio de dotación.</li>
+                    <li class="collection-item"><strong>Dependiendo de su contenido — Informático y de producción de bienes o servicios:</strong> centrado en infraestructura TI, censo de activos (GLPI), estandarización de sistemas, mesa de ayuda, respaldos y continuidad de los servicios institucionales.</li>
+                    <li class="collection-item"><strong>Dependiendo de la complejidad — Complejos:</strong> involucra múltiples sedes, estaciones críticas obsoletas, ausencia de registros formales, personal de TI reducido (2 personas), acuerdos de nivel de servicio (SLA) y la incorporación de equipos bajo un convenio sin plan previo.</li>
+                    <li class="collection-item"><strong>Dependiendo de su finalidad — Sociales, educativos e investigaciones o académicas:</strong> busca garantizar la atención ciudadana, capacitar al personal en el uso adecuado de los equipos (educativo) y consolidar el aprendizaje aplicado (académico).</li>
+                </ul>
+
+                <h4 class="subsection-heading">2. Justificación según los criterios de la lectura (UNETI) y PMBOK 7</h4>
+                <div class="inv-scroll-container inv-scroll-solo" id="sd2-criterios-scroll-box" style="margin-bottom: 1.5rem;" title="Desliza o arrastra para explorar los criterios de clasificación">
+                    <table class="sla-table inv-table">
+                        <thead>
+                            <tr>
+                                <th class="inv-sticky-col">Criterio de clasificación</th>
+                                <th>Categoría aplicada</th>
+                                <th>Justificación en el caso de estudio (UNETI / PMBOK 7)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="inv-sticky-col cell-category"><strong>Naturaleza del problema</strong></td>
+                                <td><span class="inv-badge inv-badge-operativo">Tecnológico / Acción social</span></td>
+                                <td>La lectura define esta categoría según el origen de la necesidad que se interviene. El caso responde a problemas tecnológicos concretos (20 equipos obsoletos/críticos, 11 con fallas, cambios sin permiso y ausencia de mesa de ayuda) junto con la necesidad de mejorar el trato y la capacitación de los trabajadores.</td>
+                            </tr>
+                            <tr>
+                                <td class="inv-sticky-col cell-category"><strong>Alcance</strong></td>
+                                <td><span class="inv-badge inv-badge-fallas">Mediano alcance</span></td>
+                                <td>Evalúa la cobertura organizacional y geográfica. Al integrar la Sede Principal y las 3 sucursales regionales con 40 equipos y un convenio de dotación, supera un microproyecto aislado sin llegar a la escala de un megaproyecto nacional de infraestructura masiva.</td>
+                            </tr>
+                            <tr>
+                                <td class="inv-sticky-col cell-category"><strong>Número de responsables</strong></td>
+                                <td><span class="inv-badge inv-badge-operativo">Grupal o colectivo</span></td>
+                                <td>Distingue entre iniciativas individuales y colaborativas. El proyecto exige trabajo coordinado entre los estudiantes autores y el personal técnico de la Fundación para diagnosticar, estandarizar y dar soporte.</td>
+                            </tr>
+                            <tr>
+                                <td class="inv-sticky-col cell-category"><strong>Beneficio económico y sector</strong></td>
+                                <td><span class="inv-badge inv-badge-operativo">Sin fines de lucro · Sector terciario</span></td>
+                                <td>Atiende el propósito económico y la actividad productiva: la Fundación no persigue rentabilidad financiera sino impacto social mediante servicios turísticos, respaldados por la continuidad operativa de TI.</td>
+                            </tr>
+                            <tr>
+                                <td class="inv-sticky-col cell-category"><strong>Contexto y finalidad</strong></td>
+                                <td><span class="inv-badge inv-badge-fallas">Académico · Social y educativo</span></td>
+                                <td>Responde al entorno donde surge (Proyecto Sociotecnológico I de la UNETI) y a los resultados que persigue: fortalecer el servicio social, formar a los usuarios en buenas prácticas y aportar rigor metodológico.</td>
+                            </tr>
+                            <tr>
+                                <td class="inv-sticky-col cell-category"><strong>Contenido, financiación y complejidad</strong></td>
+                                <td><span class="inv-badge inv-badge-critico">Informático · Mixto · Complejo</span></td>
+                                <td>Combina soluciones informáticas y de gestión de servicios en un entorno complejo (múltiples ubicaciones, activos dispersos tras la cuarentena y convenio sin plan de despliegue). Bajo <strong>PMBOK 7</strong>, esto requiere gestión adaptativa, gobierno de cambios y enfoque en la entrega de valor sostenible.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h4 class="subsection-heading">3. Tres tipos de proyectos más adecuados para el caso de estudio</h4>
+                <ol class="styled-ordered-list">
+                    <li>
+                        <strong>Proyectos tecnológicos (según la naturaleza del problema) / Contenido informático:</strong>
+                        es el eje central porque el diagnóstico evidencia equipos obsoletos que detienen la labor diaria, configuraciones alteradas sin autorización, falta de inventario actualizado en GLPI, ausencia de respaldos y carencia de soporte remoto estructurado para las tres sucursales regionales. Sin una intervención tecnológica planificada, la operación administrativa y de atención al público seguirá interrumpiéndose.
+                    </li>
+                    <li>
+                        <strong>Proyectos sociales / Sin fines de lucro o sociales (según finalidad y beneficio):</strong>
+                        es indispensable porque la Fundación Nacional por el Turismo Social tiene como razón de ser el bienestar y el acceso recreativo de la población. En coherencia con la formación sociotecnológica de la UNETI, la tecnología actúa como habilitador humano y organizacional para que los trabajadores brinden un servicio digno y eficiente sin fines de lucro.
+                    </li>
+                    <li>
+                        <strong>Proyectos de mediano alcance y complejos (según alcance y complejidad):</strong>
+                        es el enfoque de gestión más adecuado porque articula simultáneamente cuatro ubicaciones físicas (Sede Principal y tres sucursales), 40 estaciones de trabajo, un equipo de soporte de apenas dos personas, acuerdos de nivel de servicio (SLA) y la recepción ordenada de equipos mediante convenio. Este tipo de proyecto exige una planificación integral como la propuesta en <strong>PMBOK 7</strong> para coordinar riesgos, interesados y cambios sin improvisación.
+                    </li>
+                </ol>
+            </div>
+        </section>
 
     </main>
 
-   <!-- PIE DE PÁGINA -->
+    <!-- VISOR LIGHTBOX PARA AMPLIAR IMÁGENES -->
+    <div id="image-lightbox" class="lightbox-overlay" role="dialog" aria-modal="true" aria-label="Vista ampliada de imagen" hidden>
+        <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Cerrar imagen ampliada">✕</button>
+        <img id="lightbox-img" src="" alt="" class="lightbox-img">
+        <p id="lightbox-caption" class="lightbox-caption"></p>
+    </div>
+
+    <!-- BOTÓN FLOTANTE PARA VOLVER ARRIBA -->
+    <button type="button" id="scroll-top-btn" class="scroll-top-btn" aria-label="Volver arriba" title="Volver arriba">
+        <svg class="scroll-top-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7"></path>
+        </svg>
+    </button>
+
+    <!-- PIE DE PÁGINA -->
     <footer class="footer">
         <div class="footer-inner">
             <img src="img/logouneti.jpg" alt="Logo de la Universidad Nacional Experimental de las Telecomunicaciones e Informática (UNETI)" class="footer-logo">
@@ -1835,3 +1786,4 @@
 
 </body>
 </html>
+
