@@ -3,11 +3,12 @@ document.addEventListener("DOMContentLoaded", () => {
     const tabPanels = document.querySelectorAll(".tab-panel");
     const menuToggle = document.getElementById("menu-toggle");
     const mobileMenu = document.getElementById("mobile-menu");
+    const mobileQuickStrip = document.querySelector(".mobile-quick-strip");
     const dropdownWrappers = document.querySelectorAll(".navbar-dropdown");
     const scrollTopBtn = document.getElementById("scroll-top-btn");
 
     // =========================================================
-    // 1. NAVEGACIÓN POR PESTAÑAS Y MENÚS DESPLEGABLES
+    // 1. NAVEGACIÓN POR PESTAÑAS Y MENÚS DESPLEGABLES (ESCRITORIO Y MÓVIL)
     // =========================================================
     function closeAllDropdowns(exceptWrapper = null) {
         dropdownWrappers.forEach((wrapper) => {
@@ -24,6 +25,18 @@ document.addEventListener("DOMContentLoaded", () => {
             if (!trigger) return;
             const hasActiveChild = Boolean(wrapper.querySelector(`[data-tab="${tabName}"]`));
             trigger.classList.toggle("is-active", hasActiveChild);
+        });
+    }
+
+    function centerActiveMobilePill(tabName) {
+        if (!mobileQuickStrip) return;
+        const activePill = mobileQuickStrip.querySelector(`.mobile-pill[data-tab="${tabName}"]`);
+        if (!activePill) return;
+        const targetScrollLeft =
+            activePill.offsetLeft - mobileQuickStrip.clientWidth / 2 + activePill.clientWidth / 2;
+        mobileQuickStrip.scrollTo({
+            left: Math.max(0, targetScrollLeft),
+            behavior: "smooth"
         });
     }
 
@@ -49,6 +62,7 @@ document.addEventListener("DOMContentLoaded", () => {
         });
 
         syncDropdownTriggers(tabName);
+        centerActiveMobilePill(tabName);
         closeAllDropdowns(null);
 
         if (mobileMenu && mobileMenu.classList.contains("is-open")) {
@@ -94,7 +108,8 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 
     if (menuToggle && mobileMenu) {
-        menuToggle.addEventListener("click", () => {
+        menuToggle.addEventListener("click", (event) => {
+            event.stopPropagation();
             const isOpen = mobileMenu.classList.toggle("is-open");
             menuToggle.setAttribute("aria-expanded", String(isOpen));
         });
@@ -107,7 +122,7 @@ document.addEventListener("DOMContentLoaded", () => {
     counters.forEach((counter) => {
         const target = Number(counter.dataset.target || 0);
         let current = 0;
-        const step = Math.max(1, Math.ceil(target / 28));
+        const step = Math.max(1, Math.ceil(target / 24));
         const timer = setInterval(() => {
             current += step;
             if (current >= target) {
@@ -120,7 +135,27 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 
     // =========================================================
-    // 3. INVENTARIO INTERACTIVO: FILTROS + TARJETAS RÁPIDAS
+    // 3. RESILIENCIA DE IMÁGENES (RUTAS Y FALLBACK VISUAL)
+    // =========================================================
+    document.querySelectorAll("img").forEach((img) => {
+        img.addEventListener("error", function handleImgError() {
+            const rawSrc = this.getAttribute("src") || "";
+            if (!this.dataset.retried && rawSrc.startsWith("img/")) {
+                this.dataset.retried = "1";
+                this.src = "./" + rawSrc;
+                return;
+            }
+            if (this.dataset.fallbackApplied) return;
+            this.dataset.fallbackApplied = "1";
+            const banner = document.createElement("div");
+            banner.className = "img-fallback-banner";
+            banner.textContent = `🖼️ ${this.alt || "Imagen institucional"} (${rawSrc})`;
+            this.replaceWith(banner);
+        });
+    });
+
+    // =========================================================
+    // 4. INVENTARIO INTERACTIVO: FILTROS + TARJETAS RÁPIDAS
     // =========================================================
     const searchInput = document.getElementById("inv-search-input");
     const sedeSelect = document.getElementById("inv-filter-sede");
@@ -180,7 +215,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 
     // =========================================================
-    // 4. SLA INTERACTIVO: FILTROS
+    // 5. SLA INTERACTIVO: FILTROS
     // =========================================================
     const slaSearchInput = document.getElementById("sla-search-input");
     const slaCategoriaSelect = document.getElementById("sla-filter-categoria");
@@ -224,7 +259,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 
     // =========================================================
-    // 5. ARRASTRE HORIZONTAL (DRAG-TO-SCROLL) EN TODAS LAS TABLAS
+    // 6. ARRASTRE HORIZONTAL (DRAG-TO-SCROLL) EN TODAS LAS TABLAS
     // =========================================================
     function enableDragScroll(boxId) {
         const box = document.getElementById(boxId);
@@ -263,8 +298,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
     [
         "inv-scroll-box",
-        "a1-scroll-box",
-        "a2-scroll-box",
         "b1-scroll-box",
         "b2-scroll-box",
         "soporte-1-1-scroll-box",
@@ -275,9 +308,10 @@ document.addEventListener("DOMContentLoaded", () => {
     ].forEach(enableDragScroll);
 
     // =========================================================
-    // 6. LIGHTBOX PARA AMPLIAR ORGANIGRAMA, DECÁLOGO E INFOGRAFÍAS
+    // 7. LIGHTBOX TÁCTIL Y CON ZOOM PARA IMÁGENES EN MÓVIL Y PC
     // =========================================================
     const lightbox = document.getElementById("image-lightbox");
+    const lightboxStage = document.getElementById("lightbox-stage");
     const lightboxImg = document.getElementById("lightbox-img");
     const lightboxCaption = document.getElementById("lightbox-caption");
     const lightboxClose = document.getElementById("lightbox-close");
@@ -286,31 +320,56 @@ document.addEventListener("DOMContentLoaded", () => {
     function closeLightbox() {
         if (!lightbox) return;
         lightbox.hidden = true;
-        if (lightboxImg) lightboxImg.src = "";
+        document.body.style.overflow = "";
+        if (lightboxImg) {
+            lightboxImg.src = "";
+            lightboxImg.classList.remove("is-zoomed");
+        }
     }
 
     zoomableImages.forEach((img) => {
         img.addEventListener("click", () => {
             if (!lightbox || !lightboxImg) return;
-            lightboxImg.src = img.src;
+            lightboxImg.src = img.currentSrc || img.src;
             lightboxImg.alt = img.alt;
+            lightboxImg.classList.remove("is-zoomed");
             if (lightboxCaption) lightboxCaption.textContent = img.alt;
             lightbox.hidden = false;
+            document.body.style.overflow = "hidden";
         });
+    });
+
+    lightboxImg?.addEventListener("click", (e) => {
+        e.stopPropagation();
+        lightboxImg.classList.toggle("is-zoomed");
     });
 
     lightboxClose?.addEventListener("click", closeLightbox);
-    lightbox?.addEventListener("click", (e) => {
-        if (e.target === lightbox) closeLightbox();
+    lightboxStage?.addEventListener("click", (e) => {
+        if (e.target === lightboxStage) closeLightbox();
     });
 
+    let touchStartY = 0;
+    lightbox?.addEventListener("touchstart", (e) => {
+        if (e.touches.length === 1 && !lightboxImg?.classList.contains("is-zoomed")) {
+            touchStartY = e.touches[0].clientY;
+        }
+    }, { passive: true });
+
+    lightbox?.addEventListener("touchend", (e) => {
+        if (!touchStartY || lightboxImg?.classList.contains("is-zoomed")) return;
+        const deltaY = e.changedTouches[0].clientY - touchStartY;
+        if (deltaY > 90) closeLightbox();
+        touchStartY = 0;
+    }, { passive: true });
+
     // =========================================================
-    // 7. BOTÓN FLOTANTE VOLVER ARRIBA
+    // 8. BOTÓN FLOTANTE VOLVER ARRIBA
     // =========================================================
     if (scrollTopBtn) {
         window.addEventListener("scroll", () => {
-            scrollTopBtn.classList.toggle("is-visible", window.scrollY > 280);
-        });
+            scrollTopBtn.classList.toggle("is-visible", window.scrollY > 240);
+        }, { passive: true });
 
         scrollTopBtn.addEventListener("click", () => {
             window.scrollTo({ top: 0, behavior: "smooth" });

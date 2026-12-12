@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>Fundación Nacional por el Turismo Social</title>
     <link rel="icon" type="image/jpeg" href="img/logofundacion1.jpg">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
@@ -15,7 +15,11 @@
     <nav class="navbar" aria-label="Navegación por pestañas">
         <div class="navbar-container">
             <div class="navbar-inner">
-                
+                <!-- Marca / Acceso rápido Inicio -->
+                <button type="button" class="tab-brand-btn" data-tab="inicio" aria-label="Ir a Inicio">
+                    <span class="brand-dot" aria-hidden="true"></span>
+                    <span>FNTS · TI</span>
+                </button>
 
                 <!-- Pestañas en escritorio -->
                 <div class="navbar-links" role="tablist">
@@ -91,6 +95,20 @@
             </div>
         </div>
 
+        <!-- Barra rápida deslizable en móvil (siempre accesible con el pulgar) -->
+        <div class="mobile-quick-strip" role="tablist" aria-label="Accesos rápidos móviles">
+            <button type="button" role="tab" class="mobile-pill active" data-tab="inicio">Inicio</button>
+            <button type="button" role="tab" class="mobile-pill" data-tab="identidad">Identidad</button>
+            <button type="button" role="tab" class="mobile-pill" data-tab="diagnostico">Inventario (40)</button>
+            <button type="button" role="tab" class="mobile-pill" data-tab="habilidades-tecnicas">Hab. Técnicas</button>
+            <button type="button" role="tab" class="mobile-pill" data-tab="habilidades-blandas">Hab. Blandas</button>
+            <button type="button" role="tab" class="mobile-pill" data-tab="soporte-tecnico">Soporte</button>
+            <button type="button" role="tab" class="mobile-pill" data-tab="sla">SLA</button>
+            <button type="button" role="tab" class="mobile-pill" data-tab="metricas">Estadísticas</button>
+            <button type="button" role="tab" class="mobile-pill" data-tab="marco">Marco Teórico</button>
+            <button type="button" role="tab" class="mobile-pill" data-tab="clasificacion-proyecto">Sesión 2</button>
+        </div>
+
         <!-- Menú desplegable en móvil -->
         <div id="mobile-menu" class="mobile-menu">
             <div class="mobile-menu-list">
@@ -131,10 +149,13 @@
                         class="hero-logo"
                     >
                 </div>
-                
+
+                <span class="hero-pill">Proyecto Sociotecnológico I · UNETI</span>
                 <h1 class="hero-title">Fundación Nacional por el Turismo Social en Venezuela</h1>
                 <p class="hero-subtitle"><em>"Recreación accesible que conecta regiones y fortalece nuestra gente."</em></p>
+
                
+                
             </header>
 
             <!-- Accesos Rápidos por Pestaña -->
@@ -221,7 +242,7 @@
 
             <!-- Organigrama en Imagen con Zoom -->
             <div class="panel-card" style="margin-top: 1.5rem;">
-                <h3 class="panel-title">🗂️ Organigrama Institucional <small class="zoom-hint">(Haz clic en la imagen para ampliar)</small></h3>
+                <h3 class="panel-title">🗂️ Organigrama Institucional <small class="zoom-hint">(Toca la imagen para ampliar)</small></h3>
                 <figure class="media-figure">
                     <img
                         src="img/organigramafundacion.jpeg"
@@ -734,7 +755,7 @@
             </div>
 
             <p class="sla-note" style="margin-top: 0.75rem;">
-                ↔️ <em>Consejo: Haz clic en las tarjetas superiores de estado, usa el buscador o arrastra la tabla horizontalmente.</em> · 📎 <a href="https://docs.google.com/spreadsheets/d/1GgAwKl7vgJm0dSGSso0jzvhtE7deRphu/edit?usp=drive_link&ouid=102365960438783152123&rtpof=true&sd=true" target="_blank" rel="noopener noreferrer">Descargar Inventario (INVENTARIO.xlsx) en Google Drive</a>
+                ↔️ <em>Consejo: Toca las tarjetas superiores de estado, usa el buscador o desliza la tabla horizontalmente.</em> · 📎 <a href="https://docs.google.com/spreadsheets/d/1GgAwKl7vgJm0dSGSso0jzvhtE7deRphu/edit?usp=drive_link&ouid=102365960438783152123&rtpof=true&sd=true" target="_blank" rel="noopener noreferrer">Descargar Inventario (INVENTARIO.xlsx) en Google Drive</a>
             </p>
         </section>
 
@@ -745,10 +766,10 @@
             <h2 class="section-title">🧰 Parte I · Habilidades Técnicas</h2>
 
             <div class="panel-card" style="margin-bottom: 2rem;">
-                <h3 class="panel-title">Cuadro A.1 · Habilidades Técnicas para Atender el Caso de Estudio <small class="zoom-hint">(Haz clic para ampliar)</small></h3>
+                <h3 class="panel-title">Cuadro A.1 · Habilidades Técnicas para Atender el Caso de Estudio <small class="zoom-hint">(Toca la imagen para ampliar)</small></h3>
                 <figure class="media-figure">
                     <img
-                        src="img/cuadro-a1-habilidades.jpg"
+                        src="img/cuadro a1 habilidades.jpeg"
                         alt="Cuadro A.1: Habilidades Técnicas para Atender el Caso de Estudio - Matriz de Problemas, Habilidades Técnicas Requeridas y Marcos de Referencia"
                         class="zoomable-img"
                     >
@@ -756,10 +777,10 @@
             </div>
 
             <div class="panel-card" style="margin-bottom: 2rem;">
-                <h3 class="panel-title">Cuadro A.2 · Habilidades Técnicas del Equipo de Trabajo <small class="zoom-hint">(Haz clic para ampliar)</small></h3>
+                <h3 class="panel-title">Cuadro A.2 · Habilidades Técnicas del Equipo de Trabajo <small class="zoom-hint">(Toca la imagen para ampliar)</small></h3>
                 <figure class="media-figure">
                     <img
-                        src="img/cuadro-a2-habilidades-equipo.jpg"
+                        src="img/cuadro a2 habilidades.jpeg"
                         alt="Cuadro A.2: Habilidades Técnicas del Equipo de Trabajo - Competencias Técnicas Clave y Evidencias Prácticas del Equipo (UNETI)"
                         class="zoomable-img"
                     >
@@ -954,7 +975,7 @@
 
             <!-- B.3 Decálogo del Soporte -->
             <div class="panel-card" style="margin-bottom: 2rem;">
-                <h3 class="panel-title">Decálogo del Soporte: 10 Principios de Conducta Interpersonal <small class="zoom-hint">(Haz clic para ampliar)</small></h3>
+                <h3 class="panel-title">Decálogo del Soporte: 10 Principios de Conducta Interpersonal <small class="zoom-hint">(Toca la imagen para ampliar)</small></h3>
                 <figure class="media-figure">
                     <img
                         src="img/decalogo.jpeg"
@@ -966,7 +987,7 @@
 
             <!-- B.4 Infografía del Marco Teórico -->
             <div class="panel-card" style="margin-bottom: 2rem;">
-                <h3 class="panel-title">Infografía del Marco Teórico (Goleman, Riggio y SayIT) <small class="zoom-hint">(Haz clic para ampliar)</small></h3>
+                <h3 class="panel-title">Infografía del Marco Teórico (Goleman, Riggio y SayIT) <small class="zoom-hint">(Toca la imagen para ampliar)</small></h3>
                 <figure class="media-figure">
                     <img
                         src="img/infografia.jpg"
@@ -1399,7 +1420,7 @@
             </div>
 
             <p class="sla-note" style="margin-top: 0.75rem;">
-                ↔️ <em>Consejo: Puedes filtrar por categoría o prioridad, usar el buscador superior o arrastrar la tabla horizontalmente.</em>
+                ↔️ <em>Consejo: Puedes filtrar por categoría o prioridad, usar el buscador superior o deslizar la tabla horizontalmente.</em>
             </p>
 
             <div class="decalogo-box" style="margin-top: 1.25rem;">
@@ -1655,7 +1676,7 @@
         <section id="tab-marco" class="tab-panel" role="tabpanel" hidden>
             <h2 class="section-title">🎓 Marco Teórico del Soporte Técnico</h2>
             <div class="panel-card">
-                <h3 class="panel-title">Síntesis Visual: ITIL 4 · COBIT · ISO/IEC 20000-1 <small class="zoom-hint">(Haz clic para ampliar)</small></h3>
+                <h3 class="panel-title">Síntesis Visual: ITIL 4 · COBIT · ISO/IEC 20000-1 <small class="zoom-hint">(Toca la imagen para ampliar)</small></h3>
                 <figure class="media-figure">
                     <img
                         src="img/marcoteorico.jpg"
@@ -1759,8 +1780,13 @@
 
     <!-- VISOR LIGHTBOX PARA AMPLIAR IMÁGENES -->
     <div id="image-lightbox" class="lightbox-overlay" role="dialog" aria-modal="true" aria-label="Vista ampliada de imagen" hidden>
-        <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Cerrar imagen ampliada">✕</button>
-        <img id="lightbox-img" src="" alt="" class="lightbox-img">
+        <div class="lightbox-toolbar">
+            <span class="lightbox-tip">🔍 Toca para alternar zoom o desliza hacia abajo para cerrar</span>
+            <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Cerrar imagen ampliada">✕</button>
+        </div>
+        <div class="lightbox-stage" id="lightbox-stage">
+            <img id="lightbox-img" src="" alt="" class="lightbox-img">
+        </div>
         <p id="lightbox-caption" class="lightbox-caption"></p>
     </div>
 
@@ -1786,4 +1812,3 @@
 
 </body>
 </html>
-
